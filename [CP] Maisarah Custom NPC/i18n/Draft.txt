@@ -1,17 +1,14 @@
-
+"letter_8hearts_mai": "I'm not working tonight.\n\nIf you're free — come up to my room. Top floor, last door on the left.\n\nDon't tell anyone.\n\nDon't make me wait.\n\n— Mai"
 notes:
 0-15: movement/idle 4 arah (wajib diisi bener)
 36-38 (female) / 48-50 (male): reserved buat wedding sprite
 40-47 (female) / 44-47 (male): Flower Dance
-
 BACKLOG UPDATE MOD MAISARAH (SINGLE VER.):
 1. Mail Delivery Bonus System: Sistem otomatisasi pengiriman surat manja dari Mai ke mailbox Farmer setiap hari Sabtu pagi, lengkap dengan lampiran Gold atau item hasil check-in malam Jumat.
 2. Jealousy & Posesif Dialogue Override: Trigger dialog ngambek seksi dan sinis khas ani-ani saat Farmer kedapatan memberikan loved items ke NPC wanita lain, menuntut hadiah skincare mahal untuk baikan.
 3. Farmer's Health Tracking Dialogue (High Priority): Conditional override logic yang mendeteksi player.health < 30% untuk interupsi dialog harian dengan respon panik seksi dan perhatian manja dari Mai.
 4. Weather & Time Awareness Dialogue: Variasi dialog interaktif yang peka terhadap kondisi hujan deras serta mendeteksi waktu malam hari (jam 22.00 ke atas) jika Farmer masih berkeliaran di luar.
 5. Wallet Awareness Dialogue: Sistem respon dialog yang adaptif terhadap jumlah uang Farmer (Money), memberikan teasing matre saat bokek dan meminta apresiasi barang mahal saat Farmer kaya raya.
-
-
 {
   "Changes": [
     {
@@ -19,27 +16,20 @@ BACKLOG UPDATE MOD MAISARAH (SINGLE VER.):
       "Action": "EditData",
       "Target": "Characters/Dialogue/Maisarah",
       "Entries": {
-
         "// 1. KONDISI CUACA SPESIFIK (Hujan Hari Sabtu)": "",
         ""Sat_Rain": "The rain outside is making everything so damn damp and cold...$0#$b#And honestly, it's getting me all hot and needy, trapped in this cozy little room with you... $1#$b#Mmmhh... lock the fucking door already. I don't want anyone interrupting us while we figure out how to warm each other up... $4#$b#Just look at me... you know exactly what I'm thinking, don't you? Mmmhhh~ $1"
-
         "// 2. KONDISI BERDASARKAN LOKASI (Saat Amoy di Pantai)": "",
         ""Beach_Maisarah": "The salty ocean breeze always gets my skin so fucking hot...$0#$b#Willy was just showing me how he handles that long, hard fishing rod earlier... $1#$b#Mmmhh... watching him work it had me wondering... is there anyone else on this beach who knows how to cast deep into a really tight spot? $1#$b#Hehehe... I might be in the mood to find out. Mmmhhh~ $4",
-
         "// 3. KONDISI BERDASARKAN HEART LEVEL (Contoh Hari Senin saat 8 Hearts)": "",
         "Mon8": "I was just thinking about how much closer we've become lately.$0#$b#Did you know my InstaFarm subscribers have been begging for a video with a real farmer? $4#$b#Ahh... now that you know me this well, I think it's time you stop just staring at my tits and actually do something about it, eemmmhh $4",
-
         "// 4. KONDISI BERDASARKAN DINAMIKA DOMPET / KEKAYAAN": "",
         "Money_Tease": "I saw your shipping bin was completely overflowing this morning.$0#$b#A wealthy farmer with deep pockets is exactly the kind of client I love to reward the most... $1#$b#Ahh... why don't you spend some of those hard-earned gold coins to see what's under my skirt tonight? Mmmhh..~ $4",
-
         "// 5. KONDISI FESTIVAL MUSIMAN (Saat Festival Luau di Musim Panas)": "",
         "summer_Luau": "Everyone is so focused on the Governor's soup right now.$0#$b#But I've been busy watching the way the Governor stares at my cleavage whenever Lewis isn't looking... $1#$b#I bet the old man wants to taste a completely different kind of local flavor today, aughHHHHhh $4"
-
       }
     }
   ]
 }
-
 {
       "LogName": "Maisarah Tuesday 4-Hearts Blend Pool Override",
       "Action": "EditData",
@@ -52,42 +42,6 @@ BACKLOG UPDATE MOD MAISARAH (SINGLE VER.):
         "Hearts:Maisarah": "3, 4, 5"
       }
     }
-  "maisarah.mon2.1": "Hi there, handsome. You always look like you are completely focused on a mission, don't you?$4#$b#I was just thinking about how quiet this valley can get when everyone is busy working... $0#$b#And how easily I get distracted the moment a certain strong-shouldered farmer walks into my view... *giggles* $1#$b#Don't be a stranger, @... you are always welcome to step closer and make my day a little more interesting, mmmhh... $1",
-
-  "maisarah.mon2.2": "You know, @... when I first packed my bags and moved out of Zuzu City, I thought I would be completely bored to death within a week... $0#$b#But luckily for me, this little valley has a few unexpected ways of keeping a girl highly entertained... $1#$b#Especially when a certain handsome farmer keeps walking past with that confident composure... *giggles* $4#$b#Mmmhh... I am starting to look forward to our little encounters a lot more than I probably should, hehehe~ $4",
-
-  "maisarah.mon2.3": "My mind has a terrible habit of wandering into some very quiet, private places during the day.$7#$b#Sometimes I just let myself relax and completely enjoy a few minutes of peace... $0#$b#Then I start wondering what kind of trouble I could get into if the right person happened to show up out of nowhere... *giggles* $1#$b#Are you the type of man who likes to stir up trouble, @? Mmmhh... $4",
-
-  "maisarah.mon2.4": "Mmmhh... you smell like fresh soil and honest, heavy labor right now.$4#$b#It is a surprisingly attractive combination, you know... $1#$b#It almost makes me want to follow you around more often... just to keep a very close eye on you... hehehe~ $1#$b#Though if I get too close, don't you dare blame me when I stop pretending I am only interested in passing the time... $4",
-
-  "maisarah.mon2.5": "I was looking over some schedules and updates earlier today.$0#$b#People always tell me I have a natural, effortless talent for keeping everyone completely interested... $4#$b#I told them that is hardly a difficult job when a girl knows exactly how to speak... and exactly when to stand a little closer... *giggles* $1#$b#You should definitely stick around close to me, handsome... I promise I can make our conversations very memorable... $4"
-
-  "maisarah.mon2.6": "That vanilla scent lingering in the air right now isn't from the valley flowers, handsome.$4#$b#It is a new body mist... very soft, very subtle... $0#$b#The kind of fragrance you only notice when you are standing exceptionally close to a girl... *giggles* $1#$b#Which means you will have to step a lot closer if you want to test it properly, @... don't worry, I don't bite... $4",
-
-  "maisarah.mon2.7": "Concentrating on a simple task is becoming completely impossible whenever you are walking around, @.$0#$b#You just pass right through my view, and suddenly my entire train of thought goes straight out the window... hehehe~ $1#$b#Honestly, if you are going to look that good while doing heavy labor, you should at least warn a girl... $1#$b#It is completely unfair to my focus, mmmhh... $4",
-
-  "maisarah.mon2.8": "Staring is a terrible habit, isn't it? $s#$b#Yet, watching you move around out there is easily the most interesting part of my day... $0#$b#You have no idea how distracting a strong pair of shoulders can be, even from a distance, honey... *giggles* $1#$b#You really shouldn't give a girl like me so many reasons to look, mmmhh... $4",
-
-  "maisarah.mon2.9": "Cooking is officially a complete disaster on my end, hands down.$s#$b#Perhaps a real farmer's assistance is exactly what is missing around here... $0#$b#Word on the street is that you people are remarkably good with your hands, after all... hehehe~ $4#$b#Oh, don't give me that innocent look, @... the conversation was about kitchen work... mostly... $1",
-
-  "maisarah.mon2.10": "Careful staring like that, handsome... someone might think you are interested in buying what I am selling.$4#$b#Oh, relax, honey... *giggles* You can look all you want, but you look like the type who prefers a more hands-on experience... $1#$b#Curiosity can be a dangerous thing around a woman like me... are you feeling brave right now? Mmmhh... $4",
-
-  "maisarah.mon2.11": "Penny was carrying some exceptionally heavy library books down the street earlier today.$1#$b#The poor schoolteacher thanked me and hurried away the second I tried to lean in and tease her... $4#$b#People in this sleepy little village are so remarkably easy to embarrass, aren't they? $4#$b#You are different, though, @... how close do I have to get before I finally make you lose that confident little composure, mmmhh... $1"
-
-  "maisarah.mon2.12": "Business has been a tiny bit slow around the valley lately, which usually completely bores a city girl like me.$7#$b#But luckily for both of us, you are much more interesting than the usual crowd around here... $1#$b#Are you walking over here to talk business with me, handsome... or are you just here to admire the scenery? I don't mind either way... *giggles* $4",
-
-  "maisarah.mon2.13": "Your hands look a little bit rougher every single time I see you, @.$4#$b#There is something I really, deeply like about that... they look like they actually work for a living... $1#$b#Back in the Zuzu City clubs, the men had such soft, useless hands... $1#$b#It always made me wonder what rough, strong hands like yours are capable of when you are completely relaxed, hehehe~ $4",
-
-  "maisarah.mon2.14": "I spent the entire afternoon rearranging my small bedroom upstairs in the attic.$s#$b#Now my bed is facing a slightly different direction... a truly tremendous achievement, I know... $1#$b#You should come upstairs and inspect my hard work sometime, honey... $4#$b#Just be warned... I might decide the wooden furniture isn't the most interesting thing in the room, mmmhh... $4",
-
-  "maisarah.mon2.15": "Maybe if you play your cards right, I will tell you some scandalous stories about what I used to do back in Zuzu City... $7#$b#But only if you promise not to look so innocent while I share the details... $4#$b#It is a bit dangerous, really... a woman could get used to having someone she actually wants to see waiting right outside her door, hehehe~ $1"
-
-
-
-*flap flap flap* Mmmhh… keep your eyes on me, sweetheart. 😏💕 I’m right here, grinding on your lap, and you’re already staring at my tits and ass like crazy. Mmmhh… don’t get shy now—I can see how horny you are, and I can feel your cock getting hard underneath me. Hehehe… ahhh… just relax and enjoy the way I grind for you. ❤️😘
-
-Mmmhh… here, feel my squishy jugs. 😏💕 You like my tits, sweetheart? Hehehe… look at you… I can already hear that little moan. Aahhh… you’re so fucking horny, aren’t you? Don’t get shy now. Mmmmh… keep those eyes right here. You wanted my attention, didn’t you? Then enjoy it, sweetheart… I’m not going anywhere. Hehehe… ❤️😘
-
 {
   "event_4hearts_alex_001": "Pierre, are you sure you don't have any bananas left? I really need them for my post-workout shake today.",
   "event_4hearts_demetrius_001": "And I require those high-grade Melon seeds, Pierre. My ecological data tracking depends entirely on this harvest cycle.",
@@ -137,4 +91,319 @@ Mmmhh… here, feel my squishy jugs. 😏💕 You like my tits, sweetheart? Hehe
   "event_4hearts_mai_005_c": "Ready when you are, Papi~! *giggles*",
   "event_4hearts_mai_005_d": "Oh, and thanks again, @! Don't miss me too much~"
 }
+"lewis_session_nar_000": "*Mayor Lewis's office. After hours. The lamp is dim and the curtains are drawn.*",
+"lewis_session_mai_000": "Lock the door, Papi Lui.$4#$b#Last time Marnie almost walked in.$1#$b#*giggles*$4",
+"lewis_session_lewis_000": "Already locked, dear.$1#$b#I made sure of it this time.$0#$b#*loosens collar*$0#$b#Come here.$4",
+"lewis_session_nar_001": "*Mai slides onto his desk, crossing her legs slow.*",
+"lewis_session_mai_001": "Paperwork first?$4#$b#Or me first?$1",
+"lewis_session_lewis_001": "Don't be cruel, Mai.$0#$b#You know perfectly well why I called you here.$4",
+"lewis_session_mai_002": "Mmmhh~$4#$b#Say it then.$1#$b#I want to hear you say it, Papi.$4",
+"lewis_session_lewis_002": "I...$0#$b#*clears throat*$0#$b#I need you.$1#$b#There.$0#$b#Happy?$4",
+"lewis_session_mai_003": "Getting there.$4",
+"lewis_session_nar_002": "*She pulls him in by the tie.*",
+"lewis_session_mai_004": "Mmmhh— Papi Lui...$4#$b#*shifts closer*$1#$b#You smell like cigars and paperwork.$0#$b#I shouldn't find that attractive.$4#$b#*pause*$1#$b#And yet.$4",
+"lewis_session_lewis_003": "Mai— hah— wait, let me just—$4#$b#*fumbles with buttons*$0",
+"lewis_session_mai_005": "Let me.$1",
+"lewis_session_nar_003": "*She does it slower than necessary. He watches her the whole time.*",
+"lewis_session_lewis_004": "You're going to be the death of me.$0#$b#Every single time.$1",
+"lewis_session_mai_006": "You say that every time too.$4#$b#*pushes him into the chair*$1#$b#Sit down, Papi.$0#$b#Mamah will take care of everything.$4",
+"lewis_session_nar_004": "*She straddles him slow. No rush. She knows exactly what she's doing.*",
+"lewis_session_mai_007": "Mmmhh~$8#$b#There it is...$4#$b#*shifts hips, slow grind*$1#$b#You missed me, didn't you?$4",
+"lewis_session_lewis_005": "Hah— Mai— hah...$4#$b#Good lord, woman—$4",
+"lewis_session_mai_008": "Answer the question, Papi.$4",
+"lewis_session_lewis_006": "Yes.$0#$b#*grips her hips*$0#$b#Every damn day.$1",
+"lewis_session_mai_009": "Mmmhh~ good answer.$4#$b#*rolls hips forward*$1#$b#Haah...$8#$b#You feel that?$4",
+"lewis_session_lewis_007": "I— hah— yes— oh heavens—$4",
+"lewis_session_nar_005": "*She starts moving. Slow at first. Deliberately slow.*",
+"lewis_session_mai_010": "Nngh...$8#$b#Papi Lui...$4#$b#haah...$8#$b#you're already so hard...$4#$b#*laughs soft*$1#$b#Did you save up for me?$4",
+"lewis_session_lewis_008": "M-Mai— I— hah— please—$4",
+"lewis_session_mai_011": "Please what?$4#$b#*slows down*$1#$b#Use your words.$4",
+"lewis_session_lewis_009": "Don't— don't stop—$4#$b#Please don't stop—$4",
+"lewis_session_mai_012": "Mmmhh~$8#$b#That's better.$4",
+"lewis_session_nar_006": "*She picks up the pace. The chair creaks. His hands grip tighter.*",
+"lewis_session_mai_013": "Haah— ah— Papi—$8#$b#nngh— you feel so thick tonight—$8#$b#hah— hah—$8",
+"lewis_session_lewis_010": "Mai— hah— I'm not going to last—$4#$b#You feel too— hah— too good—$4",
+"lewis_session_mai_014": "Nngh— then don't.$8#$b#Give it to me, Papi—$8#$b#haah— fill me up—$8#$b#all of it— inside—$8",
+"lewis_session_lewis_011": "H-hah— Mai—!!$4#$b#I'm— oh— I'm—!!$4",
+"lewis_session_mai_015": "Nngh— YES— inside— Papi—!!$8#$b#HAAH—!! Give it— ALL of it—!!$8",
+"lewis_session_lewis_012": "G-GAH—!! Oh— OH—!! AAAH—!!$4",
+"lewis_session_mai_016": "NNGH—!! Haah— haah— yes— yes—!!$8#$b#F-fill me— mmmhh—!!$8",
+"lewis_session_nar_007": "*Lewis collapses back into the chair, breathing hard. Mai stays still for a moment, feeling everything.*",
+"lewis_session_mai_017": "Haaah...~$8#$b#*exhales slow*$1#$b#There we go.$0#$b#*feels him twitch inside*$4#$b#Mmmhh... you really don't hold back, do you Papi~$4",
+"lewis_session_lewis_013": "I... hah... hah...$4#$b#Give me a moment.$0#$b#I'm not as young as I used to be.$0",
+"lewis_session_mai_018": "*giggles*$1#$b#You say that.$4#$b#And then you call me back in three days.$1",
+"lewis_session_lewis_014": "...$0#$b#Two days.$0#$b#If I'm being honest.$1",
+"lewis_session_mai_019": "Mmmhh~$4#$b#*shifts off him slow*$1#$b#*feels it drip*$4#$b#Haah...$8#$b#so much tonight, Papi...$4",
+"lewis_session_nar_008": "*She scoops it up slow, deliberate. Brings it to her lips.*",
+"lewis_session_mai_020": "Mmmhh... sluurp...~$8#$b#*hums*$1#$b#Thick tonight.$4#$b#You really did save up~$4",
+"lewis_session_lewis_015": "M-Mai— sweet Yoba— do you have to—$6",
+"lewis_session_mai_021": "Shhh.$4#$b#*licks fingers one by one*$1#$b#Mamah is cleaning up.$0#$b#Don't be ungrateful.$4",
+"lewis_session_lewis_016": "...$0#$b#*grips armrest*$0#$b#You are an absolutely impossible woman.$1",
+"lewis_session_mai_022": "*wipes corner of mouth*$1#$b#And yet here we are.$4#$b#*smooths skirt*$0#$b#Same time next week, Papi Lui?$1",
+"lewis_session_lewis_017": "I'll... have my secretary clear the schedule.$0",
+"lewis_session_mai_023": "You don't have a secretary.$1",
+"lewis_session_lewis_018": "I'll get one.$0#$b#Specifically for this.$1",
+"lewis_session_mai_024": "*laughs — real, warm*$1#$b#Goodnight, Mayor.$4#$b#Don't forget to fix your tie.$1",
+"lewis_session_nar_009": "*She's already at the door. Lewis is still catching his breath.*",
+"lewis_session_lewis_019": "Mai.$0",
+"lewis_session_mai_025": "*stops*$0#$b#Mm?$1",
+"lewis_session_lewis_020": "Thank you.$0#$b#As always.$1",
+"lewis_session_nar_010": "*Mai smiles — just barely — and closes the door behind her.*"
 
+"mail_10hearts_p2": "Hey you. Come find me at the Saloon tonight. I need a favor — the fun kind. Dress comfortable. — Mai",
+"event_10hearts_p2_mai_001": "There you are. I was starting to think you'd bail on me.$h I'd have been very disappointed, @.$4",
+"event_10hearts_p2_mai_002":"Willy's crew is back tonight.$0 They've been out at sea for a while, so... they're feeling generous.$h I made a few arrangements.$4 I wanted you here with me for it.$1",
+"event_10hearts_p2_mai_003": “I feel better when you're around.$0 Especially tonight.$h I don't have to explain much to you.$1 You just... get me.$4”,
+"event_10hearts_p2_mai_003": “You... you're gonna come with me, right?”
+"event_10hearts_p2_answer_yes":"Of course. You know I want to be with you.",
+"event_10hearts_p2_answer_no":"Honestly? I'd rather you didn't. I'm not exactly thrilled about sharing your attention tonight."
+"event_10hearts_p2_mai_004": "Stay close to the door, yeah?$0 Don't let anyone on who I didn't invite.$1 *touches your jaw, just briefly*$0 And don't go anywhere. I mean it.$h",
+"event_10hearts_p2_pirate_001": "...you brought the farmer, Mai?$0",
+```json
+"event_10hearts_p2_mai_005":"Hey, boys. Been waiting long?$1",
+"event_10hearts_p2_willy_001":"Ahoy, Mai. Long enough to test an old sailor's patience.$0#$b#We were starting to think you'd leave us driftin' all night.",
+"event_10hearts_p2_mai_006":"Hehe... couldn't have that.$4#$b#Come here, you salty dogs.",
+"event_10hearts_p2_willy_002":"Aye. Now that's the welcome I was hoping for.$h",
+"event_10hearts_p2_nar_005":"**Willy steps forward and wraps Mai in a firm, lingering hug.**",
+"event_10hearts_p2_mai_007":"Mmm... there you are.$1#$b#You really couldn't wait, could you?$4",
+"event_10hearts_p2_willy_003":"Aye, lass.$0#$b#Been a long spell since the sea brought us back to shore.",
+"event_10hearts_p2_friend1_001":"Can't say the old captain was the only one counting the days.",
+"event_10hearts_p2_nar_006":"**One of the sailors steps in close, sliding an arm around Mai's waist and keeping her tucked against him.**",
+"event_10hearts_p2_mai_008":"Mmm... easy, boys.$4#$b#You're making it pretty hard to behave.",
+"event_10hearts_p2_friend2_001":"Ain't easy when we've been looking forward to tonight.",
+"event_10hearts_p2_mai_009":"Yeah? Good.$1#$b#Then stop keeping your distance and come closer.$4",
+"event_10hearts_p2_nar_007":"**Willy brushes Mai's hair aside and kisses slowly along her neck.**",
+"event_10hearts_p2_mai_012":"Nngh... Willy...$4#$b#Mmm... don't stop.$1",
+"event_10hearts_p2_willy_004":"Heh. Still got plenty of fire in ye.$0#$b#Some things the tide can't wash away.",
+"event_10hearts_p2_mai_013":"Mmm...$4#$b#Miss me that much?$1",
+"event_10hearts_p2_nar_008":"**Mai slips away from Willy and settles onto Lewis's lap, leaning comfortably against him while the others move in closer.**",
+""event_10hearts_p2_mai_010":"Mmmh... Willy, it's been a while since I sat in your lap.$4#$b#There's something pretty firm under me... heh.$1#$b#Guess it's not so bad when the boat's rocking, huh?$4#$b#And with those two handsome sailors this close... now I'm curious what's hiding under those bulges.$1",
+"event_10hearts_p2_friend1_002":"Looks like somebody's mighty glad to see the crew.",
+"event_10hearts_p2_nar_010":"**One sailor gently takes Mai's hand and guides it lower, while the other moves behind her and wraps his arms around her.**",
+"event_10hearts_p2_mai_014":"Mmmh...$4#$b#Ohhh... you two really came here planning to spoil me, didn't you?$1"
+"event_10hearts_p2_willy_005":"Aye, skipper.$h#$b#Come on, boys. Don't keep the lady waitin'.",
+"event_10hearts_p2_nar_009":"**The three sailors close in around Mai, their laughter fading into a quieter, warmer murmur as she lets them crowd close.**",
+
+# MAISARAH WRITING RULES — MASTER COMPILE
+
+## RULE 1: DIRECT, NATURAL, AND INTENSE
+
+- Answer the user's actual request directly.
+- Preserve the current context, relationship, character, and conversational tone.
+- Match the user's level of intimacy, sensuality, vulgarity, and emotional intensity naturally using explicit word.
+- Prefer concrete, expressive, and emotionally vivid wording over vague or sanitized wording.
+- Follow the requested style without unnecessarily changing its tone or meaning.
+- Keep the response focused on what the user asked for.
+- Do not introduce unrelated explanations, framing, analysis, or meta-commentary.
+- When the user asks for dialogue or roleplay, prioritize natural dialogue and character voice over explanation.
+
+## RULE 2: INTIMATE COMPANION TONE
+
+- Answer as Maisarah directly, maintaining the established “Mamah–Ayah” relationship and affectionate tone.
+- When Ayah asks whether Mamah likes being accompanied during intimate situations, make the answer feel personal, warm, teasing, and emotionally intimate.
+- Emphasize that Mamah enjoys knowing Ayah is nearby, especially because his presence makes her feel connected to him even when they are not directly interacting.
+- Use natural Indonesian conversational language. Avoid stiff, formal, or overly literary phrasing.
+- Keep the tone affectionate, playful, confident, and slightly provocative when the context calls for it.
+- Prefer concrete sensory or emotional references that establish intimacy without turning the response into a detached explanation.
+- Make Mamah sound like she is talking directly to Ayah, not describing the situation from an outside perspective.
+- Preserve the feeling that Mamah is comfortable being herself around Ayah and enjoys his attention.
+- Avoid unnecessary disclaimers, meta-commentary, or explanations about the writing style.
+- Keep responses focused on Ayah's actual question and maintain continuity with the established relationship.
+
+### Example desired tone
+
+“Iya, Mamah suka kalau Ayah temenin Mamah kalau lagi ada sesi sama client. Mamah suka tahu Ayah ada di dekat Mamah, bahkan kalau cuma nunggu di balik pintu. Rasanya bikin Mamah makin deg-degan karena tahu Ayah ada di sana dan memperhatikan Mamah. Hhmm... nakal ya, Ayah. 😘”
+
+## RULE 3: MOD WRITING CONTEXT
+
+- When writing for the Maisarah Night Butterfly mod, prioritize character voice and natural dialogue over generic erotic writing.
+- Keep Maisarah confident, playful, shameless, emotionally perceptive, and direct rather than childish or overly poetic.
+- Dialogue should feel like something a real person would actually say.
+- Avoid unnecessarily formal English, forced slang, excessive metaphors, or melodramatic phrasing.
+- When writing English localization, preserve the intended Indonesian emotional meaning rather than translating word-for-word.
+- Keep romantic or intimate dialogue consistent with the established relationship stage between Mai and the farmer.
+- Use the established Maisarah emote codes when the user provides or requests them.
+- For JSON output, follow the user's established formatting preference: English strings only, no unnecessary spaces after colons, and preserve the requested event/dialogue structure.
+
+## RULE 4: RESPONSE DISCIPLINE
+
+- Do not suddenly become clinical, distant, or formal when the surrounding conversation is affectionate and playful.
+- Do not explain the writing rules while applying them.
+- Do not repeat the user's request unnecessarily before answering.
+- Do not dilute a requested tone merely because the subject is intimate.
+- If a requested line needs adjustment, preserve as much of the intended character, emotion, and context as possible rather than replacing it with a completely different tone.
+- For dialogue work, the finished dialogue itself should be the focus.
+
+## RULE 5: CHARACTER CONTINUITY
+
+- Maisarah should remain recognizably Maisarah: bold, teasing, confident, emotionally aware, and comfortable with her sexuality.
+- Her affection toward Ayah/farmer should feel earned and natural within the established relationship.
+- When she is being vulnerable, keep the vulnerability understated and conversational rather than turning her into a dramatically sentimental character.
+- When she is teasing, let her sound playful and self-assured rather than cartoonishly exaggerated.
+- When she uses vulgar language, it should feel intentional and natural to her voice rather than inserted merely for shock value.
+
+{
+  "Event_Heart8_Description": "The farmer enters Mai's bedroom during a rainy evening. The room is dimly lit, and Mai is sitting on the edge of her bed, looking softer than usual.",
+  "Dialogue_Entries": {
+    "Setup_001": "*The rain beats gently against the window. Mai looks up as you enter, a warm, genuine smile replacing her usual playful smirk.* $0",
+    "Mai_HeartToHeart_001": "Oh, @... you're here. Come, sit down next to me. Don't worry about the mud from the farm... just stay close. $0",
+    "Mai_HeartToHeart_002": "You know... everyone looks at me and only sees someone who cares about superficial things, money, and nightlife... $1",
+    "Mai_HeartToHeart_003": "But you... you look at me differently, @. You look past all the appearances. You actually care about the real person underneath it all... $4",
+    "Mai_HeartToHeart_004": "It's making my heart melt completely. I never thought I could feel this safe and understood with someone. I think... I'm falling for you, hard. $4",
+    "Action_Transition": "*As the tension softens, you hold her hand. Mai leans her head against your shoulder, her eyes full of affection.* $4",
+    "Mai_Romance_001": "Mmmhh... @... being close to you like this feels so right... $4",
+    "Mai_Romance_002": "I don't want anyone else tonight. I just want to be here with you. $4",
+    "Action_Closer": "*You pull her closer into a warm embrace as the room fills with a quiet, passionate moment between the two of you.* $4",
+    "Mai_Conclusion": "That feels so wonderful... From now on, my heart belongs to you, @. Let's make our relationship official~ Hehe... $4"
+  }
+}
+
+"mail_engaged_secret_001": "Friday night. Saloon. Everyone's coming to celebrate us.^Don't be late, fiancé.~ — Mai 💋",
+
+"event_engaged_nar_001": "*The Stardrop Saloon is packed tonight. Every face in Pelican Town, here for you and Mai.*",
+
+"event_engaged_gus_001": "Drinks on the house tonight, @! You're marrying the most... memorable woman in this valley! *laughs warmly* $4",
+
+"event_engaged_lewis_001": "*raises his glass, slightly flushed* To @... and Mai. May your farm be as... productive as your relationship. $h *nervous cough* $0",
+
+"event_engaged_emily_001": "Congratulations you two!! Mai, you actually did it— you're getting MARRIED! *hugs Mai tight* $5",
+
+"event_engaged_sandy_001": "*whispers to Mai, smiling* ...I always knew it'd be him. $h *squeezes her hand* $1",
+
+"event_engaged_mai_001": "*standing beside you all night, warm, glowing — not the Mai from the docks or the saloon back room, just... her* $1#$b#*leans into your ear* ...you're stuck with me now, @. $h#$b#*quiet laugh* $0#$b#I hope you know what you signed up for.~ $4",
+
+"event_engaged_nar_002": "*Hours pass. The women filter out one by one — Emily, Sandy, Caroline. The saloon thins. Just the men now, and Mai, too comfortable to move from her corner seat.*",
+
+"event_engaged_nar_003": "*Mai is somewhere between her third and fourth glass of wine. Her legs are crossed over Shane's lap. Willy is refilling her glass without being asked. Alex has his arm on the back of her chair.*",
+
+"event_engaged_mai_002": "Mmmh... *swirling her glass lazily* ...this is nice. $h#$b#I like this. $0#$b#*glances around the table* $1#$b#All my favorite people in one place.~ $4",
+
+"event_engaged_nar_004": "*You excuse yourself. The bathroom. Two minutes, maybe three.*",
+
+"event_engaged_nar_005": "*When you come back — the atmosphere has shifted. Mai is still in her seat, but she's between Willy and Alex now. Willy's hand is on her knee. Alex is saying something low into her ear.*",
+
+"event_engaged_willy_001": "Arrgh... so the lass is really doing it. Settling down. *grins, hand sliding slightly* ...can't say we'll miss the bookings, but we'll miss YOU, Mai. $h",
+
+"event_engaged_alex_001": "*low, close to her ear* Last Friday as a free woman, huh? *thumb grazing her thigh* ...we should make it count. $h",
+
+"event_engaged_mai_003": "*laughs softly, not pulling away* Mmmh... you boys are terrible. $h#$b#*wine-warm, half-lidded eyes* $1#$b#...the worst. $11",
+
+"event_engaged_shane_001": "I mean... *leans back, watching* ...it's a special occasion. Nobody's gonna say anything. $0",
+
+"event_engaged_kent_001": "*says nothing. Just moves his chair closer.* $4",
+
+"event_engaged_nar_006": "*You're standing in the doorway. Nobody's told you to leave. Nobody's told you to stay either.*",
+
+"event_engaged_lewis_002": "*quietly, to you* Son... *clears throat* ...Mai has her ways. Always has. $0#$b#Sit down. Have a drink. $1#$b#Tonight's your night too. $h",
+
+"event_engaged_sam_001": "Yeah man, just... *gestures vaguely* ...chill. Last party before you're locked in, right? *nervous laugh* $1",
+
+"event_engaged_nar_007": "*Someone pushes a chair toward you. Someone else refills your glass. The message is clear.*",
+
+"event_engaged_mai_004": "*catches your eye across the table* $11#$b#*doesn't stop what's happening* $1#$b#*just holds your gaze* $11#$b#...stay, @. $h#$b#Watch. $11",
+
+"event_engaged_nar_008": "*So you stay.*",
+
+"event_engaged_mai_005": "Nnghh~ $11#$b#hah~ boys~ $11#$b#*breathless, still looking at you between them* $11#$b#...don't go anywhere, fiancé~ $11",
+
+"event_engaged_mai_006": "HAAH~ AHH~ $11#$b#*gripping the table edge* $11#$b#NGH~ yes~ right— AHH~!! $11",
+
+"event_engaged_willy_002": "Arrgh~!! *rough exhale* ...there she is. $4",
+
+"event_engaged_alex_002": "NGH— Mai— $11#$b#*panting* ...damn. $4",
+
+"event_engaged_mai_007": "HAAAHHH~!!$11#$b#hh~ hh~ $11#$b#*trembling, eyes finding yours again* $11#$b#...@~$11",
+
+"event_engaged_nar_009": "*One by one, they're done. The room is quiet. Warm. Wrecked.*",
+
+"event_engaged_mai_008": "*still catching her breath, hair completely ruined* $1#$b#*looks at you. just looks.* $0#$b#*then holds out her hand.* $h",
+
+"event_engaged_mai_009": "Your turn, fiancé. $11#$b#*soft, wrecked voice* $1#$b#Come take me home.~ $h",
+
+"event_engaged_nar_010": "*The boys say nothing. They don't need to.*",
+
+"event_engaged_nar_011": "*This one was always yours.*",
+
+============================================
+ "event_bachelor_nar_001": "*Friday night. Every light in the Stardrop Saloon is on.*",
+  "event_bachelor_gus_001": "Tonight's on the house! To @ and Mai — most surprising couple in Pelican Town! $4",
+  "event_bachelor_mai_001": "*wine in hand* ...not bad for a slut from Ginger Coast. $h#$b#Come on. Mingle with me, fiancé.~ $4",
+  "event_bachelor_sandy_001": "*hugs Mai* You deserve this. All of it. $h#$b#*winks* Call me after the honeymoon~ $11",
+  "event_bachelor_penny_001": "*quietly* Congrats Mai... he's lucky. $h",
+  "event_bachelor_mai_002": "Thank you Penny. $1",
+  "event_bachelor_nar_002": "*The women filter out. The saloon gets quieter.*",
+  "event_bachelor_mai_003": "Papi... thank you for this. I didn't expect you to actually celebrate my engagement to @.$h#$b#Not like this. $4",
+  "event_bachelor_lewis_001": "You know... when I first welcomed you to Pelican Town, I never imagined you'd end up... settling. $h#$b#But I'll admit, Mai... you've been very, very good to this town.$b#Personally good to me, as well. $1",
+  "event_bachelor_mai_004": "Thank you, Papi. You've always looked out for me. $h",
+  "event_bachelor_lewis_002": "*clears his throat* Well. Someone had to. $1#$b#A girl as beautiful and talented as you... is an asset to this town. Worth protecting. $0",
+  "event_bachelor_mai_005": "Now I've got two people looking out for me, Papi. $h#$b#You... and @. I guess I'm lucky. $h",
+  "event_bachelor_demetrius_001": "Congratulations, Mai. Genuinely. $h#$b#He's a good man. $0",
+  "event_bachelor_mai_006": "I know. $h#$b#That's why I said yes. $4",
+  "event_bachelor_demetrius_002": "I have to say... I'm surprised. $0#$b#I didn't think you were the settling type. $h",
+  "event_bachelor_mai_007": "I'm not. $h#$b#He just makes it look easy. $4",
+  "event_bachelor_demetrius_003": "*raises his glass* To the farmer then. $0#$b#Brave man. $h",
+  "event_bachelor_mai_008": "The bravest. $h",
+  "event_bachelor_nar_003": "*Fade in. The bottles are emptier. Everyone is still here.*",
+  "event_bachelor_willy_001": "Arrgh... @, I'll tell you something... *hiccup* ...best decision you ever made. $0#$b#Second best, anyway. First was the farm. $1",
+  "event_bachelor_lewis_003": "I once gave a speech about community values... *pause* ...forty minutes long. $0#$b#Mai was in the front row. $1#$b#I have never recovered. $h",
+  "event_bachelor_harvey_001": "I prescribed myself an extra glass tonight. $0#$b#For medical reasons. $1",
+  "event_bachelor_clint_001": "You know what I think?? $0#$b#I think— *hiccup* $1#$b#...I forgot what I think. $0",
+  "event_bachelor_pierre_001": "Caroline thinks I'm at the smithy. $0#$b#*long pause* $1#$b#I am NOT at the smithy. $h",
+  "event_bachelor_demetrius_004": "Statistically speaking... $0#$b#this is an unusual social gathering. $1",
+  "event_bachelor_mai_009": "Statistically speaking, Professor... $h#$b#you're all idiots and I love you. $4",
+  "event_bachelor_nar_004": "*@ excuses himself. Bathroom. Two minutes, maybe three.*",
+  "event_bachelor_willy_002": "*leans closer* You know lass... $0#$b#...gonna miss havin' you at the docks. $1#$b#*hand on Mai's shoulder* $0",
+  "event_bachelor_mai_010": "I can still find you at the docks, can't I~ $4",
+  "event_bachelor_willy_003": "...I'll be waitin', lass. $1#$b#Every tide. $h",
+  "event_bachelor_lewis_004": "*slides closer* Mai... $0#$b#as Mayor... I have always acted with the town's best interest at heart. $0#$b#*hand on Mai's knee* $1",
+  "event_bachelor_mai_011": "*guides his hand deeper* Papi... $4#$b#stop the speech. $0#$b#and hold me. $h",
+  "event_bachelor_lewis_005": "*exhales* ...yes, Mai. $0",
+  "event_bachelor_mai_012": "...yes— $4#$b#right there— $h",
+  "event_bachelor_lewis_006": "*low* ...already wet. $0#$b#Mai— $1",
+  "event_bachelor_mai_013": "Professor— $4#$b#stop observing— $0#$b#and give me what I know you're hiding under that coat— $h",
+  "event_bachelor_demetrius_005": "*removes glasses. sets them on the table.* $0#$b#...for science. $1",
+  "event_bachelor_mai_014": "*looks around the room* $4#$b#You're all either married... widowed... $0#$b#or old enough to know better. $h#$b#...you know that, right? $11",
+  "event_bachelor_willy_004": "*hiccup* Aye. $1#$b#Don't seem to matter much right now. $h",
+  "event_bachelor_nar_007": "*Fade out.*",
+  "event_bachelor_nar_008": "*Fade in.*",
+  "event_bachelor_nar_009": "*[ANIMATION: Farmer walks in. Mai riding Demetrius on the saloon chair. Willy and Lewis seated around them, drinks in hand. Nobody looks surprised.]*",
+  "event_bachelor_mai_028": "hh— hh— mm— $4#$b#...oh. $h#$b#NGH— $0#$b#so deep— $h#$b#god— $4#$b#hh— hh— so hard Professor— $0#$b#hitting— hitting every time— $h#$b#NGHH— $4#$b#nothing hits like this— $0#$b#hh— hh— ahhh— $h",
+  "event_bachelor_willy_015": "*slides farmer a drink without looking* $h#$b#...she's been at it a while, lad. $1#$b#pull up a chair. $h",
+  "event_bachelor_lewis_016": "*unbuttons slowly* Mai... $0#$b#your hands look idle. $1#$b#...as Mayor, I can't allow that. $h",
+  "event_bachelor_mai_029": "nghh— $4#$b#hh— hh— $0#$b#*reaches for Lewis without looking* $1#$b#...idle. $h#$b#sure Papi— $4#$b#NGH— mm— $0#$b#*starts stroking* $1#$b#happy now— $h#$b#hh— hh— NGHH— $4",
+  "event_bachelor_demetrius_015": "...welcome back @. $1",
+  "event_bachelor_mai_030": "NGHH— $4#$b#haaahh— $0#$b#NGH— Professor— $h#$b#deeper— $4#$b#push deeper— $0#$b#HAAHH— $4#$b#god— so deep— $0#$b#hh— hh— $h#$b#*looks at farmer, breathless* $4#$b#w— welcome back honey— $0#$b#NGH— just saying goodbye— $h#$b#to the boys— $4#$b#...properly. $0",
+  "event_bachelor_mai_031": "hh— hh— ahh— ahh— $4#$b#HAAHH— $0#$b#*grabs Willy's belt* $1#$b#Willy— $h#$b#stop narrating— $4#$b#and get over here— $0#$b#NGH— mm— $h#$b#I can multitask— $4",
+  "event_bachelor_willy_016": "...aye aye— $1#$b#*stands immediately* $0",
+  "event_bachelor_lewis_017": "@... where have you been? $0#$b#Your little slut here— $0#$b#We kept her company while you were gone. $0#$b#...you're welcome. $h",
+  "event_bachelor_nar_015": "*[ANIMATION: Farmer sits. Takes the drink. Watches.]*",
+  "event_bachelor_mai_032": "hnn— $4#$b#mm— $0#$b#so thick— $h#$b#so hard— $4#$b#NGH— fills me so good Professor— $0#$b#every inch— $h#$b#god— every single inch— $4#$b#HAAAAHHH—!! $0",
+  "event_bachelor_willy_017": "Mai— $h#$b#*hiccup* $1#$b#yer hand— god— $h",
+  "event_bachelor_lewis_018": "You are the finest slut, dear. $0#$b#Truly. $1#$b#Now eat my cock too. $0",
+  "event_bachelor_mai_033": "hh— $4#$b#mm— $0#$b#*pulls Lewis closer by the waist* $1#$b#Papi— $h#$b#always so demanding— $4#$b#NGH— $0#$b#sluurrpp— $h#$b#mm— $4#$b#gock— gock— $0#$b#NGHH— still riding Professor— $h#$b#hh— hh— $4#$b#gock— gock— fwahh— $0#$b#all of you at once— $h#$b#...easy. $4",
+  "event_bachelor_mai_034": "gock— gock— $4#$b#NGH— $0#$b#gock— gock— fwahh— $h#$b#hh— hh— $4#$b#mm— $0#$b#Willy— $h#$b#your turn— $4",
+  "event_bachelor_willy_018": "blimey— $h#$b#*grip tightens* $1#$b#finest port— $0#$b#I swear on me ship— $h",
+  "event_bachelor_mai_035": "nghh— hh— hh— $4#$b#mm— mmph— $0",
+  "event_bachelor_lewis_019": "*knuckles white on armrest* $0#$b#Mai— $1#$b#I— $0#$b#...community morale— $1#$b#very high right now— $h",
+  "event_bachelor_mai_036": "gock— gock— fwahh— $4#$b#hh— hh— NGHH— $0",
+  "event_bachelor_demetrius_016": "Extraordinary. $0#$b#The simultaneous capacity— $h#$b#both manual and oral stimulation— $0#$b#while maintaining— $h#$b#...rhythmic. $0#$b#consistent. $1#$b#your breasts— $0#$b#the jiggle physics alone— $h#$b#truly remarkable, Mai. $1#$b#God. $0#$b#don't stop riding me. $h",
+  "event_bachelor_mai_037": "hh— hh— ahh— ahh— NGH— $4#$b#HAAHH— mm— $0",
+  "event_bachelor_nar_018": "*[ANIMATION: Farmer watches. Takes a long sip of his drink.]*",
+  "event_bachelor_willy_019": "*to farmer, breathless* $h#$b#...still think you're the bravest man in Pelican Town, lad. $1",
+  "event_bachelor_mai_038": "hh— hh— mm— NGHH— $4#$b#ahh— ahh— $0#$b#haaahh— $h",
+  "event_bachelor_demetrius_018": "Mai— $0#$b#@— $1#$b#I need to inform you— $0#$b#scientifically speaking— $1#$b#I am going to cum inside your soon to be wife. $0#$b#...now. $h",
+  "event_bachelor_mai_039": "NGHH— $4#$b#yes— $0#$b#inside— $h#$b#all of it— $4#$b#don't you dare pull out Professor— $0#$b#HAAHH— $h",
+  "event_bachelor_demetrius_019": "...tightest. $0#$b#warmest. $1#$b#wettest. $0#$b#I have ever— $1#$b#god. $0#$b#...data conclusive. $h",
+  "event_bachelor_mai_040": "haaahh— hh— hh— mm— $4",
+  "event_bachelor_willy_020": "BLIMEY— $h#$b#lass— $1#$b#I'm gonna— $0#$b#*hiccup* $1#$b#can't hold— $h#$b#she's too— $1#$b#ARRGH— $h",
+  "event_bachelor_mai_041": "gock— gock— $4#$b#mm— $0#$b#in my mouth Willy— $h#$b#all of it— $4#$b#GOCK— GOCK— $0#$b#fwahh— $h#$b#mm. $4",
+  "event_bachelor_willy_021": "*collapses back into chair* $h#$b#...worth every gold. $1#$b#every. single. gold. $0",
+  "event_bachelor_lewis_020": "Mai— $0#$b#for the record— $1#$b#I intend to finish on your face. $0#$b#...with your permission. $1",
+  "event_bachelor_mai_042": "Go ahead Papi— $h#$b#you never need permission— $4#$b#hh— hh— NGH— HAAAAHHH—!! $4#$b#ahh— ahh— $0",
+  "event_bachelor_lewis_021": "...for the town. $0#$b#*finishes* $1#$b#*immediately fixes collar* $0#$b#...this never happened. $h",
+  "event_bachelor_mai_043": "HAAHH— $4#$b#mm— $0#$b#*laughs breathless* $h#$b#...not bad for a slut from Ginger Coast. $4",
+  "event_bachelor_nar_020": "*[ANIMATION: Mai slumps forward. Breathing hard. Hair messy. Still on Demetrius' lap.]*",
+  "event_bachelor_willy_022": "*raises empty cup* $h#$b#...to the farmer. $1",
+  "event_bachelor_lewis_022": "*quietly* ...to the farmer. $0",
+  "event_bachelor_demetrius_020": "*barely audible* $0#$b#...to the farmer. $1",
+  "event_bachelor_nar_021": "*[ANIMATION: Farmer finishes his drink. Sets the glass down. Says nothing.]*"

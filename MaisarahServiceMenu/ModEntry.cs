@@ -1,4 +1,3 @@
-
 using System.Collections.Generic;
 using Microsoft.Xna.Framework.Graphics;
 using StardewModdingAPI;
@@ -12,16 +11,24 @@ namespace MaisarahServiceMenu
 {
     public class ModEntry : Mod
     {
+        // =====================================================================
+        // INNER TYPES
+        // =====================================================================
+
         private class PendingEvent
         {
             public string ActionString = "";
             public int TicksToWait = 1;
         }
 
-        // Semua path Portrait/Sprite yang kepake di Appearance entries Maisarah (content.json),
-        // di-preload pas save di-load biar nggak ada delay ~1 detik pas Content Patcher
-        // pertama kali nge-load asset itu (ini yang bikin portrait sempet keliatan "default/vanilla"
-        // abis event+warp, sebelum versi Work_Saloon-nya kelar ke-load).
+        // =====================================================================
+        // CONSTANTS
+        // =====================================================================
+
+        /// <summary>
+        /// Semua portrait dan sprite asset Maisarah yang di-preload saat save loaded.
+        /// Mencegah DDFC/game gagal resolve asset di first dialogue karena belum pernah di-load.
+        /// </summary>
         private static readonly string[] AppearanceAssetsToPreload = new[]
         {
             "Portraits/Maisarah",
@@ -38,74 +45,128 @@ namespace MaisarahServiceMenu
             "Characters/Maisarah_Work_Saloon",
             "Portraits/Maisarah_Work_Manor",
             "Characters/Maisarah_Work_Manor",
-            "Characters/MaiDoggy", // dipake appearance "MaiDoggy" (IS_EVENT 112233)
+            "Characters/MaiDoggy",
         };
 
-        private readonly List<PendingEvent> pendingEvents = new();
-        private int shopOpenDelay = -1; // -1 = nggak ada yang pending
+        // =====================================================================
+        // STATE
+        // =====================================================================
 
-        // nunggu player nutup dialogue reaksi SEBELUM event mulai
+        // --- Service shop & event flow ---
+        private readonly List<PendingEvent> pendingEvents = new();
+        private int shopOpenDelay = -1;
         private bool waitingForPreEventDialogueClose = false;
         private string pendingPreEventActionString = "";
-
-        // nunggu event beneran MULAI dulu (CurrentEvent jadi non-null), baru abis itu pindah ke "nunggu selesai"
         private bool waitingForEventToStart = false;
-
-        // nunggu event selesai (Game1.CurrentEvent balik null) buat munculin emote abis service
         private bool waitingForEventToFinish = false;
-        private int postEventEmoteDelay = -1; // buffer abis CurrentEvent null, biar nggak numpuk sama fade/warp
+        private int postEventEmoteDelay = -1;
 
-        // Track lokasi Mai sendiri (bukan player) - dipake buat deteksi kapan DIA pindah
-        // lewat schedule-nya sendiri, biar reloadSprite() ke-trigger di situ juga,
-        // bukan cuma pas player yang warp ke Saloon.
+        // --- Portrait / Appearance tracking ---
+        /// <summary>Lokasi Mai terakhir yang diketahui. Dipakai buat deteksi perpindahan lokasi via schedule.</summary>
         private string? lastKnownMaisarahLocation = null;
 
-        // Second-chance reload: kalau reloadSprite() PERSIS pas momen transisi lokasi
-        // kejeblos race condition (appearance salah resolve karena posisi/map belum
-        // bener2 settle), ini bakal nge-reload LAGI beberapa tick kemudian buat nangkep
-        // kondisi yang udah settle.
+        /// <summary>
+        /// Countdown second-chance reloadSprite setelah location change.
+        /// -1 = tidak aktif. Set ke N = akan fire reloadSprite setelah N ticks.
+        /// </summary>
         private int pendingAppearanceRecheckTicks = -1;
 
-        // Deteksi generik "ada EVENT APAPUN yang barusan kelar" (bukan cuma event kita
-        // sendiri) - event NPC lain yang lewat Town/dkk bisa ikut nge-reset portrait/sprite
-        // Mai walau lokasinya sendiri nggak berubah nama, jadi polling lokasi di atas
-        // nggak nangkep ini. Ini nutup celah itu.
+        /// <summary>State event running tick sebelumnya. Dipakai buat deteksi "event baru selesai".</summary>
         private bool wasAnyEventRunningLastTick = false;
+
+        // =====================================================================
+        // ENTRY POINT
+        // =====================================================================
 
         public override void Entry(IModHelper helper)
         {
             this.Monitor.Log("Maisarah Service Menu mod loaded!", LogLevel.Info);
 
+            // Register custom trigger actions untuk shop & event system
             TriggerActionManager.RegisterAction("yudhasocii.MaisarahServiceMenu_OpenShop", this.OpenMaisarahShop);
             TriggerActionManager.RegisterAction("yudhasocii.MaisarahServiceMenu_TriggerBasicEvent", this.TriggerBasicEvent);
             TriggerActionManager.RegisterAction("yudhasocii.MaisarahServiceMenu_TriggerPremiumEvent", this.TriggerPremiumEvent);
 
+            // Hook SMAPI events
             helper.Events.GameLoop.UpdateTicked += this.OnUpdateTicked;
-
-            // Preload semua varian Portrait/Sprite Maisarah pas save baru kebuka -
-            // di titik ini Content Patcher udah selesai apply semua Load/EditData patch-nya,
-            // jadi aman buat langsung force-load asset-asset ini ke content cache SMAPI.
             helper.Events.GameLoop.SaveLoaded += this.OnSaveLoaded;
-
-            // ROOT CAUSE KETEMU: appearance Maisarah defaultnya nyangkut ke entry seasonal
-            // (misal "Spring") walaupun dia lagi di Saloon, dan CUMA kebenerin kalau
-            // reloadSprite() dipanggil manual. Jadi kita paksa reload appearance-nya
-            // di titik2 ini biar dia nggak pernah "nyangkut" di appearance yang salah:
             helper.Events.Player.Warped += this.OnPlayerWarped;
             helper.Events.GameLoop.DayStarted += this.OnDayStarted;
-
-            // DIAGNOSTIC: log state asli Maisarah (Portrait ref, LastAppearanceId, lokasi)
-            // PERSIS pas dialogue box dia beneran kebuka - biar kita tau ground-truth-nya,
-            // bukan nebak dari log asset loading lagi.
             helper.Events.Display.MenuChanged += this.OnMenuChanged;
+
+            // Hook DDFC RenderingPortrait event via public API
+            // Root cause bug portrait blank di daily dialogue:
+            // DDFC resolve TexturePath sendiri dari internal cache, ignore speaker.Portrait field.
+            // Fix: intercept event RenderingPortrait dan override TexturePath ke asset yang benar
+            // sebelum DDFC sempat render — berdasarkan LastAppearanceId NPC saat itu.
+            var ddfc = helper.ModRegistry
+                .GetApi<IDialogueDisplayApi>("Mangupix.DialogueDisplayFrameworkContinued");
+
+            if (ddfc != null)
+            {
+                ddfc.RenderingPortrait += this.OnDDFCRenderingPortrait;
+                this.Monitor.Log("Hooked into DDFC RenderingPortrait event successfully.", LogLevel.Info);
+            }
+            else
+            {
+                this.Monitor.Log(
+                    "DDFC API not found — portrait override via RenderingPortrait is inactive. " +
+                    "Portrait may appear blank on daily dialogue until DDFC is installed.",
+                    LogLevel.Warn);
+            }
         }
 
+        // =====================================================================
+        // DDFC PORTRAIT OVERRIDE
+        // =====================================================================
+
+        /// <summary>
+        /// Dipanggil DDFC sebelum portrait dirender ke layar.
+        /// Kita intercept di sini untuk memastikan TexturePath yang dipakai DDFC
+        /// selalu sesuai dengan Appearance aktif Mai (Spring/Fall/Winter/Beach/Work_Saloon/dll),
+        /// bukan dari cache internal DDFC yang bisa stale setelah location change.
+        /// </summary>
+        private void OnDDFCRenderingPortrait(object? sender, IRenderEventArgs<IPortraitData> e)
+        {
+            // Hanya handle Maisarah
+            NPC? speaker = e.DialogueBox?.characterDialogue?.speaker;
+            if (speaker == null || speaker.Name != "Maisarah") return;
+
+            // Resolve asset yang benar berdasarkan Appearance aktif
+            string appearanceId = speaker.LastAppearanceId ?? "";
+            string correctAsset = appearanceId switch
+            {
+                "Spring"            => "Portraits/Maisarah_Spring",
+                "Fall"              => "Portraits/Maisarah_Fall",
+                "Winter"            => "Portraits/Maisarah_Winter",
+                "Summer" or "Beach" => "Portraits/Maisarah_Beach",
+                "Work_Saloon"       => "Portraits/Maisarah_Work_Saloon",
+                "Work_Manor"        => "Portraits/Maisarah_Work_Manor",
+                _                   => "Portraits/Maisarah"
+            };
+
+            // Override TexturePath jika DDFC mau pakai asset yang salah/stale
+            if (e.Data.TexturePath != correctAsset)
+            {
+                this.Monitor.Log(
+                    $"[DDFC] Portrait path corrected: '{e.Data.TexturePath ?? "null"}' -> '{correctAsset}' | " +
+                    $"AppearanceId={appearanceId} | Location={speaker.currentLocation?.Name ?? "null"}",
+                    LogLevel.Debug);
+
+                e.Data.TexturePath = correctAsset;
+            }
+        }
+
+        // =====================================================================
+        // APPEARANCE / PORTRAIT RELOAD HANDLERS
+        // =====================================================================
+
+        /// <summary>
+        /// Reload portrait Mai saat farmer warp ke lokasi yang sama dengan Mai.
+        /// Mencegah portrait stale saat farmer baru tiba di lokasi yang sudah ditempati Mai.
+        /// </summary>
         private void OnPlayerWarped(object? sender, WarpedEventArgs e)
         {
-            // Digeneralisir - sebelumnya cuma ngecek "Saloon" doang, sekarang reload
-            // appearance-nya kapan pun player warp ke lokasi yang SAMA kayak Mai lagi
-            // berada (nutup kasus "farmer nyampe duluan/nyusul" buat Beach/ManorHouse juga,
-            // bukan cuma Saloon).
             NPC? maisarah = Game1.getCharacterFromName("Maisarah");
             if (maisarah != null && e.NewLocation?.Name == maisarah.currentLocation?.Name)
             {
@@ -113,32 +174,70 @@ namespace MaisarahServiceMenu
             }
         }
 
+        /// <summary>
+        /// Reload portrait Mai di awal setiap hari.
+        /// Mencegah stale portrait dari hari sebelumnya.
+        /// </summary>
         private void OnDayStarted(object? sender, DayStartedEventArgs e)
         {
             Game1.getCharacterFromName("Maisarah")?.reloadSprite(true);
         }
 
+        /// <summary>
+        /// Safety net: setiap kali dialogue box Mai kebuka, force reload sprite
+        /// dan invalidate CP cache portrait yang aktif.
+        /// Ini backup layer di atas DDFC hook — kalau DDFC hook berhasil,
+        /// fungsi ini tetap jalan tapi tidak akan mengubah hasil render.
+        /// </summary>
         private void OnMenuChanged(object? sender, MenuChangedEventArgs e)
         {
             if (e.NewMenu is DialogueBox dialogueBox)
             {
                 NPC? speaker = dialogueBox.characterDialogue?.speaker;
+                if (speaker == null || speaker.Name != "Maisarah") return;
 
-                if (speaker != null && speaker.Name == "Maisarah")
+                // Force reload sprite
+                speaker.reloadSprite(true);
+
+                // Resolve asset berdasarkan Appearance aktif
+                string appearanceId = speaker.LastAppearanceId ?? "";
+                string portraitAsset = appearanceId switch
                 {
-                    string portraitInfo = speaker.Portrait == null
-                        ? "NULL"
-                        : $"{speaker.Portrait.Width}x{speaker.Portrait.Height} (hash {speaker.Portrait.GetHashCode()})";
+                    "Spring"            => "Portraits/Maisarah_Spring",
+                    "Fall"              => "Portraits/Maisarah_Fall",
+                    "Winter"            => "Portraits/Maisarah_Winter",
+                    "Summer" or "Beach" => "Portraits/Maisarah_Beach",
+                    "Work_Saloon"       => "Portraits/Maisarah_Work_Saloon",
+                    "Work_Manor"        => "Portraits/Maisarah_Work_Manor",
+                    _                   => "Portraits/Maisarah"
+                };
 
-                    this.Monitor.Log(
-                        $"[DIAG] Dialogue box opened for Maisarah. Portrait={portraitInfo}, " +
-                        $"LastAppearanceId={speaker.LastAppearanceId ?? "null"}, " +
-                        $"currentLocation={speaker.currentLocation?.Name ?? "null"}",
-                        LogLevel.Debug);
-                }
+                // Invalidate CP cache supaya asset fresh di-reload
+                this.Helper.GameContent.InvalidateCache(portraitAsset);
+                this.Monitor.Log($"Requested cache invalidation for '{portraitAsset}'.", LogLevel.Trace);
+
+                // Log kondisi portrait saat dialogue terbuka untuk diagnostik
+                string portraitInfo = speaker.Portrait == null
+                    ? "NULL"
+                    : $"{speaker.Portrait.Width}x{speaker.Portrait.Height} (hash {speaker.Portrait.GetHashCode()})";
+
+                this.Monitor.Log(
+                    $"[DIAG] Dialogue box opened. Portrait={portraitInfo}, " +
+                    $"LastAppearanceId={appearanceId}, " +
+                    $"InvalidatedAsset={portraitAsset}, " +
+                    $"Location={speaker.currentLocation?.Name ?? "null"}",
+                    LogLevel.Debug);
             }
         }
 
+        // =====================================================================
+        // SAVE LOADED — PRELOAD ASSETS
+        // =====================================================================
+
+        /// <summary>
+        /// Preload semua portrait dan sprite Maisarah saat save di-load.
+        /// Mencegah first-dialogue blank karena asset belum pernah di-load ke memory.
+        /// </summary>
         private void OnSaveLoaded(object? sender, SaveLoadedEventArgs e)
         {
             foreach (string assetName in AppearanceAssetsToPreload)
@@ -149,42 +248,55 @@ namespace MaisarahServiceMenu
                 }
                 catch (System.Exception ex)
                 {
-                    // Kalau ada varian yang emang nggak dipake/nggak ke-generate (misal WorkOutfitEnabled=false),
-                    // ini bakal gagal load - itu normal, tinggal di-skip aja, bukan error fatal.
-                    this.Monitor.Log($"Skipped preloading '{assetName}' (probably not generated/enabled): {ex.Message}", LogLevel.Trace);
+                    this.Monitor.Log(
+                        $"Skipped preloading '{assetName}' (probably not generated/enabled): {ex.Message}",
+                        LogLevel.Trace);
                 }
             }
 
             this.Monitor.Log("Preloaded Maisarah appearance portraits/sprites.", LogLevel.Debug);
         }
 
+        // =====================================================================
+        // SERVICE SHOP TRIGGER ACTIONS
+        // =====================================================================
+
+        /// <summary>Buka service shop Maisarah. Delay 90 ticks agar dialogue box sempat tutup dulu.</summary>
         private bool OpenMaisarahShop(string[] args, TriggerActionContext context, out string error)
         {
             error = "";
-            this.shopOpenDelay = 90; // ~1.5 detik, biar dialogue box sempet keliatan dulu
+            this.shopOpenDelay = 90;
             return true;
         }
 
+        /// <summary>Trigger basic service event (Quickie). Apply buff Loosened dan play event 112244.</summary>
         private bool TriggerBasicEvent(string[] args, TriggerActionContext context, out string error)
         {
             error = "";
             this.Monitor.Log("Basic service purchased!", LogLevel.Debug);
             this.ClearHeldItem();
             Game1.player.applyBuff("maisarah_Loosened");
-            this.StartPreEventReaction("PreServiceBasic", "spacechase0.SpaceCore_PlayEvent 958600");
+            this.StartPreEventReaction("PreServiceBasic", "spacechase0.SpaceCore_PlayEvent 112244");
             return true;
         }
 
+        /// <summary>Trigger premium service event (Intimate). Apply buff Wrecked dan play event 112244.</summary>
         private bool TriggerPremiumEvent(string[] args, TriggerActionContext context, out string error)
         {
             error = "";
             this.Monitor.Log("Premium service purchased!", LogLevel.Debug);
             this.ClearHeldItem();
             Game1.player.applyBuff("maisarah_Wrecked");
-            this.StartPreEventReaction("PreServicePremium", "spacechase0.SpaceCore_PlayEvent 958600");
+            this.StartPreEventReaction("PreServicePremium", "spacechase0.SpaceCore_PlayEvent 112244");
             return true;
         }
 
+        /// <summary>
+        /// Hapus item yang baru dibeli dari cursor player via reflection.
+        /// Root cause: ShopMenu simpan item di field private "heldItem" (ISalable),
+        /// item baru pindah ke inventory setelah player klik — bukan otomatis.
+        /// Fix: null-kan heldItem langsung supaya item tidak muncul di inventory.
+        /// </summary>
         private void ClearHeldItem()
         {
             if (Game1.activeClickableMenu is ShopMenu shopMenu)
@@ -195,8 +307,10 @@ namespace MaisarahServiceMenu
             }
         }
 
-        /// <summary>Tutup shop, tampilin dialogue reaksi Maisarah, dan tunda action event
-        /// sampai player beneran nutup dialogue box-nya (bukan fixed delay).</summary>
+        /// <summary>
+        /// Tutup shop menu, push pre-event dialogue ke NPC, lalu tunggu dialogue ditutup
+        /// sebelum trigger event sesungguhnya. Ini agar ada "reaksi" Mai sebelum fade-to-black.
+        /// </summary>
         private void StartPreEventReaction(string dialogueKey, string eventActionString)
         {
             Game1.activeClickableMenu?.exitThisMenu();
@@ -218,46 +332,95 @@ namespace MaisarahServiceMenu
             this.pendingEvents.Add(new PendingEvent { ActionString = actionString, TicksToWait = 1 });
         }
 
+        // =====================================================================
+        // UPDATE TICKED — MAIN LOOP
+        // =====================================================================
+
         private void OnUpdateTicked(object? sender, UpdateTickedEventArgs e)
         {
-            // 0) Deteksi Mai PINDAH LOKASI SENDIRI lewat schedule-nya (bukan cuma player yang warp) -
-            //    tiap kali lokasinya beda dari yang terakhir ke-cek, paksa reload appearance-nya
-            //    di situ juga. Ini nutup celah yang kelewat sebelumnya (reload cuma ke-trigger
-            //    pas PLAYER warp ke Saloon, nggak ke-trigger pas Mai sendiri pindah ke lokasi lain
-            //    kayak Town lewat schedule).
+            // -----------------------------------------------------------------
+            // 0) Deteksi Mai pindah lokasi via schedule
+            // Dipakai untuk trigger reloadSprite saat Mai transit antar lokasi
+            // (misal: Custom_SaloonAttic -> Saloon -> Town di Minggu pagi)
+            // -----------------------------------------------------------------
             NPC? maisarahForLocationCheck = Game1.getCharacterFromName("Maisarah");
             string? currentMaisarahLocation = maisarahForLocationCheck?.currentLocation?.Name;
+
             if (currentMaisarahLocation != this.lastKnownMaisarahLocation)
             {
+                this.Monitor.Log(
+                    $"[DIAG] Mai location changed: '{this.lastKnownMaisarahLocation ?? "null"}' -> " +
+                    $"'{currentMaisarahLocation ?? "null"}' | " +
+                    $"Game1.ticks={Game1.ticks} | " +
+                    $"LastAppearanceId={maisarahForLocationCheck?.LastAppearanceId ?? "null"}",
+                    LogLevel.Debug);
+
                 this.lastKnownMaisarahLocation = currentMaisarahLocation;
                 maisarahForLocationCheck?.reloadSprite(true);
-                this.pendingAppearanceRecheckTicks = 30; // ~0.5 detik - second chance kalau attempt pertama kejeblos race condition
+
+                // Reset counter lama dulu biar second-chance lama tidak overlap
+                this.pendingAppearanceRecheckTicks = -1;
+                this.pendingAppearanceRecheckTicks = 30;
             }
 
-            // Second-chance reload: nembak lagi reloadSprite beberapa tick abis transisi,
-            // buat nangkep kondisi yang udah settle kalau attempt pertama (di atas) telat/salah resolve.
+            // -----------------------------------------------------------------
+            // 0a) Second-chance reload setelah location change
+            // Diberikan jeda 30 ticks agar Appearance system DDFC sempat
+            // re-evaluate kondisi sebelum reloadSprite kedua dipanggil.
+            // -----------------------------------------------------------------
             if (this.pendingAppearanceRecheckTicks > 0)
             {
                 this.pendingAppearanceRecheckTicks--;
                 if (this.pendingAppearanceRecheckTicks == 0)
                 {
-                    Game1.getCharacterFromName("Maisarah")?.reloadSprite(true);
+                    NPC? maiRecheck = Game1.getCharacterFromName("Maisarah");
+                    maiRecheck?.reloadSprite(true);
+
+                    this.Monitor.Log(
+                        $"[DIAG] Second-chance reloadSprite fired | " +
+                        $"LastAppearanceId={maiRecheck?.LastAppearanceId ?? "null"} | " +
+                        $"Location={maiRecheck?.currentLocation?.Name ?? "null"}",
+                        LogLevel.Debug);
                 }
             }
 
-            // 0b) Deteksi "ada EVENT APAPUN yang barusan kelar" (bukan cuma event kita sendiri,
-            //     termasuk event NPC lain yang lewat/di-skip). Event manapun bisa ikut ngerusak
-            //     state portrait/sprite Mai walau lokasinya nggak berubah nama, jadi poll di atas
-            //     nggak nangkep - ini jaring pengaman tambahan buat kasus itu.
+            // -----------------------------------------------------------------
+            // 0b) Deteksi event yang baru selesai
+            // Filter ketat: hanya reload Mai jika event yang selesai terjadi
+            // di lokasi yang sama dengan farmer. Ini mencegah random Town events
+            // (toko buku, dll) dari memicu reload Mai yang tidak perlu dan
+            // menyebabkan race condition dengan Appearance system.
+            // -----------------------------------------------------------------
             bool isAnyEventRunningNow = Game1.CurrentEvent != null || Game1.eventUp;
             if (this.wasAnyEventRunningLastTick && !isAnyEventRunningNow)
             {
-                Game1.getCharacterFromName("Maisarah")?.reloadSprite(true);
-                this.pendingAppearanceRecheckTicks = 30; // second chance juga buat kasus ini
+                NPC? mai = Game1.getCharacterFromName("Maisarah");
+                bool maiWasInSameLocation = mai?.currentLocation?.Name == Game1.currentLocation?.Name;
+
+                if (maiWasInSameLocation)
+                {
+                    mai?.reloadSprite(true);
+                    this.pendingAppearanceRecheckTicks = 30;
+
+                    this.Monitor.Log(
+                        $"[DIAG] Event ended, Mai in same location — reloadSprite triggered | " +
+                        $"Location={mai?.currentLocation?.Name ?? "null"}",
+                        LogLevel.Debug);
+                }
+                else
+                {
+                    this.Monitor.Log(
+                        $"[DIAG] Event ended but Mai NOT in same location as farmer — skipping reload | " +
+                        $"Mai={mai?.currentLocation?.Name ?? "null"}, " +
+                        $"Farmer={Game1.currentLocation?.Name ?? "null"}",
+                        LogLevel.Debug);
+                }
             }
             this.wasAnyEventRunningLastTick = isAnyEventRunningNow;
 
-            // 1) Delay buka shop abis $action dialogue Saloon
+            // -----------------------------------------------------------------
+            // 1) Delay buka shop (90 ticks setelah trigger action)
+            // -----------------------------------------------------------------
             if (this.shopOpenDelay > 0)
             {
                 this.shopOpenDelay--;
@@ -268,63 +431,70 @@ namespace MaisarahServiceMenu
                 }
             }
 
-            // 2) Nunggu dialogue reaksi PRE-event ditutup player, baru start event-nya
+            // -----------------------------------------------------------------
+            // 2) Tunggu pre-event dialogue ditutup player
+            // Setelah player tutup dialogue, baru trigger actual event.
+            // -----------------------------------------------------------------
             if (this.waitingForPreEventDialogueClose)
             {
                 bool dialogueStillUp = Game1.activeClickableMenu is DialogueBox || Game1.dialogueUp;
                 if (!dialogueStillUp)
                 {
                     this.waitingForPreEventDialogueClose = false;
-                    this.waitingForEventToStart = true; // tunggu event beneran mulai dulu
+                    this.waitingForEventToStart = true;
                     this.QueueEvent(this.pendingPreEventActionString);
                 }
             }
 
-            // 2b) Begitu event beneran mulai (CurrentEvent non-null), baru pindah ke mode "nunggu selesai"
+            // -----------------------------------------------------------------
+            // 2b) Deteksi event mulai (setelah di-queue)
+            // -----------------------------------------------------------------
             if (this.waitingForEventToStart && (Game1.CurrentEvent != null || Game1.eventUp))
             {
                 this.waitingForEventToStart = false;
                 this.waitingForEventToFinish = true;
             }
 
-            // 3) Deteksi event yang lagi jalan udah kelar (CurrentEvent balik null),
-            //    tapi kasih buffer dulu biar nggak numpuk sama warp/fade abis event
+            // -----------------------------------------------------------------
+            // 3) Deteksi event selesai → trigger post-event emote delay
+            // -----------------------------------------------------------------
             if (this.waitingForEventToFinish && Game1.CurrentEvent == null && !Game1.eventUp)
             {
                 this.waitingForEventToFinish = false;
-                this.postEventEmoteDelay = 40; // ~0.66 detik, sesuaikan kalau masih numpuk/kelamaan
+                this.postEventEmoteDelay = 40;
             }
 
+            // Post-event: reload portrait dan doEmote heart setelah 40 ticks
             if (this.postEventEmoteDelay > 0)
             {
                 this.postEventEmoteDelay--;
                 if (this.postEventEmoteDelay == 0)
                 {
                     NPC? maisarah = Game1.getCharacterFromName("Maisarah");
-
-                    // Maksa dia re-evaluate Appearance (Data/Characters) sekarang juga,
-                    // biar Portrait/Sprite field-nya udah ke-assign ulang yang bener (Work_Saloon dkk)
-                    // SEBELUM player sempet buka dialog lagi abis warp. Ini beda sama preload asset -
-                    // preload cuma nyiapin file-nya di cache, reloadSprite ini yang beneran maksa
-                    // reassignment field Portrait/Sprite si NPC-nya sendiri.
-                    // onlyAppearance: true -> nggak ganggu data lain (posisi, schedule, dst).
                     maisarah?.reloadSprite(true);
 
                     if (maisarah != null)
                     {
                         string portraitInfo = maisarah.Portrait == null
                             ? "NULL"
-                            : $"{maisarah.Portrait.Width}x{maisarah.Portrait.Height} (hash {maisarah.Portrait.GetHashCode()})";
+                            : $"{maisarah.Portrait.Width}x{maisarah.Portrait.Height} " +
+                              $"(hash {maisarah.Portrait.GetHashCode()})";
+
                         this.Monitor.Log(
-                            $"[DIAG] Abis reloadSprite: Portrait={portraitInfo}, LastAppearanceId={maisarah.LastAppearanceId ?? "null"}, currentLocation={maisarah.currentLocation?.Name ?? "null"}",
+                            $"[DIAG] Post-event reloadSprite: Portrait={portraitInfo}, " +
+                            $"LastAppearanceId={maisarah.LastAppearanceId ?? "null"}, " +
+                            $"Location={maisarah.currentLocation?.Name ?? "null"}",
                             LogLevel.Debug);
                     }
 
-                    maisarah?.doEmote(20); // heart
+                    // Heart emote sebagai lightweight post-service feedback
+                    maisarah?.doEmote(20);
                 }
             }
 
-            // 4) Proses pending action (start event, dst) — tetap sama kayak sebelumnya
+            // -----------------------------------------------------------------
+            // 4) Proses pending events (delayed trigger actions)
+            // -----------------------------------------------------------------
             for (int i = this.pendingEvents.Count - 1; i >= 0; i--)
             {
                 var pending = this.pendingEvents[i];
@@ -332,9 +502,12 @@ namespace MaisarahServiceMenu
 
                 if (pending.TicksToWait <= 0)
                 {
-                    if (!TriggerActionManager.TryRunAction(pending.ActionString, out string error, out System.Exception? ex))
+                    if (!TriggerActionManager.TryRunAction(
+                        pending.ActionString, out string error, out System.Exception? ex))
                     {
-                        this.Monitor.Log($"Failed running delayed action '{pending.ActionString}': {error}", LogLevel.Error);
+                        this.Monitor.Log(
+                            $"Failed running delayed action '{pending.ActionString}': {error}",
+                            LogLevel.Error);
                     }
 
                     this.pendingEvents.RemoveAt(i);
