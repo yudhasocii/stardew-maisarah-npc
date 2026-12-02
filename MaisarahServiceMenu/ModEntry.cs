@@ -6,6 +6,7 @@ using StardewValley;
 using StardewValley.Delegates;
 using StardewValley.Menus;
 using StardewValley.Triggers;
+using DialogueDisplayFramework;
 
 namespace MaisarahServiceMenu
 {

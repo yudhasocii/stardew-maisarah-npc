@@ -3,7 +3,7 @@ using StardewValley.BellsAndWhistles;
 using StardewValley.Menus;
 using System;
 
-namespace MaisarahServiceMenu
+namespace DialogueDisplayFramework
 {
     public interface IDialogueDisplayApi
     {
