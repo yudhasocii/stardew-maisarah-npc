@@ -250,8 +250,10 @@
          "Action": "EditData",
          "Target": "Strings/Schedules/Maisarah",
          "Entries": {
-            "morning_after.000": "{{i18n:morning_after.000}}",
-            "still_sleeping.000": "{{i18n:still_sleeping.000}}",
+            "morning_after.000": "{{i18n:sched_morning_after.000}}",
+            "still_sleeping.000": "{{i18n:sched_still_sleeping.000}}",
+            "praying.000": "{{i18n:sched_praying.000}}",
+            "comcenter_lewis.000": "{{i18n:sched_comcenter_lewis.000}}",
             "drink.000": "{{i18n:sched_drink.000}}",
             "rain.000": "{{i18n:sched_rain.000}}",
             "summer.000": "{{i18n:sched_summer.000}}",
@@ -261,6 +263,26 @@
             "winter.000": "{{i18n:sched_winter.000}}",
             "winter.001": "{{i18n:sched_winter.001}}",
             "marriage.000": "{{i18n:sched_marriage.000}}"
+         }
+      },
+      {
+         "Action": "EditData",
+         "Target": "Characters/schedules/Maisarah",
+         "When": {
+            "IsCommunityCenterComplete": "true"
+         },
+         "Entries": {
+            "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 CommunityCenter 54 6 0 \"Strings\\schedules\\Maisarah:comcenter_lewis.000\"/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+         }
+      },
+      {
+         "Action": "EditData",
+         "Target": "Characters/schedules/Maisarah",
+         "When": {
+            "IsCommunityCenterComplete": "false"
+         },
+         "Entries": {
+            "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 Beach 48 19 2/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
          }
       },
       {
