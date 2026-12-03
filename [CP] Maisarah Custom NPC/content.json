@@ -264,10 +264,11 @@
             "fall.001": "{{i18n:sched_fall.001}}",
             "winter.000": "{{i18n:sched_winter.000}}",
             "winter.001": "{{i18n:sched_winter.001}}",
-            "marriage.000": "{{i18n:sched_marriage.000}}",
+            "marriage.000": "{{i18n:sched_marriage.000}}"
          }
       },
       {
+         "LogName": "Maisarah Schedule - spring_Sun (CC Complete)",
          "Action": "EditData",
          "Target": "Characters/schedules/Maisarah",
          "When": {
@@ -278,6 +279,7 @@
          }
       },
       {
+         "LogName": "Maisarah Schedule - spring_Sun (CC Incomplete)",
          "Action": "EditData",
          "Target": "Characters/schedules/Maisarah",
          "When": {
@@ -287,7 +289,8 @@
             "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 Beach 48 19 2/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
          }
       },
-            {
+      {
+         "LogName": "Maisarah Schedule - Community Center Day",
          "Action": "EditData",
          "Target": "Characters/schedules/Maisarah",
          "When": {
@@ -585,23 +588,6 @@
       },
       {
          "LogName": "Jodi comment on Mai - Saturday (all rotation slots)",
-         "Action": "EditData",
-         "Target": "Characters/Dialogue/Jodi",
-         "Entries": {
-            "Sat": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
-            "Sat2": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
-            "Sat4": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
-            "Sat6": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
-            "Sat8": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
-            "Sat10": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2"
-         },
-         "When": {
-            "Hearts:Maisarah": "{{Range: 0, 4}}"
-         },
-         "Priority": "Late"
-      },
-      {
-         "LogName": "Sandy sat visit - Saturday (all rotation slots)",
          "Action": "EditData",
          "Target": "Characters/Dialogue/Jodi",
          "Entries": {

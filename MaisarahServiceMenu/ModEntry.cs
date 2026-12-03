@@ -62,7 +62,14 @@ namespace MaisarahServiceMenu
         private bool waitingForEventToFinish = false;
         private int postEventEmoteDelay = -1;
 
+        // --- NPC cache ---
+        /// <summary>Cached reference ke NPC Maisarah. Di-refresh saat SaveLoaded dan DayStarted.</summary>
+        private NPC? cachedMaisarah = null;
+
         // --- Portrait / Appearance tracking ---
+        /// <summary>Guard flag — pastikan InvalidateCache + reloadSprite cuma jalan sekali per dialogue session.</summary>
+        private bool hasReloadedForCurrentDialogue = false;
+
         /// <summary>Lokasi Mai terakhir yang diketahui. Dipakai buat deteksi perpindahan lokasi via schedule.</summary>
         private string? lastKnownMaisarahLocation = null;
 
@@ -168,10 +175,11 @@ namespace MaisarahServiceMenu
         /// </summary>
         private void OnPlayerWarped(object? sender, WarpedEventArgs e)
         {
-            NPC? maisarah = Game1.getCharacterFromName("Maisarah");
-            if (maisarah != null && e.NewLocation?.Name == maisarah.currentLocation?.Name)
+            // Refresh cache saat warp — lokasi NPC bisa berubah
+            this.cachedMaisarah = Game1.getCharacterFromName("Maisarah");
+            if (this.cachedMaisarah != null && e.NewLocation?.Name == this.cachedMaisarah.currentLocation?.Name)
             {
-                maisarah.reloadSprite(true);
+                this.cachedMaisarah.reloadSprite(true);
             }
         }
 
@@ -181,7 +189,8 @@ namespace MaisarahServiceMenu
         /// </summary>
         private void OnDayStarted(object? sender, DayStartedEventArgs e)
         {
-            Game1.getCharacterFromName("Maisarah")?.reloadSprite(true);
+            this.cachedMaisarah = Game1.getCharacterFromName("Maisarah");
+            this.cachedMaisarah?.reloadSprite(true);
         }
 
         /// <summary>
@@ -192,10 +201,21 @@ namespace MaisarahServiceMenu
         /// </summary>
         private void OnMenuChanged(object? sender, MenuChangedEventArgs e)
         {
+            // Reset flag saat dialogue tutup
+            if (e.OldMenu is DialogueBox && e.NewMenu is not DialogueBox)
+            {
+                this.hasReloadedForCurrentDialogue = false;
+                return;
+            }
+
             if (e.NewMenu is DialogueBox dialogueBox)
             {
                 NPC? speaker = dialogueBox.characterDialogue?.speaker;
                 if (speaker == null || speaker.Name != "Maisarah") return;
+
+                // Guard — cuma reload sekali per dialogue session
+                if (this.hasReloadedForCurrentDialogue) return;
+                this.hasReloadedForCurrentDialogue = true;
 
                 // Force reload sprite
                 speaker.reloadSprite(true);
@@ -215,19 +235,6 @@ namespace MaisarahServiceMenu
 
                 // Invalidate CP cache supaya asset fresh di-reload
                 this.Helper.GameContent.InvalidateCache(portraitAsset);
-                this.Monitor.Log($"Requested cache invalidation for '{portraitAsset}'.", LogLevel.Trace);
-
-                // Log kondisi portrait saat dialogue terbuka untuk diagnostik
-                string portraitInfo = speaker.Portrait == null
-                    ? "NULL"
-                    : $"{speaker.Portrait.Width}x{speaker.Portrait.Height} (hash {speaker.Portrait.GetHashCode()})";
-
-                this.Monitor.Log(
-                    $"[DIAG] Dialogue box opened. Portrait={portraitInfo}, " +
-                    $"LastAppearanceId={appearanceId}, " +
-                    $"InvalidatedAsset={portraitAsset}, " +
-                    $"Location={speaker.currentLocation?.Name ?? "null"}",
-                    LogLevel.Debug);
             }
         }
 
@@ -255,6 +262,7 @@ namespace MaisarahServiceMenu
                 }
             }
 
+            this.cachedMaisarah = Game1.getCharacterFromName("Maisarah");
             this.Monitor.Log("Preloaded Maisarah appearance portraits/sprites.", LogLevel.Debug);
         }
 
@@ -303,7 +311,7 @@ namespace MaisarahServiceMenu
             if (Game1.activeClickableMenu is ShopMenu shopMenu)
             {
                 var heldItemField = this.Helper.Reflection.GetField<ISalable>(shopMenu, "heldItem");
-                heldItemField.SetValue(null);
+                heldItemField.SetValue(null!);
                 this.Monitor.Log("Cleared held item from shop menu.", LogLevel.Debug);
             }
         }
@@ -340,28 +348,22 @@ namespace MaisarahServiceMenu
         private void OnUpdateTicked(object? sender, UpdateTickedEventArgs e)
         {
             // -----------------------------------------------------------------
-            // 0) Deteksi Mai pindah lokasi via schedule
+            // 0) Deteksi Mai pindah lokasi via schedule — throttle tiap 30 ticks
             // Dipakai untuk trigger reloadSprite saat Mai transit antar lokasi
             // (misal: Custom_SaloonAttic -> Saloon -> Town di Minggu pagi)
             // -----------------------------------------------------------------
-            NPC? maisarahForLocationCheck = Game1.getCharacterFromName("Maisarah");
-            string? currentMaisarahLocation = maisarahForLocationCheck?.currentLocation?.Name;
-
-            if (currentMaisarahLocation != this.lastKnownMaisarahLocation)
+            if (e.IsMultipleOf(30))
             {
-                this.Monitor.Log(
-                    $"[DIAG] Mai location changed: '{this.lastKnownMaisarahLocation ?? "null"}' -> " +
-                    $"'{currentMaisarahLocation ?? "null"}' | " +
-                    $"Game1.ticks={Game1.ticks} | " +
-                    $"LastAppearanceId={maisarahForLocationCheck?.LastAppearanceId ?? "null"}",
-                    LogLevel.Debug);
+                string? currentMaisarahLocation = this.cachedMaisarah?.currentLocation?.Name;
 
-                this.lastKnownMaisarahLocation = currentMaisarahLocation;
-                maisarahForLocationCheck?.reloadSprite(true);
+                if (currentMaisarahLocation != this.lastKnownMaisarahLocation)
+                {
+                    this.lastKnownMaisarahLocation = currentMaisarahLocation;
+                    this.cachedMaisarah?.reloadSprite(true);
 
-                // Reset counter lama dulu biar second-chance lama tidak overlap
-                this.pendingAppearanceRecheckTicks = -1;
-                this.pendingAppearanceRecheckTicks = 30;
+                    // Reset dan set second-chance counter
+                    this.pendingAppearanceRecheckTicks = 30;
+                }
             }
 
             // -----------------------------------------------------------------
@@ -374,14 +376,7 @@ namespace MaisarahServiceMenu
                 this.pendingAppearanceRecheckTicks--;
                 if (this.pendingAppearanceRecheckTicks == 0)
                 {
-                    NPC? maiRecheck = Game1.getCharacterFromName("Maisarah");
-                    maiRecheck?.reloadSprite(true);
-
-                    this.Monitor.Log(
-                        $"[DIAG] Second-chance reloadSprite fired | " +
-                        $"LastAppearanceId={maiRecheck?.LastAppearanceId ?? "null"} | " +
-                        $"Location={maiRecheck?.currentLocation?.Name ?? "null"}",
-                        LogLevel.Debug);
+                    this.cachedMaisarah?.reloadSprite(true);
                 }
             }
 
@@ -395,26 +390,13 @@ namespace MaisarahServiceMenu
             bool isAnyEventRunningNow = Game1.CurrentEvent != null || Game1.eventUp;
             if (this.wasAnyEventRunningLastTick && !isAnyEventRunningNow)
             {
-                NPC? mai = Game1.getCharacterFromName("Maisarah");
-                bool maiWasInSameLocation = mai?.currentLocation?.Name == Game1.currentLocation?.Name;
+                bool maiWasInSameLocation =
+                    this.cachedMaisarah?.currentLocation?.Name == Game1.currentLocation?.Name;
 
                 if (maiWasInSameLocation)
                 {
-                    mai?.reloadSprite(true);
+                    this.cachedMaisarah?.reloadSprite(true);
                     this.pendingAppearanceRecheckTicks = 30;
-
-                    this.Monitor.Log(
-                        $"[DIAG] Event ended, Mai in same location — reloadSprite triggered | " +
-                        $"Location={mai?.currentLocation?.Name ?? "null"}",
-                        LogLevel.Debug);
-                }
-                else
-                {
-                    this.Monitor.Log(
-                        $"[DIAG] Event ended but Mai NOT in same location as farmer — skipping reload | " +
-                        $"Mai={mai?.currentLocation?.Name ?? "null"}, " +
-                        $"Farmer={Game1.currentLocation?.Name ?? "null"}",
-                        LogLevel.Debug);
                 }
             }
             this.wasAnyEventRunningLastTick = isAnyEventRunningNow;
@@ -471,25 +453,8 @@ namespace MaisarahServiceMenu
                 this.postEventEmoteDelay--;
                 if (this.postEventEmoteDelay == 0)
                 {
-                    NPC? maisarah = Game1.getCharacterFromName("Maisarah");
-                    maisarah?.reloadSprite(true);
-
-                    if (maisarah != null)
-                    {
-                        string portraitInfo = maisarah.Portrait == null
-                            ? "NULL"
-                            : $"{maisarah.Portrait.Width}x{maisarah.Portrait.Height} " +
-                              $"(hash {maisarah.Portrait.GetHashCode()})";
-
-                        this.Monitor.Log(
-                            $"[DIAG] Post-event reloadSprite: Portrait={portraitInfo}, " +
-                            $"LastAppearanceId={maisarah.LastAppearanceId ?? "null"}, " +
-                            $"Location={maisarah.currentLocation?.Name ?? "null"}",
-                            LogLevel.Debug);
-                    }
-
-                    // Heart emote sebagai lightweight post-service feedback
-                    maisarah?.doEmote(20);
+                    this.cachedMaisarah?.reloadSprite(true);
+                    this.cachedMaisarah?.doEmote(20);
                 }
             }
 
