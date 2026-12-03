@@ -254,6 +254,8 @@
             "still_sleeping.000": "{{i18n:sched_still_sleeping.000}}",
             "praying.000": "{{i18n:sched_praying.000}}",
             "comcenter_lewis.000": "{{i18n:sched_comcenter_lewis.000}}",
+            "sched_comcenter_day.000": "{{i18n:sched_comcenter_day.000}}",
+            "sched_comcenter_day.001": "{{i18n:sched_comcenter_day.001}}",
             "drink.000": "{{i18n:sched_drink.000}}",
             "rain.000": "{{i18n:sched_rain.000}}",
             "summer.000": "{{i18n:sched_summer.000}}",
@@ -262,7 +264,7 @@
             "fall.001": "{{i18n:sched_fall.001}}",
             "winter.000": "{{i18n:sched_winter.000}}",
             "winter.001": "{{i18n:sched_winter.001}}",
-            "marriage.000": "{{i18n:sched_marriage.000}}"
+            "marriage.000": "{{i18n:sched_marriage.000}}",
          }
       },
       {
@@ -283,6 +285,18 @@
          },
          "Entries": {
             "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 Beach 48 19 2/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+         }
+      },
+            {
+         "Action": "EditData",
+         "Target": "Characters/schedules/Maisarah",
+         "When": {
+            "HasMod": "FlashShifter.StardewValleyExpandedCP",
+            "Day": "22",
+            "IsCommunityCenterComplete": "true"
+         },
+         "Entries": {
+            "spring_Mon": "600 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/1000 CommunityCenter 25 10 0 \"Strings\\schedules\\Maisarah:sched_comcenter_day.000\"/1400 CommunityCenter 7 7 2 maisarah_solicit \"Strings\\schedules\\Maisarah:sched_comcenter_day.001\"/1600 Saloon 20 19 2 maisarah_solicit/2300 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
          }
       },
       {
