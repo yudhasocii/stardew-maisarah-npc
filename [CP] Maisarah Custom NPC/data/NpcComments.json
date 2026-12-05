@@ -1,0 +1,100 @@
+{
+   "Changes":   [
+      {
+         "LogName": "Jodi comment on Mai - low hearts",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Jodi",
+         "Entries": {
+            "Sat": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat2": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat4": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat6": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat8": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat10": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2"
+         },
+         "When": {
+            "Hearts:Maisarah": "{{Range: 0, 4}}"
+         },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - base",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Heh. That girl's got a mouth on her that could make a sailor blush, and believe me son, I've heard plenty."
+         },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - dating",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Heh heh. Best damn catch I ever heard of, and I didn't even need bait for that one$1#$b#You ever shuck an oyster, son? Sweetest damn meat in the whole ocean. Heh, I bet you know exactly what I'm talkin' about.$1#$b#Tighter than a fresh clam shell, I'd wager. Heh heh heh. Fifty years fishin', and I never found anything that pulled back on the line quite like that.$1#$b#Prime catch, boy. Firm, plump, and I bet she's sweeter than any scallop I ever pulled outta these waters."
+         },
+         "When": { "Relationship:Maisarah": "Dating" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - engaged",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Puttin' a ring on that? Ha! Takes bigger balls than reeling in a legendary fish, son. Bigger balls."
+         },
+         "When": { "Relationship:Maisarah": "Engaged" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - married",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Heh, congrats, kid. You strong enough for her though? $1#$b#'Cause I can teach you a position or two we used to do down at the dock, if you're strugglin'.$1#$b#She still takin' appointments, or you finally reeled that one all the way in for good?$1#$b#Heh heh, don't look at me like that. I'm just an old man offerin' free advice.$1#$e#You ever need backup, boy, you know where to find me. Purely for teachin' purposes, of course. Heh heh heh.$1#$b#Married life treatin' you good? You look tired. Good tired, or 'she's still got a client list' tired?"
+         },
+         "When": { "Relationship:Maisarah": "Married" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "George comment on Mai - base",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "Mmph. Tell that girl of yours she walks past my window a bit too fast for an old man's heart to handle."
+         },
+         "When": { "Hearts:Maisarah": "{{Range: 5, 14}}" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "George comment on Mai - dating",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "You're courtin' that girl? Hmph. Didn't think you had it in you."
+         },
+         "When": { "Relationship:Maisarah": "Dating" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "George comment on Mai - engaged",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "Marrying her, are you? Hmph. Guess miracles do happen."
+         },
+         "When": { "Relationship:Maisarah": "Engaged" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "George comment on Mai - married",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "Married now, huh. Hmph. She's too good for you, but I suppose that's every marriage in this town."
+         },
+         "When": { "Relationship:Maisarah": "Married" },
+         "Priority": "Late"
+      }
+   ]
+}

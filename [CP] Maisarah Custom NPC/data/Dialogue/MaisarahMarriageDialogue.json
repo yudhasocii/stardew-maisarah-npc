@@ -7,7 +7,7 @@
       "Action": "EditData",
       "Target": "Characters/Dialogue/MarriageDialogueMaisarah",
       "Entries": {
-
+        "spring_14": "The Desert Festival?! Like, actually going tomorrow?$1#$b#Oh I am absolutely coming.$2#$b#It's Friday, I can make it work.$0#$b#You know it's going to be HOT out there...$4#$b#I'm going to sweat through whatever I wear.$2#$b#...which is exactly why I'm wearing something thin.$4#$b#Are you showing me off, or just bad at planning?$2#$b#Either way — give me twenty minutes.$1#$b#I'll make it worth the trip.$4",
         "Rainy_Day_0": "{{i18n:Rainy_Day_0}}",
         "Rainy_Day_1": "{{i18n:Rainy_Day_1}}",
         "Rainy_Day_2": "{{i18n:Rainy_Day_2}}",

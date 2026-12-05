@@ -5,69 +5,69 @@
 			"LogName": "Egg Festival",
 			"Action": "EditData",
 			"Target": "Data/Festivals/spring13",
-			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
-			"TextOperations":
-   			[
-   				//SetUp
+			"When": { 
+				"HasMod": "!FlashShifter.StardewValleyExpandedCP" 
+			},
+			"TextOperations": [
 				{
-   				    "Operation": "Append",
-   				    "Target": ["Entries", "Set-Up_additionalCharacters"],
-   				    "Value": "Maisarah 25 59 right",
-   				    "Delimiter": "/"
+					"Operation": "Append",
+					"Target": ["Entries", "Set-Up_additionalCharacters"],
+					"Value": "Maisarah 21 53 up",
+					"Delimiter": "/"
 				},
 				{
-                    "Operation": "Append",
-                    "Target": [ "Entries", "MainEvent_additionalCharacters" ],
-                    "Value": "Maisarah 26 62 down",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 37 60 left",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": [ "Entries", "MainEvent_additionalCharacters_y2" ],
-                    "Value": "Maisarah 24 69 right",
-                    "Delimiter": "/"
-                },
-			],
+					"Operation": "Append",
+					"Target": ["Entries", "MainEvent_additionalCharacters"],
+					"Value": "Maisarah 32 64 down",
+					"Delimiter": "/"
+				},
+				{
+					"Operation": "Append",
+					"Target": ["Entries", "Set-Up_additionalCharacters_y2"],
+					"Value": "Maisarah 17 58 down",
+					"Delimiter": "/"
+				},
+				{
+					"Operation": "Append",
+					"Target": ["Entries", "MainEvent_additionalCharacters_y2"],
+					"Value": "Maisarah 32 64 down",
+					"Delimiter": "/"
+				}
+			]
 		},
 		{	
-			"LogName": "Egg Festival - SVE compat",
+			"LogName": "Egg Festival - SVE Compatible",
 			"Action": "EditData",
 			"Target": "Data/Festivals/spring13",
-			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true},
-			"TextOperations":
-   			[
-   				//SetUp
+			"When": { 
+				"HasMod": "FlashShifter.StardewValleyExpandedCP" 
+			},
+			"TextOperations": [
 				{
-   				    "Operation": "Append",
-   				    "Target": ["Entries", "Set-Up_additionalCharacters"],
-   				    "Value": "Maisarah 25 59 right",
-   				    "Delimiter": "/"
+					"Operation": "Append",
+					"Target": ["Entries", "Set-Up_additionalCharacters"],
+					"Value": "Maisarah 21 53 up",
+					"Delimiter": "/"
 				},
 				{
-                    "Operation": "Append",
-                    "Target": [ "Entries", "MainEvent_additionalCharacters" ],
-                    "Value": "Maisarah 38 68 left",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 37 60 left",
-                    "Delimiter": "/"
-                },
-                {
-                    "Operation": "Append",
-                    "Target": [ "Entries", "MainEvent_additionalCharacters_y2" ],
-                    "Value": "Maisarah 24 69 right",
-                    "Delimiter": "/"
-                },
-			],
+					"Operation": "Append",
+					"Target": ["Entries", "MainEvent_additionalCharacters"],
+					"Value": "Maisarah 35 69 left",
+					"Delimiter": "/"
+				},
+				{
+					"Operation": "Append",
+					"Target": ["Entries", "Set-Up_additionalCharacters_y2"],
+					"Value": "Maisarah 17 58 down",
+					"Delimiter": "/"
+				},
+				{
+					"Operation": "Append",
+					"Target": ["Entries", "MainEvent_additionalCharacters_y2"],
+					"Value": "Maisarah 32 64 down",
+					"Delimiter": "/"
+				}
+			]
 		},
 		{
 			"LogName": "Egg Festival - Dialogue",
@@ -215,7 +215,7 @@
 			],
 		},
 		{	
-			"LogName": "Dance of the Moonlight Jellies - SVE compat",
+			"LogName": "Dance of the Moonlight Jellies - SVE Compatible",
 			"Action": "EditData",
 			"Target": "Data/Festivals/summer28",
 			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true},

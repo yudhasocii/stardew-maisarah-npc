@@ -1,0 +1,103 @@
+{
+   "Changes": [
+      {
+         "LogName": "Maisarah Buff Collections",
+         "Action": "EditData",
+         "Target": "Data/Buffs",
+         "Entries": {
+            "maisarah_RiledUp": {
+               "DisplayName": "{{i18n:RiledUpBuff.DisplayName}}",
+               "Description": "{{i18n:RiledUpBuff.Description}}",
+               "Duration": 504000,
+               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\PigSnoutBuffIcon",
+               "IconSpriteIndex": 0,
+               "Effects": {
+                  "Speed": 1.0
+               }
+            },
+            "maisarah_Loosened": {
+               "DisplayName": "{{i18n:LoosenedBuff.DisplayName}}",
+               "Description": "{{i18n:LoosenedBuff.Description}}",
+               "Duration": 420000,
+               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\LipsBuffIcon",
+               "IconSpriteIndex": 0,
+               "Effects": {
+                  "Speed": 1.0
+               }
+            },
+            "maisarah_Wrecked": {
+               "DisplayName": "{{i18n:WreckedBuff.DisplayName}}",
+               "Description": "{{i18n:WreckedBuff.Description}}",
+               "Duration": -2,
+               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\UterusBuffIcon",
+               "IconSpriteIndex": 0,
+               "Effects": {
+                  "Speed": 1.0,
+                  "Luck": 1.0
+               }
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Service Items",
+         "Action": "EditData",
+         "Target": "Data/Objects",
+         "Entries": {
+            "yudhasocii.MaisarahNPC_BasicService": {
+               "Name": "yudhasocii.MaisarahNPC_BasicService",
+               "DisplayName": "Quickie",
+               "Description": "A voucher for tonight.",
+               "Type": "Basic",
+               "Price": 0,
+               "Texture": "Mods/yudhasocii.MaisarahNPC/LipsBuffIcon",
+               "SpriteIndex": 0
+            },
+            "yudhasocii.MaisarahNPC_PremiumService": {
+               "Name": "yudhasocii.MaisarahNPC_PremiumService",
+               "DisplayName": "Intimate",
+               "Description": "A voucher for the full experience.",
+               "Type": "Basic",
+               "Price": 0,
+               "Texture": "Mods/yudhasocii.MaisarahNPC/UterusBuffIcon",
+               "SpriteIndex": 0
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Service Shop",
+         "Action": "EditData",
+         "Target": "Data/Shops",
+         "Entries": {
+            "yudhasocii.MaisarahNPC_ServiceShop": {
+               "Owners": [
+               {
+                  "Name": "Maisarah",
+                  "Portrait": "Portraits/MaisarahShop",
+                  "Dialogues": [
+                     { "Id": "yudhasocii.MaisarahNPC_ShopGreeting", "Dialogue": "So, what'll it be tonight, honey?" }
+                  ]
+               }
+               ],
+               "Items": [
+               {
+                  "Id": "Basic",
+                  "ItemId": "(O)yudhasocii.MaisarahNPC_BasicService",
+                  "Price": 500,
+                  "ActionsOnPurchase": [
+                     "yudhasocii.MaisarahServiceMenu_TriggerBasicEvent"
+                  ]
+               },
+               {
+                  "Id": "Premium",
+                  "ItemId": "(O)yudhasocii.MaisarahNPC_PremiumService",
+                  "Price": 2000,
+                  "ActionsOnPurchase": [
+                     "yudhasocii.MaisarahServiceMenu_TriggerPremiumEvent"
+                  ]
+               }
+               ]
+            }
+         }
+      }
+   ]
+}

@@ -1,0 +1,105 @@
+{
+   "Changes": [
+      {
+         "LogName": "Maisarah Seasonal Appearances",
+         "Action": "EditData",
+         "Target": "Data/Characters",
+         "TargetField": [
+            "Maisarah",
+            "Appearance"
+         ],
+         "Entries": {
+            "Spring": {
+               "Id": "Spring",
+               "Season": "spring",
+               "Portrait": "Portraits/Maisarah_Spring",
+               "Sprite": "Characters/Maisarah_Spring",
+               "Precedence": 10
+            },
+            "Summer": {
+               "Id": "Summer",
+               "Season": "summer",
+               "Portrait": "Portraits/Maisarah_Beach",
+               "Sprite": "Characters/Maisarah_Beach",
+               "Precedence": 10
+            },
+            "Fall": {
+               "Id": "Fall",
+               "Season": "fall",
+               "Portrait": "Portraits/Maisarah_Fall",
+               "Sprite": "Characters/Maisarah_Fall",
+               "Precedence": 10
+            },
+            "Winter": {
+               "Id": "Winter",
+               "Season": "winter",
+               "Portrait": "Portraits/Maisarah_Winter",
+               "Sprite": "Characters/Maisarah_Winter",
+               "Precedence": 10
+            },
+            "Work_Saloon": {
+               "Id": "Work_Saloon",
+               "Condition": "LOCATION_NAME Here Saloon",
+               "Portrait": "Portraits/Maisarah_Work_Saloon",
+               "Sprite": "Characters/Maisarah_Work_Saloon",
+               "Precedence": 0,
+               "When": {
+                  "WorkOutfitEnabled": true
+               }
+            },
+            "Work_Manor": {
+               "Id": "Work_Manor",
+               "Condition": "LOCATION_NAME Here ManorHouse",
+               "Portrait": "Portraits/Maisarah_Work_Manor",
+               "Sprite": "Characters/Maisarah_Work_Manor",
+               "Precedence": 0,
+               "When": {
+                  "WorkOutfitEnabled": true
+               }
+            },
+            "Beach": {
+               "Id": "Beach",
+               "Condition": "LOCATION_NAME Here Beach, !IS_EVENT",
+               "Portrait": "Portraits/Maisarah_Beach",
+               "Sprite": "Characters/Maisarah_Beach",
+               "Precedence": 0,
+               "When": {
+                  "BeachOutfitEnabled": true
+               }
+            },
+            "Island": {
+               "Id": "Island",
+               "Condition": "LOCATION_CONTEXT Here Island, !IS_EVENT, !LOCATION_NAME Here DesertFestival",
+               "Portrait": "Portraits/Maisarah_Beach",
+               "Sprite": "Characters/Maisarah_Beach",
+               "Precedence": 0
+            },
+            "MaiDoggy": {
+               "Id": "MaiDoggy",
+               "Condition": "IS_EVENT 112233",
+               "Portrait": "Portraits/Maisarah_Work_Saloon",
+               "Sprite": "Characters/MaiDoggy",
+               "Precedence": -10
+            }
+         },
+         "When": {
+            "Seasonal": true
+         }
+      },
+      {
+         "LogName": "Lewis Appearances",
+         "Action": "EditData",
+         "Target": "Data/Characters",
+         "TargetField": ["Lewis", "Appearance"],
+         "Entries": {
+            "yudhasocii_LewisDoggy": {
+               "Id": "yudhasocii_LewisDoggy",
+               "Condition": "IS_EVENT 112233",
+               "Sprite": "Characters/LewisDoggy",
+               "Precedence": -10
+            }
+         }
+      }
+   ]
+}
+

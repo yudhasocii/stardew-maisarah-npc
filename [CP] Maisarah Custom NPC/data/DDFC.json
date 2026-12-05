@@ -1,0 +1,73 @@
+{
+   "Changes":    [
+      {
+         "LogName": "Maisarah DDF Large Portrait",
+         "Action": "EditData",
+         "Target": "aedenthorn.DialogueDisplayFramework/dictionary",
+         "Entries": {
+            "Maisarah": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "height": 384,
+               "width": 900,
+               "xOffset": 508,
+               "yOffset": 0,
+               "dialogue": {
+                  "xOffset": 24,
+                  "yOffset": 12,
+                  "width": 880
+               },
+               "portrait": {
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               },
+               "name": {
+                  "xOffset": 180,
+                  "yOffset": -440,
+                  "scroll": true,
+                  "right": false,
+                  "bottom": true,
+                  "centered": true,
+                  "scrollType": 0
+               },
+               "jewel": {
+                  "xOffset": -48,
+                  "yOffset": -60,
+                  "right": true
+               },
+               "button": {
+                  "xOffset": -40,
+                  "yOffset": -48,
+                  "right": true,
+                  "bottom": true
+               },
+               "hearts": {
+                  "xOffset": 8,
+                  "yOffset": -24,
+                  "bottom": true,
+                  "showEmptyHearts": true,
+                  "heartsPerRow": 14
+               },
+               "scrollTexts": [],
+               "images": [],
+               "texts": [
+                  {
+                     "disabled": true
+                  }
+               ],
+               "dividers": [
+                  {
+                     "disabled": true,
+                     "xOffset": 0,
+                     "height": 0
+                  }
+               ]
+            }
+         }
+      }
+   ]
+}
