@@ -13,6 +13,8 @@
   "WreckedBuff.Description": "She took everything out of you — and gave plenty back. Good luck walking straight.",
   "maisarah.town.daytime": "Well, well... look who decided to take a break from the fields. $0#$b#Are you just using the farm as an excuse to come here and stare at my tits, darling?$1#$b#You know, watching you sweat out there all day is doing some very wicked things to my mind...$1#$b#If you get too tired from all that heavy lifting, you're always welcome to come over and relax at my place tonight.$1#$b#Don't keep me waiting...$4#$action AddBuff maisarah_RiledUp 252000",
   "maisarah.saloon.nighttime": "Hi darling!#$action yudhasocii.MaisarahServiceMenu_OpenShop",
+  "PreServiceBasic": "Oh, just a quick session to relieve your tension?~$1#$b#Come closer, darling... let's get a little more comfortable and see where the night takes us.$1",
+  "PreServicePremium": "Oh? You want me all to yourself for the whole night, huh~$1#$b#I love a man who knows how to take what he wants.$1#$b#Let me make you forget everything else sweetheart...$4",
 
   // =====================================================================
   // ENTRY DIALOGUE
@@ -24,6 +26,7 @@
   // FESTIVALS
   // =====================================================================
 
+  "spring_12": "Egg Festival is tomorrow, @... I never understood why everyone gets so incredibly excited over hunting for tiny eggs.$0#$b#Though... I suppose I do know a thing or two about handling a pair of delicate, round shapes myself... Mmmhh..~ $4#$e#Hehe~ Good luck with the festival competition tomorrow, handsome. Don't push your stamina too hard.$0",
   "spring_23": "The Flower Dance is tomorrow, huh?$0#$b#Everyone's so excited to twirl beneath all that sunshine.#$b#I've always preferred a more private kind of dancing, though.#$b#The kind with dim lights, close steps, and an all-night rhythm.$4#$e#Want to practice with me tonight, @? My room's upstairs. I'll leave the door unlocked. Hehe~$3",
   "flowerdance.Maisarah": "Oh, hello there, handsome. I  was just come to socialize with the other townsfolk.$0#$b#You know, dance a little, drink a little...$4#$b#I was hoping to find someone to dance with today, but it seems like everyone else is already paired up. Hehe~$1",
   "flowerdance.Maisarah_y2": "Many boys invited me to dance today, but I was hoping to find someone a little more... interesting.",
@@ -199,6 +202,10 @@
   "maisarah.daily.sun.14": "Linus was bathing near his tent when he thought the mountains were empty.$0#$b#That wild, rugged man is packing a surprisingly large piece of nature under those leaves... $1#$b#Ahh... I didn't even look away, I just smirked and let him see exactly how wet I get for a real beast$4#$b#He froze like a deer, realizing this town's favorite exhibitionist has found a real match, Mmmhh..~ $4",
   "maisarah.daily.sun.15": "Mmmhh... someone left a massive box of silk lingerie anonymously at my doorstep.$0#$b#No return address, just a note asking me to wear it for my next InstaFarm upload... $4#$b#Ahh... I tried it on and fucking burst out laughing because the crotch area is already completely soaked through$4#$b#Ooh... I should definitely take a teasing picture and let the whole town guess who bought it? Mmmhh..~ $4",
   
+  // =====================================================================
+  // DAILY DIALOGUE BY HEART
+  // =====================================================================
+
   "maisarah.mon2.1": "Hi there, handsome...^Hi there, gorgeous... You always look like you are completely focused on a mission, don't you?$4#$b#I was just thinking about how quiet this valley can get when everyone is busy working... $0#$b#And how easily I get distracted the moment a certain strong-shouldered farmer walks into my view... *giggles* $1#$b#Don't be a stranger, @... you are always welcome to step closer and make my day a little more interesting, mmmhh... $1",
   "maisarah.mon2.2": "You know, @... when I first packed my bags and moved out of Zuzu City, I thought I would be completely bored to death within a week... $0#$b#But luckily for me, this little valley has a few unexpected ways of keeping a girl highly entertained... $1#$b#Especially when a certain attractive farmer keeps walking past with that confident composure... *giggles* $4#$b#Mmmhh... I am starting to look forward to our little encounters a lot more than I probably should, hehehe~ $4",
   "maisarah.mon2.3": "My mind has a terrible habit of wandering into some very quiet, private places during the day.$7#$b#Sometimes I just let myself relax and completely enjoy a few minutes of peace... $0#$b#Then I start wondering what kind of trouble I could get into if the right person happened to show up out of nowhere... *giggles* $1#$b#Are you the type who likes to stir up trouble, @? Mmmhh... $4",
@@ -215,7 +222,6 @@
   "maisarah.mon2.14": "I spent the entire afternoon rearranging my small bedroom upstairs in the attic.$s#$b#Now my bed is facing a slightly different direction... a truly tremendous achievement, I know... $1#$b#You should come upstairs and inspect my hard work sometime, honey... $4#$b#Just be warned... I might decide the wooden furniture isn't the most interesting thing in the room, mmmhh... $4",
   "maisarah.mon2.15": "Maybe if you play your cards right, I will tell you some scandalous stories about what I used to do back in Zuzu City... $7#$b#But only if you promise not to look so innocent while I share the details... $4#$b#It is a bit dangerous, really... a woman could get used to having someone she actually wants to see waiting right outside her door, hehehe~ $1",
 
-  "spring_12": "Egg Festival is tomorrow, @... I never understood why everyone gets so incredibly excited over hunting for tiny eggs.$0#$b#Though... I suppose I do know a thing or two about handling a pair of delicate, round shapes myself... Mmmhh..~ $4#$e#Hehe~ Good luck with the festival competition tomorrow, handsome. Don't push your stamina too hard.$0",
   "summer_Mon": "Phew... this summer heat is absolutely brutal today, @...$2#$e#It makes my skin so sticky and warm. I feel like taking my clothes off and just walking around naked... Mmmhh..~ $4",
   "summer_Mon2": "Can't wait for the night to cool down, handsome...$0#$b#The summer air is just too stifling inside my room. I might have to leave my window and my shirt wide open tonight...$4#$b#You know exactly how to sneak upstairs without Big Gus noticing, right? Hehe~ $4",
   "summer_Mon4": "Working out in the hot sun all day? You really have incredible stamina, @...$1#$b#Believe me, a man with that kind of endurance is highly appreciated in my line of work... Mmmhh..~ $4",
@@ -244,69 +250,37 @@
   "fall_Mon2": "By the way, @... my birthday is coming up very soon.$0#$b#I don't expect much, but... you're definitely going to visit my room upstairs and give me a very 'special' present, right? Hehe~ $4",
   "fall_Mon4": "Fall is definitely my favorite season, honestly.$0#$b#The cool breeze feels amazing on my skin... but it also makes my bed feel a bit too big and lonely at night... Mmmhh..~ $4",
   "fall_Tue": "You ever get tired of people asking too many questions, @?$3#$b#That's why I like you. You don't ask about my night job, you just look at my body with those honest eyes... Hehe~ $0",
-  
   "fall_Tue2": "Cooler weather means I can finally try on some tight, thigh-high stockings.$1#$e#They look incredibly seksi with my pleated skirt. Want me to show you later tonight? Mmmhh..~ $4",
-  
   "fall_Tue4": "Sometimes I feel like this peaceful village is the only place I can truly breathe, @...$0#$b#No rush, no loud city noise... just you and me staring at each other under the twilight. $0",
-  
   "fall_Wed": "@, have you ever wanted to completely start over? New town, new life...$3#$b#I certainly did. And finding a handsome farmer like you out here was definitely the best part of it... $0",
-  
   "fall_Wed2": "I think I like this quiet town a lot more than I let on, @...$1#$e#Don't tell anyone though. A high-end girl like me has a reputation to protect~ Hehe... $0",
-  
   "fall_Thu": "It's so beautifully quiet today...$0#$e#I used to hate the silence, but now... it just makes me want to lock myself in a room with someone I actually like. Present company included~ $4",
-  
   "fall_Thu2": "I was just thinking about something fun we could do tonight, @...$0#$e#Don't look so nervous, handsome. It's nothing bad... unless you want it to be wild~ Mmmhh..~ $4",
-  
   "fall_Thu4": "You're exceptionally easy to talk to, you know that? $1#$b#Most men only look at my tits ( ͜.人 ͜. ) and want one thing, but you... well, you look at them and actually make me want to give it to you. $4",
-  
   "fall_Fri": "The weekend is finally here, @... and I've got some very exciting plans.$1#$b#I might invite you upstairs to my room later tonight if you play your cards right... Mmmhh..~ $4",
-  
   "fall_Fri4": "Make sure to come by the VIP bar downstairs tonight, @...$0#$b#Big Gus unlocked the pool table, and I'll even let you chalk my cue from behind if you win... Hehe~ 🫱(‿ώ‿)🫲 $4",
-  
   "fall_Fri8": "You're really growing on me, handsome...$1#$e#Consider that either a sweet compliment or a very dangerous warning. I haven't decided yet... Mmmhh..~ $4",
-  
   "fall_Fri10": "Spirit's Eve is coming up soon, @...$0#$b#Costumes are basically an open permission to play a different role for a night. I'm thinking of playing the bad, naughty girl this year... $4",
-  
   "fall_Sat": "Cold autumn nights always make the saloon extra busy.$0#$e#More VIP guests, more tips... but honestly, I'd rather spend the night sweating in bed with you instead. aughHHHHhh~ $4",
-  
   "fall_Sun": "Sundays are strictly made for doing nothing and regretting absolutely nothing...$0#$e#Like spending the whole morning naked under the sheets with a handsome farmer... Hehe~ $4",
-  
   "fall_15": "Spirit's Eve is tomorrow, @! $1#$b#I already picked out a special, barely-there outfit. Make sure you don't miss it, you'll see everything~ $4",
-  
   "fall_26": "It's already the last day of fall... time flies so fast.$3#$e#The nights are getting colder, @. You better start finding excuses to keep my body warm from now on. $4",
   
   "winter_Mon": "Brr... it's finally cold enough to make me actually wear a coat over my micro bandeau.$2#$e#Miracles do happen, see? Hehe~ $0",
-  
   "winter_Mon2": "The winter cold is really starting to bite today, @...$3#$b#My fingertips feel so frozen. Come closer and let me slip my cold hands inside your shirt to warm them up... Mmmhh..~ $4",
-  
   "winter_Mon8": "The Feast of the Winter Star is coming up soon...$1#$e#I used to dislike this holiday, but... this year might be different if I get to spend the night locked in your farmhouse. $0",
-  
   "winter_Tue": "The freezing snow makes everyone around the valley walk much slower...$3#$b#I love it. It means nobody is rushing me, and I can just take my time teasing you... Hehe~ $0",
-  
   "winter_Tue2": "Make sure to stay warm out there in the fields, @...$1#$e#Not going to lie, my nights upstairs would get incredibly boring if you froze to death out there. $0",
-  
   "winter_Wed": "Ever notice how everyone gets a bit more honest during the winter?$0#$b#The cold just makes people drop the act. So tell me honestly, handsome... do you want to touch me right now? $4",
-  
   "winter_Wed2": "You're one of the very few people here who doesn't ask me a hundred annoying questions...$1#$e#I appreciate that more than you know. It makes me want to reward you with something special... Mmmhh..~ $4",
-  
   "winter_Thu": "The falling snow is quite pretty, actually.$0#$e#It reminds me that nothing stays frozen forever... everything eventually gets warm, wet, and melts away... just like me when you touch me~ $4",
-  
   "winter_Thu2": "I'm feeling a little bit sentimental and soft today, @...$2#$e#Don't overthink it though. Just come lay in bed with me and hold me tight until I fall asleep... $0",
-  
   "winter_Fri": "Any exciting weekend plans? I'm just planning on staying warm upstairs...$0#$b#And maybe... finally showing you what a real city hostess can do to your body when the doors are locked. aughHHHHhh~ $4",
-  
   "winter_Fri8": "You've stuck around with a broken girl like me much longer than anyone else ever did, @...$1#$e#I notice things like that. And trust me, I always take very good care of men who stay loyal to me... $4",
-  
   "winter_Sat": "The Feast of the Winter Star is right around the corner...$0#$e#I never really had a winter worth remembering before. I hope you'll make this one unforgettable for my body... $4",
-  
   "winter_Sun": "A quiet Sunday morning, hot coffee, and no annoying phone calls from the city...$0#$e#This is absolute perfection. The only thing missing right now is your naked body next to mine... Mmmhh..~ $4",
-  
   "winter_7": "The Festival of Ice is tomorrow! $1#$b#Cold outdoor sports were never my thing, but I'll gladly cheer for you while wearing something extremely tight and seksi... Hehe~ $0",
-  
   "winter_24": "The Feast of the Winter Star is tomorrow, handsome! $1#$e#For the first time in my life, I'm actually looking forward to a holiday... make sure you visit my room after dark, okay?$4",
-
-  "PreServiceBasic": "Oh, just a quick session to relieve your tension?~$1#$b#Come closer, darling... let's get a little more comfortable and see where the night takes us.$1",
-  "PreServicePremium": "Oh? You want me all to yourself for the whole night, huh~$1#$b#I love a man who knows how to take what he wants.$1#$b#Let me make you forget everything else sweetheart...$4",
 
   "gift.loved.1": "Is this for me, honey? you spoil me too much! $1#$b#Mmmnhh... let me show you my gratitude... $4",
   "gift.loved.2": "Ooh, Gold well spent! You know exactly how to make me happy... $1#$b#Come here, honey... let me give you a big hug~ $1",
@@ -611,7 +585,7 @@
   "ct.Introduction": "New to Pelican Town?$1#$b#You'll fit right in.$0#$b#Everyone here has a story.$4#$b#Mine's just more interesting than most.$1",
 
   // =====================================================================
-  // CONVERSATION TOPICS — MISC
+  // HEART EVENT
   // =====================================================================
 
   "event_2hearts_willy_000": "So there we were, storm rollin' in hard from the east, and I hauled up somethin' the size of my damn boat. Biggest catch I've seen in forty years at sea—",

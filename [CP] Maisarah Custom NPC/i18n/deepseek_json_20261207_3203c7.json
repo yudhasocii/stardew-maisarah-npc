@@ -1,0 +1,167 @@
+{
+  "Maisarah.Name": "Maisarah",
+
+  // =====================================================================
+  // BUFF DISPLAY
+  // =====================================================================
+
+  "RiledUpBuff.DisplayName": "Riled Up",
+  "RiledUpBuff.Description": "Blood's still rushing south. Better keep moving.",
+  "LoosenedBuff.DisplayName": "Loosened Up",
+  "LoosenedBuff.Description": "She worked some of that tension out. You've got a little extra pep in your step.",
+  "WreckedBuff.DisplayName": "Wrecked",
+  "WreckedBuff.Description": "She took everything out of you — and gave plenty back. Good luck walking straight.",
+
+  // =====================================================================
+  // SERVICE TRIGGER
+  // =====================================================================
+
+  "maisarah.town.daytime": "Well, well... look who decided to take a break from the fields. $0#$b#Are you just using the farm as an excuse to come here and stare at my tits, darling?$1#$b#You know, watching you sweat out there all day is doing some very wicked things to my mind...$1#$b#If you get too tired from all that heavy lifting, you're always welcome to come over and relax at my place tonight.$1#$b#Don't keep me waiting...$4#$action AddBuff maisarah_RiledUp 252000",
+  "maisarah.saloon.nighttime": "Hi darling!#$action yudhasocii.MaisarahServiceMenu_OpenShop",
+
+  // =====================================================================
+  // ENTRY DIALOGUE
+  // =====================================================================
+
+  "Saloon_Entry": "Hey everyone!/Emi, pour me a cold one, would you?/Aughh back to business",
+  "ManorHouse_Entry": "Hi Papi~! Missed your favorite girl?/Mmmhh... ready to lock the office door for me?/Ah, @... care to join my private consultation?",
+
+  // =====================================================================
+  // INTRODUCTION & CORE RELATIONSHIP
+  // =====================================================================
+
+  "Introduction": "Oh... hello there. You must be the new farmer everyone around town has been talking about, huh?#$b#My name is Maisarah, but you can just call me Mai. It's nice to meet you.#$e#I'm sorry if my outfit is a bit... revealing. It gets suffocatingly hot around here, so I prefer wearing something light...$1#$b#Hmm... your family name sounds familiar, though. I think I knew your grandfather quite well.$1",
+  "Maisarah_Engaged": "T-the Mermaid's Pendant?! Are you out of your mind, @... $6#$b#You actually want to put a ring on a girl like me?! $6#$b#Look into my eyes and tell me you're for real... $6#$b#Because if this is a dream, I never want to wake up. $1#$b#Yes, a million times yes! Come here and let your future wife reward you properly tonight, @... $4",
+  "secondChance_Girls": "Hnghh... you want us to go back to the way we were, honey? Come closer then... as long as you promise not to yell at me whenever I come home late and drenched in sweat, okay?$3",
+
+  // =====================================================================
+  // DAILY DIALOGUE — MONDAY (HEART 4)
+  // =====================================================================
+
+  "maisarah.daily.mon4.1": "You're getting harder to ignore, @.$4#$b#And I'm not trying very hard.#$b#Don't let it go to your head. ...Much.$0",
+  "maisarah.daily.mon4.2": "I had a client cancel on me this morning.$1#$b#So my whole day just opened up. Shame, really — I've got all this time and no one to spend it on.$4#$b#Unless you've got ideas, @?",
+  "maisarah.daily.mon4.3": "You ever have one of those days where everything's fine and you're still in a mood?$1#$b#That's me today. No reason. Just... moody.#$b#You're not helping, by the way. Standing there like that.$4",
+  "maisarah.daily.mon4.4": "You know what I like about you?$4#$b#You never look at me like I'm something to be fixed.#$b#Most people in this town can't say the same.$1",
+  "maisarah.daily.mon4.5": "Couldn't sleep last night. Guess whose fault that is.$4#$b#Don't flatter yourself. You're not that interesting.#$b#...You're a little interesting.$1",
+  "maisarah.daily.mon4.6": "My schedule tonight is... flexible.$4#$b#In case you were wondering.#$b#I'm sure you weren't. But now you know.$1",
+  "maisarah.daily.mon4.7": "I don't usually remember small things about people.$4#$b#But I remembered yours. The stupid ones.#$b#Make of that what you will.$0",
+  "maisarah.daily.mon4.8": "Alex came by the Saloon again last night.$1#$b#He's very... persistent.$4#$b#You're not the jealous type, are you, @? I'm just curious.",
+  "maisarah.daily.mon4.9": "New week, honey.$4#$b#Work hard, save up.#$b#This weekend you're all mine. Don't be late.$3",
+  "maisarah.daily.mon4.10": "There's something I keep meaning to say to you.$4#$b#But every time you're standing close enough to hear it, I get distracted.#$b#You're a very inconvenient person to be interested in, @.$1",
+
+  // =====================================================================
+  // DAILY DIALOGUE — MONDAY (HEART 6)
+  // =====================================================================
+
+  "maisarah.daily.mon6.1": "Alex was here earlier.$4#$b#Left smelling like the gym and looked very pleased with himself.$1#$b#You know how it is. Monday routine.$4#$b#...Don't make that face. You already knew.$3",
+  "maisarah.daily.mon6.2": "My knees are a little sore today.$4#$b#Occupational hazard. I'm sure you can guess why.$3#$b#Don't look so scandalized, @. You knew exactly who you were talking to.$4",
+  "maisarah.daily.mon6.3": "I had back-to-back appointments this morning.$1#$b#By the time the last one left, I could barely walk straight.$4#$b#The gold was good though.$1#$b#Worth every step.$4",
+  "maisarah.daily.mon6.4": "Kent stopped by last week.$4#$b#He's very... disciplined. Even off-duty.$1#$b#Leaves me sore in very specific places.$3#$b#I say this like you should care. Maybe you do. Maybe that's interesting to you.$4",
+  "maisarah.daily.mon6.5": "I showered twice this morning and I still feel like someone else's evening.$4#$b#Not complaining. Just stating facts.$1#$b#You're not going to ask, are you?$3#$b#Smart.$4",
+  "maisarah.daily.mon6.6": "Lewis waved at me from across the square today.$4#$b#Very formal. Very mayoral.$1#$b#You'd never guess what that man is like in a completely different context.$3#$b#I certainly won't tell you. ...Unless you ask nicely.$4",
+  "maisarah.daily.mon6.7": "Some mornings I wake up and think — I should live a quieter life.$7#$b#Then someone knocks on my door with enough gold and a very convincing argument.$4#$b#And just like that, the quiet life can wait another day.$3",
+  "maisarah.daily.mon6.8": "Demetrius walked past me on the way to his lab this morning.$4#$b#He nodded very professionally.$1#$b#I nodded back very professionally.$4#$b#We are both very professional people, @.$3#$b#Leave it at that.",
+  "maisarah.daily.mon6.9": "You're looking at me like you want to ask something.$4#$b#Go ahead. I don't embarrass easily.$3#$b#Actually — I don't embarrass at all.$4#$b#Ask whatever you want. I'll answer honestly. I always do.$1",
+  "maisarah.daily.mon6.10": "I have a client tonight.$4#$b#Don't wait up.$3#$b#...Actually, do whatever you want. You always do.$4#$b#Just don't be surprised if I'm a little tired tomorrow morning.$1",
+
+  // =====================================================================
+  // DAILY DIALOGUE — MONDAY (HEART 8)
+  // =====================================================================
+
+  "maisarah.daily.mon8.1": "Alex didn't hold back this morning, @.$4#$b#Forty-five minutes. Doggy. No protection.$3#$b#I walked home on autopilot.$1#$b#My body does that now. Muscle memory.$4",
+  "maisarah.daily.mon8.2": "I have his fingerprints on my hips right now.$4#$b#Not Alex. Different client.$3#$b#You can probably guess which one by the bruise size.$1#$b#...Don't worry. I asked for it.$4",
+  "maisarah.daily.mon8.3": "Demetrius finished inside me last Thursday.$4#$b#I keep thinking about it.$3#$b#Not because it meant something.$1#$b#Just because nothing else reaches that deep, @.$4#$b#That's just biology. Don't make it weird.$3",
+  "maisarah.daily.mon8.4": "Kent runs on a military schedule.$4#$b#Thirteen hundred hours, every time.$1#$b#Thirty-five minutes, no deviation, no mercy.$3#$b#I respect the discipline.$4#$b#My legs less so, but I respect it.$1",
+  "maisarah.daily.mon8.5": "I had three appointments yesterday.$4#$b#Back to back.$3#$b#By the third one I was running purely on spite and gold.$1#$b#Good spite, though.$4#$b#The profitable kind.$3",
+  "maisarah.daily.mon8.6": "Willy smells like saltwater and strong mead.$4#$b#It's not unpleasant.$1#$b#He's rougher than he looks.$3#$b#Leaves marks on my wrists sometimes.$4#$b#I don't mind.$3#$b#Some textures stay with you.$1",
+  "maisarah.daily.mon8.7": "I got paid in iridium ore last night.$4#$b#Unusual, but fair.$1#$b#The client was unusual too.$3#$b#In the best possible way.$4#$b#Some appointments you remember for the gold. Some you remember for other reasons.$3",
+  "maisarah.daily.mon8.8": "You ever notice how different men sound when they finish?$4#$b#Alex is loud. Kent is silent.$3#$b#Demetrius says something clinical right at the end.$1#$b#Every time. Without fail.$4#$b#I find it funny.$3#$b#Don't tell him that.$1",
+  "maisarah.daily.mon8.9": "My jaw was sore this morning.$4#$b#Three clients. Oral. Back to back.$3#$b#I should charge more for that.$1#$b#...I probably will.$4",
+  "maisarah.daily.mon8.10": "I like that you never ask me to stop, @.$4#$b#Some men say they're fine with it and then get that look.$1#$b#You just... don't.$3#$b#I don't know what to do with that.$4#$b#It's probably why I keep talking to you.$1",
+
+  // =====================================================================
+  // DAILY DIALOGUE — MONDAY (HEART 10)
+  // =====================================================================
+
+  "maisarah.daily.mon10.1": "Alex pulled out this morning.$4#$b#First time in sixty-three sessions.$3#$b#I didn't ask him to.$1#$b#He just... didn't.$4#$b#I'm still thinking about why that bothers me more than when he doesn't.$3",
+  "maisarah.daily.mon10.2": "Demetrius finished inside me again.$4#$b#Twenty-two centimeters, @.$3#$b#I felt it for three hours after.$1#$b#Walked to Pierre's to buy flour.$4#$b#Smiled at Caroline.$3#$b#Perfectly normal morning.$1",
+  "maisarah.daily.mon10.3": "The pirates smelled like tar and saltwater and three days at sea.$4#$b#Rough hands. Rougher everything else.$3#$b#I was sore for two days.$1#$b#Worth noting — Willy watched the whole thing from the corner.$4#$b#Didn't say a word.$3#$b#Just refilled his cup.$1",
+  "maisarah.daily.mon10.4": "Kent doesn't make a sound when he finishes.$4#$b#Not one.$3#$b#Just grips harder and goes completely still.$1#$b#I find that more intense than if he screamed.$4#$b#Military discipline right to the very end.$3#$b#It's almost impressive.$1",
+  "maisarah.daily.mon10.5": "I had Willy's taste in my mouth all the way home last night.$4#$b#Salt and mead.$3#$b#Strong.$1#$b#I stopped at the fountain to rinse.$4#$b#Marnie walked past and said good evening.$3#$b#I said good evening back.$1#$b#Normal Tuesday.$4",
+  "maisarah.daily.mon10.6": "Three clients last Friday.$4#$b#One finished on my face.$3#$b#One inside.$1#$b#One I had to finish by hand because he couldn't hold on.$4#$b#Gus gave me a glass of water after.$3#$b#He didn't ask. He just knew.$1",
+  "maisarah.daily.mon10.7": "You want to know something honest, @?$4#$b#After a session with Demetrius I genuinely cannot walk for an hour.$3#$b#Not performance. Not exaggeration.$1#$b#Just physics.$4#$b#Twenty-two centimeters of physics.$3#$b#I sit in the attic and wait for my legs to remember what they're for.$1",
+  "maisarah.daily.mon10.8": "The Bouncer at the casino has hands the size of my head.$4#$b#I think about that sometimes.$3#$b#Not because it's relevant.$1#$b#Just because some things leave an impression.$4#$b#Nineteen and a half.$3#$b#Against a wall.$1#$b#You do the math.$4",
+  "maisarah.daily.mon10.9": "I know exactly what I smell like when I come home some nights.$4#$b#I know you notice.$3#$b#I know you never say anything.$1#$b#I haven't decided yet if that makes you patient or just very, very good at this.$4#$b#Either way.$3#$b#I appreciate it.$1",
+  "maisarah.daily.mon10.10": "Every man I've been with has given me something, @.$4#$b#Gold. Fish. Ore. Bruises. Memories.$3#$b#You know what none of them gave me?$1#$b#This.$4#$b#Whatever this is.$3#$b#Don't ruin it by asking me to define it.$1#$b#Just stay.$4",
+
+// =====================================================================
+  // DAILY DIALOGUE — MONDAY
+  // =====================================================================
+
+  "maisarah.daily.mon.1": "Morning, @. You're up early. I can already tell you've been working hard.$4#$b#You know, there's something terribly unfair about a man looking that good this early in the morning.$l#$b#Now go before I start finding reasons to keep you here.",
+  "maisarah.daily.mon.2": "I was trying to fix a loose button on my dress this morning. I made it worse.$s#$b#Honestly, I'm beginning to suspect some of my clothes are simply too eager to come off.$4#$b#Don't look so pleased with yourself, handsome. I noticed that little smile.",
+  "maisarah.daily.mon.3": "Saloon gets awfully quiet in the afternoon.$0#$b#Sometimes I lie on my bed and enjoy the silence for a while...#$b#Then I start wondering what kind of trouble I could get into if the right person happened to knock on my door.$4",
+  "maisarah.daily.mon.4": "Mmm... you smell like fresh soil and hard work today.$4#$b#It's a surprisingly attractive combination. I might have to start visiting the farm more often.$l#$b#Though if I get too close, don't blame me when I stop pretending I'm only there to admire the crops.",
+  "maisarah.daily.mon.5": "Gus has me helping with the VIP lounge tonight. He says I have a talent for keeping people interested.$4#$b#I told him that's hardly a difficult job when you know exactly what to say... and when to lean a little closer.$l#$b#You should come by tonight, handsome. I promise I'll make the evening memorable.",
+  "maisarah.daily.mon.6": "I bought a new vanilla perfume today.$7#$b#It's soft enough that you only notice it when you're close.$l#$b#Which means you'll have to come closer if you want to smell it properly. Go on... I'm not going to move.",
+  "maisarah.daily.mon.7": "I was supposed to spend the afternoon reading on the balcony.$1#$b#Then you walked past, and suddenly the book became very difficult to concentrate on.$4#$b#Honestly, @, if you're going to look like that while doing farm work, you should at least warn a girl.",
+  "maisarah.daily.mon.8": "I caught myself smiling at the window this morning. Embarrassing, isn't it?$s#$b#Then I realized I was watching you work outside.$l#$b#You have no idea how distracting a strong pair of shoulders can be from this distance.",
+  "maisarah.daily.mon.9": "I attempted breakfast this morning. It was a complete disaster.$s#$b#Perhaps I need a farmer's help. I've heard you people are very good with your hands.$4#$b#Oh, don't give me that look. I was talking about cooking... mostly.",
+  "maisarah.daily.mon.10": "Have you noticed how pretty the flowers are around here?#$b#Back in my hometown, I never had much space for a garden. Everything was crowded and noisy.$7#$b#Now I can pick something beautiful whenever I want.$4#$b#Although I suppose I already have one favorite thing to look at around here.",
+  "maisarah.daily.mon.11": "I helped Penny carry some books earlier. She thanked me and hurried away before I could tease her.$1#$b#People in this town are terribly easy to embarrass.$4#$b#You're different, though. I wonder how close I have to get before I finally make you lose that confident little smile.",
+  "maisarah.daily.mon.12": "I have a shift at the Manor House later. Apparently they trust me with important things now.$1#$b#I'm still not sure whether that's because I'm responsible or because nobody has the courage to tell me no.$4#$b#Either way, I intend to enjoy myself.",
+  "maisarah.daily.mon.13": "Your hands look rougher every time I see you.$4#$b#There's something I like about that. They look like they actually work for a living.$l#$b#I've always been curious what those hands are capable of when they're not holding a tool.",
+  "maisarah.daily.mon.14": "I spent all afternoon rearranging my room. Now my bed is facing a slightly different direction.$s#$b#A tremendous achievement, I know.$1#$b#You should come upstairs and inspect my work sometime. Just be warned... I might decide the furniture isn't the most interesting thing in the room.",
+  "maisarah.daily.mon.15": "You know, @... I'm getting rather comfortable here.$7#$b#The quiet mornings, the familiar faces, the little attic upstairs... and having a certain handsome farmer wandering into my life.$4#$b#It's dangerous, really. A woman could get used to having someone she actually wants to see waiting outside her door.",
+
+
+  // =====================================================================
+  // DAILY DIALOGUE — TUESDAY
+  // =====================================================================
+
+  "maisarah.daily.tue.1": "Happy Tuesday, handsome. You're out and about early again today, aren't you?$4#$b#I was just thinking about how quiet this place gets during the day... and how easily I get distracted when a certain strong-shouldered farmer walks into my view.$l#$b#Don't be a stranger, @. You're always welcome to walk up and make my day a little more... interesting. Hehe~$1",
+  "maisarah.daily.tue.2": "I was trying to fix a loose button on my dress this morning, but I think I made it worse.$s#$b#Honestly, @... I'm beginning to suspect some of my clothes are simply too eager to come off.$4#$b#Don't look so pleased with yourself, handsome. I noticed that confident little smile.$1",
+  "maisarah.daily.tue.3": "The attic upstairs gets awfully quiet in the afternoon, you know? $7#$b#Sometimes I just lie on my bed and enjoy the silence for a while...#$b#Then I start wondering what kind of trouble I could get into if the right person happened to knock on my door. Are you a troublemaker, @? $4",
+  "maisarah.daily.tue.4": "Mmm... you smell like fresh soil and honest, hard work today. It's a surprisingly attractive combination.$4#$b#It almost makes me want to visit your farm more often. $l#$b#Though if I get too close, don't blame me when I stop pretending I'm only there to admire the crops. Hehe~$1",
+  "maisarah.daily.tue.5": "Gus has me helping with the lounge tonight. He says I have a natural talent for keeping people interested.$4#$b#I told him that's hardly a difficult job when you know exactly what to say... and when to lean a little closer.$l#$b#You should come by tonight, handsome. I promise I can make the evening very memorable.$4",
+  "maisarah.daily.tue.6": "I bought a new vanilla perfume today. It's very soft and subtle.$7#$b#The merchant said it's the kind of scent you only notice when you're standing exceptionally close.$l#$b#Which means you'll have to come closer if you want to smell it properly, @. Go on... I'm not going to bite. $4",
+  "maisarah.daily.tue.7": "I was supposed to spend the afternoon reading on the balcony today.$1#$b#Then you walked past, and suddenly the book became very difficult to concentrate on.$4#$b#Honestly, @, if you're going to look that good while doing heavy labor, you should at least warn a girl.$1",
+  "maisarah.daily.tue.8": "I caught myself smiling at the window this morning. Terrible habit, isn't it? $s#$b#Then I realized I was just watching you move around outside. $l#$b#You have no idea how distracting a strong pair of shoulders can be, even from a distance, honey... $4",
+  "maisarah.daily.tue.9": "I attempted to make breakfast this morning, but it was a complete disaster. $s#$b#Perhaps I need a farmer's help. I've heard you people are remarkably good with your hands.$4#$b#Oh, don't give me that look, @. I was talking about cooking... mostly. Hehe~$1",
+  "maisarah.daily.tue.10": "Careful staring like that, @. Someone might think you're interested in buying what I'm selling.$4#$b#Oh, relax, honey. I know the difference between a real customer and someone who's just genuinely curious...$l#$b#But curiosity can be a dangerous thing around a woman like me. Are you feeling brave today? $4",
+  "maisarah.daily.tue.11": "I helped Penny carry some heavy books earlier. She thanked me and hurried away before I could even tease her.$1#$b#People in this village are terribly easy to embarrass. $4#$b#You're different, though, @. I wonder how close I have to get before I finally make you lose that confident little smile... $4",
+  "maisarah.daily.tue.12": "Business has been a bit slow lately, which usually bores a city girl like me.$7#$b#But luckily, you're much more interesting than the usual crowd around here. $l#$b#Are you here to talk business, handsome... or are you just here to admire me? I don't mind either way. $4",
+  "maisarah.daily.tue.13": "Your hands look rougher every time I see you, @. $4#$b#There's something I really like about that. They look like they actually work for a living...$l#$b#Back in the city clubs, I always wondered what hands like yours are capable of when they're not holding a tool... Mmmhh..~$4",
+  "maisarah.daily.tue.14": "I spent all afternoon rearranging my loteng room. Now my bed is facing a slightly different direction.$s#$b#A tremendous achievement, I know. $1#$b#You should come upstairs and inspect my work sometime, honey. Just be warned... I might decide the furniture isn't the most interesting thing in the room. $4",
+  "maisarah.daily.tue.15": "Maybe I'll tell you some stories about what I used to do back in Zuzu City... $7#$b#But only if you promise not to look so innocent while I do. $4#$b#It's dangerous, really. A woman could get used to having someone she actually wants to see waiting outside her door... Hehe~$1",
+
+  // =====================================================================
+  // DAILY DIALOGUE — WEDNESDAY
+  // =====================================================================
+
+  "maisarah.daily.wed.1": "Darling, you keep looking at me like you wanna touch something.$1#$b#Careful… I might let you, if you buy me a drink first.",
+  "maisarah.daily.wed.2": "You look awfully good today, handsome^You look awfully good today, gorgeous.$1#$b#Don't get too excited… I'm just appreciating the view.",
+  "maisarah.daily.wed.3": "Darling, you should've seen the bachelor party I heard about last night.$1#$b#Apparently the groom started the evening swearing he'd behave himself… and ended it surrounded by people he definitely shouldn't have been flirting with.$1#$b#The funniest part? He was supposed to get married the very next morning.$4",
+  "maisarah.daily.wed.4": "You know what I like about this place?$0#$b#It's a tiny fucking town. Sit too close to someone at the Saloon and half the town knows by breakfast.$1#$b#Honestly? I think I enjoy giving them something to talk about.$4",
+  "maisarah.daily.wed.5": "Have you ever been to a nude beach, handsome?^Have you ever been to a nude beach, gorgeous?$1#$b#Don't look so shocked.$0#$b#I'm just saying… if everyone stopped pretending to be shy, half the people in this town would probably have a much better time.$1",
+  "maisarah.daily.wed.6": "Sometimes I miss the old days.$1#$b#My ex would get shit-faced and pass out at home while his buddies stayed behind.$0#$b#Let's just say… those boys knew how to keep a lonely wife entertained. $4#$b#Damn, I miss those filthy nights.$1",
+  "maisarah.daily.wed.7": "I caught someone staring at my ass earlier.$1#$b#Honestly? I would've been offended if they weren't so damn obvious about it.$4",
+  "maisarah.daily.wed.8": "You farmers work your asses off all day.$0#$b#Then you come into the Saloon and stare at mine. Funny how life works.$1",
+  "maisarah.daily.wed.9": "Sometimes I think I'd like an honest job like Penny's.$0#$b#Teaching children, helping the community, being a respectable woman… sounds almost wholesome, doesn't it?$1#$b#Then I remember I'd probably turn every lesson into sex education, teach Gunther how to appreciate fossils in entirely new ways, and get myself banned from the museum by lunch.$4",
+  "maisarah.daily.wed.10": "Hey, @... mind if I visit your farm sometime?$0#$b#I kinda wanna watch you milk the cows… and maybe take a little ride on your horse.$1#$b#I've always wondered, though… if cows give milk, does that mean horses do too? Hmm. That must be some pretty thick milk.$4",
+  "maisarah.daily.wed.11": "Between you and me, I think this town has too many secrets.$0#$b#Lucky for me, I don't mind finding out what people are hiding.$1",
+  "maisarah.daily.wed.12": "Come here, @.$1#$b#Closer. I wanna see what you've got hiding under those farm clothes.$1#$b#Hmm… don't look so nervous. I promise I'm only going to make you wonder what I'd do if you let me.$4",
+  "maisarah.daily.wed.13": "Hey, @. Come here, I need a favor.$1#$b#I'm doing my Kegel exercises today, and I need something soft to lean against.$1#$b#Don't worry… you just have to sit still while I use you as my personal cushion.$4",
+  "maisarah.daily.wed.14": "Don't tell anyone this, but… I think I miss a certain married man.$2#$b#It's stupid, I know. He's got a wife, I've got my own life…#$b#Still, some damn memories refuse to stay buried.$1",
+  "maisarah.daily.wed.15": "Hey, @… random question.$1#$b#Is Harvey actually dating Maru, or are they just being adorable little lab partners?$0#$b#Because if they're not together… well, let's just say I've been wondering whether the good doctor could handle a little trouble.$1",
+
+  // =====================================================================
+  // DAILY DIALOGUE — THURSDAY
+  // =====================================================================
+
+  "maisarah.daily.thu.1": "Harvey gave me a full-body checkup today.$0#$b#He checked my mouth, teeth, chest, and even my private bits.$1#$b#He called it a complete health screening. I didn't mind… especially since I didn't have to pay a single gold.$4#$b#Pretty lucky, huh, @?",
+  "maisarah.daily.thu.2": "Hey, @… when you go into those caves, you keep running into slime girls, don't you?$1#$b#So tell me… have you ever seen a slime boy?$0#$b#If you find a cute one, bring him home for me. I want a little slime pet of my own.$1#$b#Something big, bouncy, and shamelessly messy... Hmmmmhh, now that's a pet I could get attached to.$4",
+  "maisarah.daily.thu.3": "I saw a goblin in the caves once.$0#$b#Ugly little bastard was green, barely dressed, and had this weirdly ridged thing that made me stare for way too long.$1#$b#I tried to look away, but damn… that was one hell of a sight.$1#$b#Aughh... I probably shouldn't tell you what went through my head, @.$1",
+  "maisarah.daily.thu.4": "I asked Rassy what all those strange plants around his tower were for.$1#$b#He said some of them could boost stamina and keep a person going for hours.$0#$b#So I asked my sweet little wizard to make me something to try.$1#$b#Mmm... Rassy really does know his magic.$4#$b#When it finally wore off, I could barely walk in a straight line.$0#$b#Ahhh... I was a complete mess, and that smug old wizard just sighed and teleported me straight back to the Inn.$1#$b#Honestly, Rassy... you really should've warned me how strong that stuff was.$4#$b#Mmm... still, I might have to visit my wizard again sometime.$1",
+  "maisarah.daily.thu.5": "I think I need to start taking better care of myself.$0#$b#Baths, lotions, proper sleep... maybe some stretching.$1#$b#Mmm... although knowing me, I'll probably turn self-care into an excuse to lounge around all afternoon.$4#$e#Actually... I might ask Big G. for a little massage later.$1#$b#My shoulders are killing me, and my poor booty could use some attention too.$1#$e#Ahhh… those big hands of his must be perfect for working all the knots out.$4#$b#Mmm… maybe I'll let him work his way down to my sore cheeks.$1#$b#Don't look at me like that, @. A girl deserves a little pampering, doesn't she?$4",
+  "maisarah.daily.thu.6": "Have you ever wondered what happens if a slime gets really, really big?$1#$b#Does it get stronger? Hungrier? Maybe a little harder to handle?$1#$b#Mmm… I've always had a weakness for things that are big, bouncy, and covered in goo.$4#$b#Imagine one of those huge slimes bouncing right up against you…$1#$b#Ahhh… I bet it'd be impossible to keep your clothes clean.$4#$b#Don't look at me like that, @. I'm just curious about monster behavior.$1#$b#
