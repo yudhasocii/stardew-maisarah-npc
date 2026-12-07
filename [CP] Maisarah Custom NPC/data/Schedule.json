@@ -1,19 +1,11 @@
 {
   "Changes": [
     {
-      "LogName": "Maisarah - Add BusStop to DesertFestival NPC Warp",
-      "Action": "EditMap",
-      "Target": "Maps/BusStop",
-      "MapProperties": {
-        "NPCWarp": "22 8 Desert 18 27 22 8 DesertFestival 18 27"
-      }
-    },
-    {
       "LogName": "Maisarah Schedule - Base",
       "Action": "EditData",
       "Target": "Characters/schedules/Maisarah",
       "Entries": {
-        "spring": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/930 Beach 51 24 2 \"Strings\\schedules\\Maisarah:morning_after.000\"/1100 Saloon 20 19 2/2400 Custom_SaloonAttic 2 6 1",
+        "spring": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/730 Town 42 72 2 maisarah/900 SeedShop 2 20 3/1100 Town 30 27 3 maisarah_solicit \"Strings\\schedules\\Maisarah:spring.000\"/1400 Town 34 57 2 maisarah_solicit/1630 Saloon 20 19 2 maisarah_solicit/2400 Custom_SaloonAttic 2 6 1 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
         "marriage_Mon": "900 Beach 41 36 2 maisarah_glasses/1630 Saloon 26 18 2 maisarah_drink \"Strings\\schedules\\Maisarah:marriage.000\"/2030 BusStop 1 23 3",
         "summer": "830 Town 27 97 2 maisarah_glasses \"Strings\\schedules\\Maisarah:summer.000\"/1530 Beach 23 5 2/1730 Saloon 26 18 2/2200 Town 38 69 2 maisarah_smoke \"Strings\\schedules\\Maisarah:summer.001\"/2400 Custom_SaloonAttic 2 6 1",
         "fall": "830 Saloon 16 20 0/1100 Forest 41 10 2 maisarah_glasses \"Strings\\schedules\\Maisarah:fall.001\"/1630 Saloon 26 18 2 maisarah_drink \"Strings\\schedules\\Maisarah:drink.000\"/2200 Town 38 69 2 maisarah_smoke \"Strings\\schedules\\Maisarah:fall.000\"/2400 Custom_SaloonAttic 2 6 1",
@@ -23,54 +15,60 @@
       }
     },
     {
-      "LogName": "Maisarah Schedule - Desert Festival (Bus Repaired)",
-      "Action": "EditData",
-      "Target": "Characters/schedules/Maisarah",
-      "When": {
-        "HasFlag": "ccVault"
-      },
-      "Entries": {
-        "DesertFestival_1": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 14 16 3 \"strings\\schedules\\Maisarah:desert_festival.000\"/1200 DesertFestival 25 42 0 \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1900 DesertFestival 4 21 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
-        "DesertFestival_2": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 4 21 3 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/1200 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 5 48 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.003\"/1800 DesertFestival 21 52 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.004\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
-        "DesertFestival_3": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/730 DesertFestival 14 16 3 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.000\"/1100 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 20 8 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.006\"/2000 DesertFestival 46 17 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.005\"/2300 Saloon 22 4 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\""
-      }
-    },
-
-    //oasis 14 15 3, food 9 24 0, caravan 46 17 0, pinggi sandy 21 52 2, toko kiri 16 42 0, toko kanan 25 42 0, hunter booth pinggir Gil 20 8 2, trade egg booth 35 14 2
-    {
-      "LogName": "Maisarah Schedule - spring_Sun (CC Complete)",
-      "Action": "EditData",
-      "Target": "Characters/schedules/Maisarah",
-      "When": {
-        "IsCommunityCenterComplete": "true"
-      },
-      "Entries": {
-        "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 CommunityCenter 54 6 0 \"Strings\\schedules\\Maisarah:comcenter_lewis.000\"/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
-      }
-    },
-    {
-      "LogName": "Maisarah Schedule - spring_Sun (CC Incomplete)",
-      "Action": "EditData",
-      "Target": "Characters/schedules/Maisarah",
-      "When": {
-        "IsCommunityCenterComplete": "false"
-      },
-      "Entries": {
-        "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 Beach 48 19 2/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
-      }
-    },
-    {
-      "LogName": "Maisarah Schedule - Community Center Day",
-      "Action": "EditData",
-      "Target": "Characters/schedules/Maisarah",
-      "When": {
-        "HasMod": "FlashShifter.StardewValleyExpandedCP",
-        "Day": "22",
-        "IsCommunityCenterComplete": "true"
-      },
-      "Entries": {
-        "spring_Mon": "600 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/1000 CommunityCenter 25 10 0 \"Strings\\schedules\\Maisarah:sched_comcenter_day.000\"/1400 CommunityCenter 7 7 2 maisarah_solicit \"Strings\\schedules\\Maisarah:sched_comcenter_day.001\"/1600 Saloon 20 19 2 maisarah_solicit/2300 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
-      }
-    }
+			"LogName": "Maisarah - Add BusStop to DesertFestival NPC Warp",
+			"Action": "EditMap",
+			"Target": "Maps/BusStop",
+			"MapProperties": {
+				"NPCWarp": "22 8 Desert 18 27 22 8 DesertFestival 18 27"
+			}
+		},
+		{
+			"LogName": "Maisarah Schedule - Desert Festival (Bus Repaired)",
+			"Action": "EditData",
+			"Target": "Characters/schedules/Maisarah",
+			"When": {
+				"HasFlag": "ccVault"
+			},
+			"Entries": {
+				"DesertFestival_1": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 14 16 3 \"strings\\schedules\\Maisarah:desert_festival.000\"/1200 DesertFestival 25 42 0 \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1900 DesertFestival 4 21 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
+				"DesertFestival_2": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 4 21 3 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/1200 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 5 48 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.003\"/1800 DesertFestival 21 52 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.004\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
+				"DesertFestival_3": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/730 DesertFestival 14 16 3 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.000\"/1100 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 20 8 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.006\"/2000 DesertFestival 46 17 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.005\"/2300 Saloon 22 4 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\""
+			}
+		},
+		{
+			"LogName": "Maisarah Schedule - spring_Sun (CC Complete)",
+			"Action": "EditData",
+			"Target": "Characters/schedules/Maisarah",
+			"When": {
+				"IsCommunityCenterComplete": "true"
+			},
+			"Entries": {
+				"spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 CommunityCenter 54 6 0 \"Strings\\schedules\\Maisarah:comcenter_lewis.000\"/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+			}
+		},
+		{
+			"LogName": "Maisarah Schedule - spring_Sun (CC Incomplete)",
+			"Action": "EditData",
+			"Target": "Characters/schedules/Maisarah",
+			"When": {
+				"IsCommunityCenterComplete": "false"
+			},
+			"Entries": {
+				"spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 Beach 48 19 2/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+			}
+		},
+		{
+			"LogName": "Maisarah Schedule - Community Center Day",
+			"Action": "EditData",
+			"Target": "Characters/schedules/Maisarah",
+			"When": {
+				"HasMod": "FlashShifter.StardewValleyExpandedCP",
+				"Day": "22",
+				"IsCommunityCenterComplete": "true"
+			},
+			"Entries": {
+				"spring_Mon": "600 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/1000 CommunityCenter 25 10 0 \"Strings\\schedules\\Maisarah:comcenter_day.000\"/1400 CommunityCenter 7 7 2 maisarah_solicit \"Strings\\schedules\\Maisarah:comcenter_day.001\"/1600 Saloon 20 19 2 maisarah_solicit/2300 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+			}
+		}
   ]
 }

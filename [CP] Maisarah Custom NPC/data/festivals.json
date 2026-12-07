@@ -78,7 +78,7 @@
 			  "Maisarah_y2": "{{i18n:eggfestival.Maisarah_y2}}", 
 			  "Maisarah_spouse": "{{i18n:eggfestival.Maisarah_spouse}}", 
 			  "Maisarah_spouse_y2": "{{i18n:eggfestival.Maisarah_spouse_y2}}", 
-			},
+			}
 			
 		},
 		{	
@@ -87,43 +87,42 @@
 			"Target": "Data/Festivals/spring24",
 			"TextOperations":
    			[
-   				//SetUp
 				{
    				    "Operation": "Append",
    				    "Target": ["Entries", "Set-Up_additionalCharacters"],
-   				    "Value": "Maisarah 6 34 down",
+   				    "Value": "Maisarah 4 36 right",
    				    "Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters" ],
-                    "Value": "Maisarah 12 21 down",
+                    "Value": "Maisarah 25 27 left",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 13 34 down",
+                    "Value": "Maisarah 4 36 up",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters_y2" ],
-                    "Value": "Maisarah 23 29 left",
+                    "Value": "Maisarah 25 27 left",
                     "Delimiter": "/"
-                },
-			],
+                }
+			]
 		},
 		{	
 			"LogName": "Flower Dance - Dialogue",
 			"Action": "EditData",
 			"Target": "Data/Festivals/spring24",
-			"Entries": 
-			{ "Maisarah": "{{i18n:flowerdance.Maisarah}}", 
-			  "Maisarah_y2": "{{i18n:flowerdance.Maisarah_y2}}",
-			  "Maisarah_spouse": "{{i18n:flowerdance.Maisarah_spouse}}", 
-			  "Maisarah_spouse_y2": "{{i18n:flowerdance.Maisarah_spouse_y2}}", 
-		    },
+			"Entries": { 
+				"Maisarah": "{{i18n:flowerdance.Maisarah}}", 
+				"Maisarah_y2": "{{i18n:flowerdance.Maisarah_y2}}",
+				"Maisarah_spouse": "{{i18n:flowerdance.Maisarah_spouse}}", 
+				"Maisarah_spouse_y2": "{{i18n:flowerdance.Maisarah_spouse_y2}}" 
+		    }
 		},
 		{	
 			"LogName": "Luau",

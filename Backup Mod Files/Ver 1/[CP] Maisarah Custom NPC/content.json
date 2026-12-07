@@ -1,0 +1,686 @@
+{
+   "Format": "2.8.0",
+   "ConfigSchema": {
+      "Seasonal": {
+         "AllowValues": "true, false",
+         "Default": "true"
+      },
+      "BeachOutfitEnabled": {
+         "AllowValues": "true, false",
+         "Default": "true"
+      },
+      "WorkOutfitEnabled": {
+         "AllowValues": "true, false",
+         "Default": "true"
+      }
+   },
+   "Changes": [
+      {
+         "LogName": "Blank JSON load",
+         "Action": "Load",
+         "Target": "Characters/Dialogue/Maisarah, Characters/schedules/Maisarah, Strings/schedules/Maisarah, Characters/Dialogue/MarriageDialogueMaisarah",
+         "FromFile": "data/blank.json"
+      },
+      {
+         "LogName": "Maisarah Manifestation",
+         "Action": "Include",
+         "FromFile": "data/dispos.json"
+      },
+      {
+         "LogName": "Maisarah Portrait",
+         "Action": "Load",
+         "Target": "Portraits/Maisarah",
+         "FromFile": "assets/{{Target}}.png",
+         "Priority": "Low"
+      },
+      {
+         "LogName": "Beach Portrait",
+         "Action": "Load",
+         "Target": "Portraits/Maisarah_Beach",
+         "FromFile": "assets/{{Target}}.png",
+         "When": {
+            "BeachOutfitEnabled": true
+         }
+      },
+      {
+         "LogName": "Seasonal Portraits",
+         "Action": "Load",
+         "Target": "Portraits/Maisarah_Spring, Portraits/Maisarah_Fall, Portraits/Maisarah_Winter",
+         "FromFile": "assets/{{Target}}.png"
+      },
+      {
+         "LogName": "Work Portraits",
+         "Action": "Load",
+         "Target": "Portraits/Maisarah_Work_Saloon, Portraits/Maisarah_Work_Manor",
+         "FromFile": "assets/{{Target}}.png",
+         "When": {
+            "WorkOutfitEnabled": true
+         }
+      },
+      {
+         "LogName": "Maisarah ScaleUp Sprites",
+         "Action": "Include",
+         "FromFile": "assets/Characters/ScaleUp/Sprites.json"
+      },
+      {
+         "Action": "Load",
+         "Priority": "High",
+         "Target": "Characters/MaiDoggy",
+         "FromFile": "assets/Characters/{{TargetWithoutPath}}.png"
+      },
+      {
+         "Action": "Load",
+         "Priority": "High",
+         "Target": "Characters/LewisDoggy",
+         "FromFile": "assets/Characters/{{TargetWithoutPath}}.png"
+      },
+      {
+         "LogName": "Seasonal appearances",
+         "Action": "EditData",
+         "Target": "Data/Characters",
+         "TargetField": [
+            "Maisarah",
+            "Appearance"
+         ],
+         "Entries": {
+            "Spring": {
+               "Id": "Spring",
+               "Season": "spring",
+               "Portrait": "Portraits/Maisarah_Spring",
+               "Sprite": "Characters/Maisarah_Spring",
+               "Precedence": 10
+            },
+            "Summer": {
+               "Id": "Summer",
+               "Season": "summer",
+               "Portrait": "Portraits/Maisarah_Beach",
+               "Sprite": "Characters/Maisarah_Beach",
+               "Precedence": 10
+            },
+            "Fall": {
+               "Id": "Fall",
+               "Season": "fall",
+               "Portrait": "Portraits/Maisarah_Fall",
+               "Sprite": "Characters/Maisarah_Fall",
+               "Precedence": 10
+            },
+            "Winter": {
+               "Id": "Winter",
+               "Season": "winter",
+               "Portrait": "Portraits/Maisarah_Winter",
+               "Sprite": "Characters/Maisarah_Winter",
+               "Precedence": 10
+            },
+            "Work_Saloon": {
+               "Id": "Work_Saloon",
+               "Condition": "LOCATION_NAME Here Saloon",
+               "Portrait": "Portraits/Maisarah_Work_Saloon",
+               "Sprite": "Characters/Maisarah_Work_Saloon",
+               "Precedence": 0,
+               "When": {
+                  "WorkOutfitEnabled": true
+               }
+            },
+            "Work_Manor": {
+               "Id": "Work_Manor",
+               "Condition": "LOCATION_NAME Here ManorHouse",
+               "Portrait": "Portraits/Maisarah_Work_Manor",
+               "Sprite": "Characters/Maisarah_Work_Manor",
+               "Precedence": 0,
+               "When": {
+                  "WorkOutfitEnabled": true
+               }
+            },
+            "Beach": {
+               "Id": "Beach",
+               "Condition": "LOCATION_NAME Here Beach, !IS_EVENT",
+               "Portrait": "Portraits/Maisarah_Beach",
+               "Sprite": "Characters/Maisarah_Beach",
+               "Precedence": 0,
+               "When": {
+                  "BeachOutfitEnabled": true
+               }
+            },
+            "Island": {
+               "Id": "Island",
+               "Condition": "LOCATION_CONTEXT Here Island, !IS_EVENT",
+               "Portrait": "Portraits/Maisarah_Beach",
+               "Sprite": "Characters/Maisarah_Beach",
+               "Precedence": 0,
+               "When": {
+                  "BeachOutfitEnabled": true
+               }
+            },
+            "MaiDoggy": {
+               "Id": "MaiDoggy",
+               "Condition": "IS_EVENT 112233",
+               "Portrait": "Portraits/Maisarah_Work_Saloon",
+               "Sprite": "Characters/MaiDoggy",
+               "Precedence": -10
+            }
+         },
+         "When": {
+            "Seasonal": true
+         }
+      },
+      {
+         "LogName": "Lewis appearances",
+         "Action": "EditData",
+         "Target": "Data/Characters",
+         "TargetField": ["Lewis", "Appearance"],
+         "Entries": {
+            "yudhasocii_LewisDoggy": {
+               "Id": "yudhasocii_LewisDoggy",
+               "Condition": "IS_EVENT 112233",
+               "Sprite": "Characters/LewisDoggy",
+               "Precedence": -10
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Dialogue",
+         "Action": "Include",
+         "FromFile": "data/Dialogue/Dialogue.json"
+      },
+      {
+         "LogName": "Maisarah Schedule",
+         "Action": "Include",
+         "FromFile": "data/Schedule.json"
+      },
+      {
+         "LogName": "Maisarah Custom Sounds - Blowjob",
+         "Action": "EditData",
+         "Target": "Data/AudioChanges",
+         "Entries": {
+            "yudhasocii.MaisarahNPC_Slurp": {
+               "ID": "yudhasocii.MaisarahNPC_Slurp",
+               "Category": "Sound",
+               "FilePaths": [
+                  "{{AbsoluteFilePath: assets/Sounds/Slurp.ogg}}"
+               ],
+               "StreamedVorbis": true
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Custom Sounds - Moaning 1",
+         "Action": "EditData",
+         "Target": "Data/AudioChanges",
+         "Entries": {
+            "yudhasocii.MaisarahNPC_Moan1": {
+               "ID": "yudhasocii.MaisarahNPC_Moan1",
+               "Category": "Sound",
+               "FilePaths": [
+                  "{{AbsoluteFilePath: assets/Sounds/Moan1.ogg}}"
+               ],
+               "StreamedVorbis": true
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Gift Tastes",
+         "Action": "Include",
+         "FromFile": "data/gifttastes.json"
+      },
+      {
+         "LogName": "Maisarah Engaged",
+         "Action": "EditData",
+         "Target": "Strings/StringsFromCSFiles",
+         "Entries": {
+            "Maisarah_Engaged": "T-the Mermaid's Pendant?! Are you out of your mind, @... $6#$b#You actually want to put a ring on a girl like me?! $6#$b#Look into my eyes and tell me you're for real... $6#$b#Because if this is a dream, I never want to wake up. $1#$b#Yes, a million times yes! Come here and let your future wife reward you properly tonight, @... $4"
+         }
+      },
+      {
+         "LogName": "Maisarah Animations",
+         "Action": "EditData",
+         "Target": "Data/animationdescriptions",
+         "Entries": {
+            "maisarah_smoke": "16/16 16 17 17 18 18 19 19 18 18 17 17 16 16 17 17 18 18 19 19 18 18 17 17/19",
+            "maisarah_solicit": "16/16 17 17 18 18 18 18 19 19 19 19 19 17 17 17 18 18 18 18 19 19 19 19 19/19",
+            "maisarah_drink": "24/24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 25 26 26 26 27 27 26 26 27 27 26 25 24 24 24 24 24 24 24 24 24 24 24 24/24",
+            "maisarah_sit": "51/51 51 51 51 51 51/51",
+            "maisarah_bedtime": "39/39 39 39 39 39 39/39",
+            "maisarah_allfours": "21/21 21 21 21 21 22 22 22 22 22 23 23 23 23 23 22 22 22 22 22 21 21 21 21 21 22 22 22 21 21 21 22 22 22 21 21 21/21",
+            "maisarah_doggy": "56/56 57 57 57 57 58 58 58 58 59 59 59 59/59",
+            "lewis_animation": "0/0 1 1 1 1 2 2 2 2 3 3 3 4/4"
+         }
+      },
+      {
+         "LogName": "Maisarah Schedule Strings",
+         "Action": "EditData",
+         "Target": "Strings/Schedules/Maisarah",
+         "Entries": {
+            "morning_after.000": "{{i18n:sched_morning_after.000}}",
+            "still_sleeping.000": "{{i18n:sched_still_sleeping.000}}",
+            "praying.000": "{{i18n:sched_praying.000}}",
+            "comcenter_lewis.000": "{{i18n:sched_comcenter_lewis.000}}",
+            "sched_comcenter_day.000": "{{i18n:sched_comcenter_day.000}}",
+            "sched_comcenter_day.001": "{{i18n:sched_comcenter_day.001}}",
+            "drink.000": "{{i18n:sched_drink.000}}",
+            "rain.000": "{{i18n:sched_rain.000}}",
+            "summer.000": "{{i18n:sched_summer.000}}",
+            "summer.001": "{{i18n:sched_summer.001}}",
+            "fall.000": "{{i18n:sched_fall.000}}",
+            "fall.001": "{{i18n:sched_fall.001}}",
+            "winter.000": "{{i18n:sched_winter.000}}",
+            "winter.001": "{{i18n:sched_winter.001}}",
+            "marriage.000": "{{i18n:sched_marriage.000}}"
+         }
+      },
+      {
+         "LogName": "Maisarah Schedule - spring_Sun (CC Complete)",
+         "Action": "EditData",
+         "Target": "Characters/schedules/Maisarah",
+         "When": {
+            "IsCommunityCenterComplete": "true"
+         },
+         "Entries": {
+            "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 CommunityCenter 54 6 0 \"Strings\\schedules\\Maisarah:comcenter_lewis.000\"/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+         }
+      },
+      {
+         "LogName": "Maisarah Schedule - spring_Sun (CC Incomplete)",
+         "Action": "EditData",
+         "Target": "Characters/schedules/Maisarah",
+         "When": {
+            "IsCommunityCenterComplete": "false"
+         },
+         "Entries": {
+            "spring_Sun": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 SeedShop 38 22 0 \"Strings\\schedules\\Maisarah:praying.000\"/1100 Beach 48 19 2/1630 Saloon 20 19 2/2330 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+         }
+      },
+      {
+         "LogName": "Maisarah Schedule - Community Center Day",
+         "Action": "EditData",
+         "Target": "Characters/schedules/Maisarah",
+         "When": {
+            "HasMod": "FlashShifter.StardewValleyExpandedCP",
+            "Day": "22",
+            "IsCommunityCenterComplete": "true"
+         },
+         "Entries": {
+            "spring_Mon": "600 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/1000 CommunityCenter 25 10 0 \"Strings\\schedules\\Maisarah:sched_comcenter_day.000\"/1400 CommunityCenter 7 7 2 maisarah_solicit \"Strings\\schedules\\Maisarah:sched_comcenter_day.001\"/1600 Saloon 20 19 2 maisarah_solicit/2300 Custom_SaloonAttic 2 6 1 maisarah_bedtime"
+         }
+      },
+      {
+         "LogName": "Maisarah DDF Large Portrait",
+         "Action": "EditData",
+         "Target": "aedenthorn.DialogueDisplayFramework/dictionary",
+         "Entries": {
+            "Maisarah": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "height": 384,
+               "width": 900,
+               "xOffset": 508,
+               "yOffset": 0,
+               "dialogue": {
+                  "xOffset": 24,
+                  "yOffset": 12,
+                  "width": 880
+               },
+               "portrait": {
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               },
+               "name": {
+                  "xOffset": 180,
+                  "yOffset": -440,
+                  "scroll": true,
+                  "right": false,
+                  "bottom": true,
+                  "centered": true,
+                  "scrollType": 0
+               },
+               "jewel": {
+                  "xOffset": -48,
+                  "yOffset": -60,
+                  "right": true
+               },
+               "button": {
+                  "xOffset": -40,
+                  "yOffset": -48,
+                  "right": true,
+                  "bottom": true
+               },
+               "hearts": {
+                  "xOffset": 8,
+                  "yOffset": -24,
+                  "bottom": true,
+                  "showEmptyHearts": true,
+                  "heartsPerRow": 14
+               },
+               "scrollTexts": [],
+               "images": [],
+               "texts": [
+                  {
+                     "disabled": true
+                  }
+               ],
+               "dividers": [
+                  {
+                     "disabled": true,
+                     "xOffset": 0,
+                     "height": 0
+                  }
+               ]
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Marriage Dialogue",
+         "Action": "Include",
+         "FromFile": "data/Dialogue/MaisarahMarriageDialogue.json"
+      },
+      {
+         "LogName": "Maisarah Festival",
+         "Action": "Include",
+         "FromFile": "data/festivals.json"
+      },
+      {
+         "LogName": "Maisarah Movies",
+         "Action": "Include",
+         "FromFile": "data/movies.json"
+      },
+      {
+         "LogName": "Blank Load - Custom Saloon Attic Events",
+         "Action": "Load",
+         "Target": "Data/Events/Custom_SaloonAttic",
+         "FromFile": "data/blank.json"
+      },
+      {
+         "LogName": "Maisarah Events - Basic Service",
+         "Action": "Include",
+         "FromFile": "data/Events/Custom_SaloonAttic.json"
+      },
+      {
+         "LogName": "Maisarah Events - Beach",
+         "Action": "Include",
+         "FromFile": "data/Events/Beach.json"
+      },
+      {
+         "LogName": "Maisarah Events - Forest",
+         "Action": "Include",
+         "FromFile": "data/Events/Forest.json"
+      },
+      {
+         "LogName": "Maisarah Events - Saloon",
+         "Action": "Include",
+         "FromFile": "data/Events/Saloon.json"
+      },
+      {
+         "LogName": "Maisarah Events - Town",
+         "Action": "Include",
+         "FromFile": "data/Events/Town.json"
+      },
+      {
+         "LogName": "Maisarah Events - Farm",
+         "Action": "Include",
+         "FromFile": "data/Events/Farm.json"
+      },
+      {
+         "LogName": "Maisarah Events - Farmhouse",
+         "Action": "Include",
+         "FromFile": "data/Events/Farmhouse.json"
+      },
+      {
+         "LogName": "Maisarah Events - SeedShop",
+         "Action": "Include",
+         "FromFile": "data/Events/SeedShop.json"
+      },
+      {
+         "LogName": "Maisarah Events - Manor",
+         "Action": "Include",
+         "FromFile": "data/Events/ManorHouse.json"
+      },
+      {
+         "LogName": "Maisarah Spouse Room Map",
+         "Action": "Load",
+         "Target": "Maps/ShikoSpouseRoom",
+         "FromFile": "assets/Maps/ShikoSpouseRoom.tmx"
+      },
+      {
+         "LogName": "Maisarah Custom Buff Icon",
+         "Action": "Load",
+         "Target": "Mods/yudhasocii.MaisarahNPC/PigSnoutBuffIcon",
+         "FromFile": "assets/BuffIcons/RiledUpBuff.png"
+      },
+      {
+         "LogName": "Basic Service Icon",
+         "Action": "Load",
+         "Target": "Mods/yudhasocii.MaisarahNPC/LipsBuffIcon",
+         "FromFile": "assets/BuffIcons/BasicBuff.png"
+      },
+      {
+         "LogName": "Premium Service Icon",
+         "Action": "Load",
+         "Target": "Mods/yudhasocii.MaisarahNPC/UterusBuffIcon",
+         "FromFile": "assets/BuffIcons/PremiumBuff.png"
+      },
+      {
+         "LogName": "Maisarah Buff Collections",
+         "Action": "EditData",
+         "Target": "Data/Buffs",
+         "Entries": {
+            "maisarah_RiledUp": {
+               "DisplayName": "{{i18n:RiledUpBuff.DisplayName}}",
+               "Description": "{{i18n:RiledUpBuff.Description}}",
+               "Duration": 504000,
+               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\PigSnoutBuffIcon",
+               "IconSpriteIndex": 0,
+               "Effects": {
+                  "Speed": 1.0
+               }
+            },
+            "maisarah_Loosened": {
+               "DisplayName": "{{i18n:LoosenedBuff.DisplayName}}",
+               "Description": "{{i18n:LoosenedBuff.Description}}",
+               "Duration": 420000,
+               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\LipsBuffIcon",
+               "IconSpriteIndex": 0,
+               "Effects": {
+                  "Speed": 1.0
+               }
+            },
+            "maisarah_Wrecked": {
+               "DisplayName": "{{i18n:WreckedBuff.DisplayName}}",
+               "Description": "{{i18n:WreckedBuff.Description}}",
+               "Duration": -2,
+               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\UterusBuffIcon",
+               "IconSpriteIndex": 0,
+               "Effects": {
+                  "Speed": 1.0,
+                  "Luck": 1.0
+               }
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Service Shop",
+         "Action": "EditData",
+         "Target": "Data/Shops",
+         "Entries": {
+            "yudhasocii.MaisarahNPC_ServiceShop": {
+               "Owners": [
+               {
+                  "Name": "Maisarah",
+                  "Portrait": "Portraits/MaisarahShop",
+                  "Dialogues": [
+                     { "Id": "yudhasocii.MaisarahNPC_ShopGreeting", "Dialogue": "So, what'll it be tonight, honey?" }
+                  ]
+               }
+               ],
+               "Items": [
+               {
+                  "Id": "Basic",
+                  "ItemId": "(O)yudhasocii.MaisarahNPC_BasicService",
+                  "Price": 500,
+                  "ActionsOnPurchase": [
+                     "yudhasocii.MaisarahServiceMenu_TriggerBasicEvent"
+                  ]
+               },
+               {
+                  "Id": "Premium",
+                  "ItemId": "(O)yudhasocii.MaisarahNPC_PremiumService",
+                  "Price": 2000,
+                  "ActionsOnPurchase": [
+                     "yudhasocii.MaisarahServiceMenu_TriggerPremiumEvent"
+                  ]
+               }
+               ]
+            }
+         }
+      },
+      {
+         "LogName": "Maisarah Service Items",
+         "Action": "EditData",
+         "Target": "Data/Objects",
+         "Entries": {
+            "yudhasocii.MaisarahNPC_BasicService": {
+               "Name": "yudhasocii.MaisarahNPC_BasicService",
+               "DisplayName": "Quickie",
+               "Description": "A voucher for tonight.",
+               "Type": "Basic",
+               "Price": 0,
+               "Texture": "Mods/yudhasocii.MaisarahNPC/LipsBuffIcon",
+               "SpriteIndex": 0
+            },
+            "yudhasocii.MaisarahNPC_PremiumService": {
+               "Name": "yudhasocii.MaisarahNPC_PremiumService",
+               "DisplayName": "Intimate",
+               "Description": "A voucher for the full experience.",
+               "Type": "Basic",
+               "Price": 0,
+               "Texture": "Mods/yudhasocii.MaisarahNPC/UterusBuffIcon",
+               "SpriteIndex": 0
+            }
+         }
+      },
+      { //Farmer Sprite [108] - [110] - [114 115 116] - [120 121 122]
+         "Action": "EditImage",
+         "Target": "Characters/Farmer/farmer_base, Characters/Farmer/farmer_base_bald, Characters/Farmer/farmer_girl_base, Characters/Farmer/farmer_girl_base_bald",
+         "FromFile": "assets/Characters/Farmer/{{TargetWithoutPath}}.png",
+         "Update": "OnLocationChange",
+         "Priority": "Late",
+         "ToArea": {"X": 0, "Y": 576, "Width": 48, "Height": 96},
+         "When": { "LocationName": "Custom_SaloonAttic" }
+      },
+      { //Void Arms Layer
+         "Action": "EditImage",
+         "Target": "Characters/Farmer/farmer_base, Characters/Farmer/farmer_base_bald, Characters/Farmer/farmer_girl_base, Characters/Farmer/farmer_girl_base_bald",
+         "FromFile": "assets/Characters/Farmer/VoidArms.png",
+         "Update": "OnLocationChange",
+         "Priority": "Late",
+         "ToArea": {"X": 96, "Y": 640, "Width": 48, "Height": 32},
+         "When": { "LocationName": "Custom_SaloonAttic" }
+      },
+      { //Pants & Shirts
+         "Action": "EditImage",
+         "Target": "Characters/Farmer/pants, Characters/Farmer/shirts",
+         "FromFile": "assets/Characters/Farmer/{{TargetWithoutPath}}.png",
+         "Update": "OnLocationChange",
+         "Priority": "Late",
+         "When": { "LocationName": "Custom_SaloonAttic" }
+      },
+      {
+         "LogName": "Jodi comment on Mai - Saturday (all rotation slots)",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Jodi",
+         "Entries": {
+            "Sat": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat2": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat4": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat6": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat8": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2",
+            "Sat10": "Sigh... I saw Sam talking to her again yesterday$2#$b#You've been in this town a while now$0#$b#you must've noticed how everyone talks about that girl, Maisarah.$0#$b#Well... can't say I blame them for talking.$0#$b#She's kind to Sam, I'll give her that much.$0#$b#I just hope kind is all it stays. I just worry, that's all.$2"
+         },
+         "When": {
+            "Hearts:Maisarah": "{{Range: 0, 4}}"
+         },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - no condition",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Heh. That girl's got a mouth on her that could make a sailor blush, and believe me son, I've heard plenty."
+         },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - dating",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Heh heh. Best damn catch I ever heard of, and I didn't even need bait for that one$1#$b#You ever shuck an oyster, son? Sweetest damn meat in the whole ocean. Heh, I bet you know exactly what I'm talkin' about.$1#$b#Tighter than a fresh clam shell, I'd wager. Heh heh heh.Fifty years fishin', and I never found anything that pulled back on the line quite like that.$1#$b#Prime catch, boy. Firm, plump, and I bet she's sweeter than any scallop I ever pulled outta these waters."
+         },
+         "When": { "Relationship:Maisarah": "Dating" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - engaged",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Puttin' a ring on that? Ha! Takes bigger balls than reeling in a legendary fish, son. Bigger balls."
+         },
+         "When": { "Relationship:Maisarah": "Engaged" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Willy comment on Mai - married",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/Willy",
+         "Entries": {
+            "Sat": "Heh, congrats, kid. You strong enough for her though? 1#$b#'Cause I can teach you a position or two we used to do down at the dock, if you're strugglin'.1#$b#She still takin' appointments, or you finally reeled that one all the way in for good?1#$b#Heh heh, don't look at me like that. I'm just an old man offerin' free advice.1#$e#You ever need backup, boy, you know where to find me. Purely for teachin' purposes, of course. Heh heh heh.1#$b#Married life treatin' you good? You look tired. Good tired, or 'she's still got a client list' tired?"
+         },
+         "When": { "Relationship:Maisarah": "Married" },
+         "Priority": "Late"
+      },
+      {
+         "LogName": "George comment on Mai - base",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "Mmph. Tell that girl of yours she walks past my window a bit too fast for an old man's heart to handle."
+         },
+         "When": { "Hearts:Maisarah": "{{Range: 5, 14}}" },
+         "Priority": "Late"
+         },
+         {
+         "LogName": "George comment on Mai - dating",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "You're courtin' that girl? Hmph. Didn't think you had it in you."
+         },
+         "When": { "Relationship:Maisarah": "Dating" },
+         "Priority": "Late"
+         },
+         {
+         "LogName": "George comment on Mai - engaged",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "Marrying her, are you? Hmph. Guess miracles do happen."
+         },
+         "When": { "Relationship:Maisarah": "Engaged" },
+         "Priority": "Late"
+         },
+         {
+         "LogName": "George comment on Mai - married",
+         "Action": "EditData",
+         "Target": "Characters/Dialogue/George",
+         "Entries": {
+            "Sat": "Married now, huh. Hmph. She's too good for you, but I suppose that's every marriage in this town."
+         },
+         "When": { "Relationship:Maisarah": "Married" },
+         "Priority": "Late"
+         }
+   ]
+}

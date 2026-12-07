@@ -1,13 +1,15 @@
 {
     "Changes": [
         {
+            "LogName": "Maisarah ScaleUp - Load Character Sprites",
             "Action": "Load",
             "Priority": "High",
-            "Target": "Characters/Maisarah, Characters/Maisarah_Beach, Characters/Maisarah_Spring, Characters/Maisarah_Summer, Characters/Maisarah_Fall, Characters/Maisarah_Winter, Characters/Maisarah_Work_Manor",
+            "Target": "Characters/Maisarah, Characters/Maisarah_Beach, Characters/Maisarah_Spring, Characters/Maisarah_Summer, Characters/Maisarah_Fall, Characters/Maisarah_Winter, Characters/Maisarah_Work_Manor, Characters/Maisarah_Work_Saloon",
             "FromFile": "assets/Characters/ScaleUp/{{TargetWithoutPath}}.png"
         },
 
         {
+            "LogName": "Maisarah ScaleUp - Load Shop Portrait",
             "Action": "Load",
             "Priority": "Medium",
             "Target": "Portraits/MaisarahShop",
@@ -15,13 +17,14 @@
         },
 
         {
+            "LogName": "Maisarah ScaleUp - Register Assets",
             "Action": "EditData",
             "Target": "{{Arborsm.ScaleUpUnofficial/Assets}}",
             "Entries": {
                 "yudhasocii.MaisarahScaleUp": [
                     {
                         "Target": "Characters",
-                        "Assets": "Maisarah, Maisarah_Beach, Maisarah_Summer, Maisarah_Fall, Maisarah_Winter, Maisarah_Work_Manor, Maisarah_Spring",
+                        "Assets": "Maisarah, Maisarah_Beach, Maisarah_Spring, Maisarah_Summer, Maisarah_Fall, Maisarah_Winter, Maisarah_Work_Manor, Maisarah_Work_Saloon",
                         "Scale": 4,
                         "Sprite": {
                             "BreathType": "None",

@@ -53,8 +53,8 @@
             "Summer": {
                "Id": "Summer",
                "Season": "summer",
-               "Portrait": "Portraits/Maisarah_Beach",
-               "Sprite": "Characters/Maisarah_Beach",
+               "Portrait": "Portraits/Maisarah_Summer",
+               "Sprite": "Characters/Maisarah_Summer",
                "Precedence": 10
             },
             "Fall": {

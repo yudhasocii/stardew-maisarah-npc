@@ -1,6 +1,6 @@
 {
    "Changes": [
-      {
+            {
          "LogName": "Maisarah Buff Collections",
          "Action": "EditData",
          "Target": "Data/Buffs",
@@ -9,7 +9,7 @@
                "DisplayName": "{{i18n:RiledUpBuff.DisplayName}}",
                "Description": "{{i18n:RiledUpBuff.Description}}",
                "Duration": 504000,
-               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\PigSnoutBuffIcon",
+               "IconTexture": "Mods/yudhasocii.MaisarahNPC/PigSnoutBuffIcon",
                "IconSpriteIndex": 0,
                "Effects": {
                   "Speed": 1.0
@@ -19,7 +19,7 @@
                "DisplayName": "{{i18n:LoosenedBuff.DisplayName}}",
                "Description": "{{i18n:LoosenedBuff.Description}}",
                "Duration": 420000,
-               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\LipsBuffIcon",
+               "IconTexture": "Mods/yudhasocii.MaisarahNPC/LipsBuffIcon",
                "IconSpriteIndex": 0,
                "Effects": {
                   "Speed": 1.0
@@ -29,7 +29,7 @@
                "DisplayName": "{{i18n:WreckedBuff.DisplayName}}",
                "Description": "{{i18n:WreckedBuff.Description}}",
                "Duration": -2,
-               "IconTexture": "Mods\\yudhasocii.MaisarahNPC\\UterusBuffIcon",
+               "IconTexture": "Mods/yudhasocii.MaisarahNPC/UterusBuffIcon",
                "IconSpriteIndex": 0,
                "Effects": {
                   "Speed": 1.0,

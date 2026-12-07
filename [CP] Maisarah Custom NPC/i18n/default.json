@@ -1,44 +1,54 @@
 {
   "Maisarah.Name": "Maisarah",
 
+  // =====================================================================
+  // MAISARAH SERVICES DIALOGUE
+  // =====================================================================
+
   "RiledUpBuff.DisplayName": "Riled Up",
   "RiledUpBuff.Description": "Blood's still rushing south. Better keep moving.",
-  "maisarah.town.daytime": "Well, well... look who decided to take a break from the fields. $0#$b#Are you just using the farm as an excuse to come here and stare at my tits, darling?$1#$b#You know, watching you sweat out there all day is doing some very wicked things to my mind...$1#$b#If you get too tired from all that heavy lifting, you're always welcome to come over and relax at my place tonight.$1#$b#Don't keep me waiting...$4#$action AddBuff maisarah_RiledUp 252000",
-  "maisarah.saloon.nighttime": "Hi darling!#$action yudhasocii.MaisarahServiceMenu_OpenShop",
   "LoosenedBuff.DisplayName": "Loosened Up",
   "LoosenedBuff.Description": "She worked some of that tension out. You've got a little extra pep in your step.",
   "WreckedBuff.DisplayName": "Wrecked",
   "WreckedBuff.Description": "She took everything out of you — and gave plenty back. Good luck walking straight.",
+  "maisarah.town.daytime": "Well, well... look who decided to take a break from the fields. $0#$b#Are you just using the farm as an excuse to come here and stare at my tits, darling?$1#$b#You know, watching you sweat out there all day is doing some very wicked things to my mind...$1#$b#If you get too tired from all that heavy lifting, you're always welcome to come over and relax at my place tonight.$1#$b#Don't keep me waiting...$4#$action AddBuff maisarah_RiledUp 252000",
+  "maisarah.saloon.nighttime": "Hi darling!#$action yudhasocii.MaisarahServiceMenu_OpenShop",
+
+  // =====================================================================
+  // ENTRY DIALOGUE
+  // =====================================================================
+  "Saloon_Entry": "Hey everyone!/Emi, pour me a cold one, would you?/Aughh back to business",
+  "ManorHouse_Entry": "Hi Papi~! Missed your favorite girl?/Mmmhh... ready to lock the office door for me?/Ah, @... care to join my private consultation?",
+
+  // =====================================================================
+  // FESTIVALS
+  // =====================================================================
+
+  "spring_23": "The Flower Dance is tomorrow, huh?$0#$b#Everyone's so excited to twirl beneath all that sunshine.#$b#I've always preferred a more private kind of dancing, though.#$b#The kind with dim lights, close steps, and an all-night rhythm.$4#$e#Want to practice with me tonight, @? My room's upstairs. I'll leave the door unlocked. Hehe~$3",
+  "flowerdance.Maisarah": "Oh, hello there, handsome. I  was just come to socialize with the other townsfolk.$0#$b#You know, dance a little, drink a little...$4#$b#I was hoping to find someone to dance with today, but it seems like everyone else is already paired up. Hehe~$1",
+  "flowerdance.Maisarah_y2": "Many boys invited me to dance today, but I was hoping to find someone a little more... interesting.",
+  "flowerdance.Maisarah_spouse": "Hubby, you look so good in that suit. I can't wait to get you out of it later.$4#$b#But for now, let's dance. I want to show everyone how lucky I am to have a man like you.$1",
+  "flowerdance.Maisarah_spouse_y2": "I'm curious, are you jealous if I dance with other men, or do you like watching me have fun with them? Hehe~$4#$b#I don't mind either way, but I want to know what makes you tick.$1",
+  "danceRejection": "Not today, sweetie.$0#$b#I don't want to be stuck with a partner who can't keep up with me.$1#$b#Maybe next time, if you can handle it.$4",
+
+  // =====================================================================
+  // HEART DIALOGUE & CORE RELATIONSHIP
+  // =====================================================================
+
   "Introduction": "Oh... hello there. You must be the new farmer everyone around town has been talking about, huh?#$b#My name is Maisarah, but you can just call me Mai. It's nice to meet you.#$e#I'm sorry if my outfit is a bit... revealing. It gets suffocatingly hot around here, so I prefer wearing something light...$1#$b#Hmm... your family name sounds familiar, though. I think I knew your grandfather quite well.$1",
-  "danceRejection": "Not today, sweetie. To be honest, this festival's dance feels a bit too... minimal for my taste. $0#$b#Besides, my muscles are already so weak from last night, $1#$b#and I need to save what's left of my energy for later. $1#$e#Why don't you try asking Haley or Penny instead? $1#$b#They look like they could use some company. $1",
+  "Maisarah_Engaged": "T-the Mermaid's Pendant?! Are you out of your mind, @... $6#$b#You actually want to put a ring on a girl like me?! $6#$b#Look into my eyes and tell me you're for real... $6#$b#Because if this is a dream, I never want to wake up. $1#$b#Yes, a million times yes! Come here and let your future wife reward you properly tonight, @... $4",
   "secondChance_Girls": "Hnghh... you want us to go back to the way we were, honey? Come closer then... as long as you promise not to yell at me whenever I come home late and drenched in sweat, okay?$3",
 
-  "maisarah.daily.mon4.1": "You're getting harder to ignore, you know that?$4#$b#Every time you walk past, I find myself watching a little longer than I should.$l#$b#Don't let it go to your head. ...Much.",
-  "maisarah.daily.mon4.2": "I had a client cancel on me this morning.$1#$b#Which means I have a very open schedule and absolutely nothing to do with my hands.$4#$b#Such a waste, don't you think, @?$l",
-  "maisarah.daily.mon4.3": "I wore this on purpose today, @.$4#$b#Don't ask me why. I just had a feeling someone worth dressing for might walk by.$l#$b#...Lucky guess, apparently.",
-  "maisarah.daily.mon4.4": "You know what I like about you?$4#$b#You never look at me like I'm something to be fixed.$l#$b#Most people in this town can't say the same.$1",
-  "maisarah.daily.mon4.5": "I was thinking about you last night.$4#$b#Don't flatter yourself — it wasn't anything serious.$l#$b#...Mostly.$1",
-  "maisarah.daily.mon4.6": "My schedule tonight is... flexible.$4#$b#In case you were wondering.$l#$b#I'm sure you weren't. But now you know.$1",
-  "maisarah.daily.mon4.7": "I've started looking forward to Mondays.$7#$b#That's new for me.$l#$b#I wonder what changed.$4",
-  "maisarah.daily.mon4.8": "Alex came by the Saloon again last night.$1#$b#He's very... persistent.$4#$b#You're not the jealous type, are you, @? I'm just curious.$l",
-  "maisarah.daily.mon4.9": "I smell like someone else's cologne today.$4#$b#Occupational hazard.$1#$b#You don't mind, do you?$l#$b#...Good. I didn't think you would.$4",
-  "maisarah.daily.mon4.10": "There's something I keep meaning to say to you.$4#$b#But every time you're standing close enough to hear it, I get distracted.$l#$b#You're a very inconvenient person to be interested in, @.$1",
-
-  "maisarah.daily.mon.1": "Morning, @. You're up early. I can already tell you've been working hard.$4#$b#You know, there's something terribly unfair about a man looking that good this early in the morning.$l#$b#Now go before I start finding reasons to keep you here.",
-  "maisarah.daily.mon.2": "I was trying to fix a loose button on my dress this morning. I made it worse.$s#$b#Honestly, I'm beginning to suspect some of my clothes are simply too eager to come off.$4#$b#Don't look so pleased with yourself, handsome. I noticed that little smile.",
-  "maisarah.daily.mon.3": "Saloon gets awfully quiet in the afternoon.$0#$b#Sometimes I lie on my bed and enjoy the silence for a while...#$b#Then I start wondering what kind of trouble I could get into if the right person happened to knock on my door.$4",
-  "maisarah.daily.mon.4": "Mmm... you smell like fresh soil and hard work today.$4#$b#It's a surprisingly attractive combination. I might have to start visiting the farm more often.$l#$b#Though if I get too close, don't blame me when I stop pretending I'm only there to admire the crops.",
-  "maisarah.daily.mon.5": "Gus has me helping with the VIP lounge tonight. He says I have a talent for keeping people interested.$4#$b#I told him that's hardly a difficult job when you know exactly what to say... and when to lean a little closer.$l#$b#You should come by tonight, handsome. I promise I'll make the evening memorable.",
-  "maisarah.daily.mon.6": "I bought a new vanilla perfume today.$7#$b#It's soft enough that you only notice it when you're close.$l#$b#Which means you'll have to come closer if you want to smell it properly. Go on... I'm not going to move.",
-  "maisarah.daily.mon.7": "I was supposed to spend the afternoon reading on the balcony.$1#$b#Then you walked past, and suddenly the book became very difficult to concentrate on.$4#$b#Honestly, @, if you're going to look like that while doing farm work, you should at least warn a girl.",
-  "maisarah.daily.mon.8": "I caught myself smiling at the window this morning. Embarrassing, isn't it?$s#$b#Then I realized I was watching you work outside.$l#$b#You have no idea how distracting a strong pair of shoulders can be from this distance.",
-  "maisarah.daily.mon.9": "I attempted breakfast this morning. It was a complete disaster.$s#$b#Perhaps I need a farmer's help. I've heard you people are very good with your hands.$4#$b#Oh, don't give me that look. I was talking about cooking... mostly.",
-  "maisarah.daily.mon.10": "Have you noticed how pretty the flowers are around here?#$b#Back in my hometown, I never had much space for a garden. Everything was crowded and noisy.$7#$b#Now I can pick something beautiful whenever I want.$4#$b#Although I suppose I already have one favorite thing to look at around here.",
-  "maisarah.daily.mon.11": "I helped Penny carry some books earlier. She thanked me and hurried away before I could tease her.$1#$b#People in this town are terribly easy to embarrass.$4#$b#You're different, though. I wonder how close I have to get before I finally make you lose that confident little smile.",
-  "maisarah.daily.mon.12": "I have a shift at the Manor House later. Apparently they trust me with important things now.$1#$b#I'm still not sure whether that's because I'm responsible or because nobody has the courage to tell me no.$4#$b#Either way, I intend to enjoy myself.",
-  "maisarah.daily.mon.13": "Your hands look rougher every time I see you.$4#$b#There's something I like about that. They look like they actually work for a living.$l#$b#I've always been curious what those hands are capable of when they're not holding a tool.",
-  "maisarah.daily.mon.14": "I spent all afternoon rearranging my room. Now my bed is facing a slightly different direction.$s#$b#A tremendous achievement, I know.$1#$b#You should come upstairs and inspect my work sometime. Just be warned... I might decide the furniture isn't the most interesting thing in the room.",
-  "maisarah.daily.mon.15": "You know, @... I'm getting rather comfortable here.$7#$b#The quiet mornings, the familiar faces, the little attic upstairs... and having a certain handsome farmer wandering into my life.$4#$b#It's dangerous, really. A woman could get used to having someone she actually wants to see waiting outside her door.",
+  "maisarah.daily.mon4.1": "You're getting harder to ignore, @.$4#$b#And I'm not trying very hard.#$b#Don't let it go to your head. ...Much.$0",
+  "maisarah.daily.mon4.2": "I had a client cancel on me this morning.$1#$b#So my whole day just opened up. Shame, really — I've got all this time and no one to spend it on.$4#$b#Unless you've got ideas, @?",
+  "maisarah.daily.mon4.3": "You ever have one of those days where everything's fine and you're still in a mood?$1#$b#That's me today. No reason. Just... moody.#$b#You're not helping, by the way. Standing there like that.$4",
+  "maisarah.daily.mon4.4": "You know what I like about you?$4#$b#You never look at me like I'm something to be fixed.#$b#Most people in this town can't say the same.$1",
+  "maisarah.daily.mon4.5": "Couldn't sleep last night. Guess whose fault that is.$4#$b#Don't flatter yourself. You're not that interesting.#$b#...You're a little interesting.$1",
+  "maisarah.daily.mon4.6": "My schedule tonight is... flexible.$4#$b#In case you were wondering.#$b#I'm sure you weren't. But now you know.$1",
+  "maisarah.daily.mon4.7": "I don't usually remember small things about people.$4#$b#But I remembered yours. The stupid ones.#$b#Make of that what you will.$0",
+  "maisarah.daily.mon4.8": "Alex came by the Saloon again last night.$1#$b#He's very... persistent.$4#$b#You're not the jealous type, are you, @? I'm just curious.",
+  "maisarah.daily.mon4.9": "New week, honey.$4#$b#Work hard, save up.#$b#This weekend you're all mine. Don't be late.$3",
+  "maisarah.daily.mon4.10": "There's something I keep meaning to say to you.$4#$b#But every time you're standing close enough to hear it, I get distracted.#$b#You're a very inconvenient person to be interested in, @.$1",
 
   "maisarah.daily.mon6.1": "Alex was here earlier.$4#$b#Left smelling like the gym and looked very pleased with himself.$1#$b#You know how it is. Monday routine.$4#$b#...Don't make that face. You already knew.$3",
   "maisarah.daily.mon6.2": "My knees are a little sore today.$4#$b#Occupational hazard. I'm sure you can guess why.$3#$b#Don't look so scandalized, @. You knew exactly who you were talking to.$4",
@@ -72,6 +82,26 @@
   "maisarah.daily.mon10.8": "The Bouncer at the casino has hands the size of my head.$4#$b#I think about that sometimes.$3#$b#Not because it's relevant.$1#$b#Just because some things leave an impression.$4#$b#Nineteen and a half.$3#$b#Against a wall.$1#$b#You do the math.$4",
   "maisarah.daily.mon10.9": "I know exactly what I smell like when I come home some nights.$4#$b#I know you notice.$3#$b#I know you never say anything.$1#$b#I haven't decided yet if that makes you patient or just very, very good at this.$4#$b#Either way.$3#$b#I appreciate it.$1",
   "maisarah.daily.mon10.10": "Every man I've been with has given me something, @.$4#$b#Gold. Fish. Ore. Bruises. Memories.$3#$b#You know what none of them gave me?$1#$b#This.$4#$b#Whatever this is.$3#$b#Don't ruin it by asking me to define it.$1#$b#Just stay.$4",
+
+  // =====================================================================
+  // DAILY DIALOGUE
+  // =====================================================================
+
+  "maisarah.daily.mon.1": "Morning, @. You're up early. I can already tell you've been working hard.$4#$b#You know, there's something terribly unfair about a man looking that good this early in the morning.$l#$b#Now go before I start finding reasons to keep you here.",
+  "maisarah.daily.mon.2": "I was trying to fix a loose button on my dress this morning. I made it worse.$s#$b#Honestly, I'm beginning to suspect some of my clothes are simply too eager to come off.$4#$b#Don't look so pleased with yourself, handsome. I noticed that little smile.",
+  "maisarah.daily.mon.3": "Saloon gets awfully quiet in the afternoon.$0#$b#Sometimes I lie on my bed and enjoy the silence for a while...#$b#Then I start wondering what kind of trouble I could get into if the right person happened to knock on my door.$4",
+  "maisarah.daily.mon.4": "Mmm... you smell like fresh soil and hard work today.$4#$b#It's a surprisingly attractive combination. I might have to start visiting the farm more often.$l#$b#Though if I get too close, don't blame me when I stop pretending I'm only there to admire the crops.",
+  "maisarah.daily.mon.5": "Gus has me helping with the VIP lounge tonight. He says I have a talent for keeping people interested.$4#$b#I told him that's hardly a difficult job when you know exactly what to say... and when to lean a little closer.$l#$b#You should come by tonight, handsome. I promise I'll make the evening memorable.",
+  "maisarah.daily.mon.6": "I bought a new vanilla perfume today.$7#$b#It's soft enough that you only notice it when you're close.$l#$b#Which means you'll have to come closer if you want to smell it properly. Go on... I'm not going to move.",
+  "maisarah.daily.mon.7": "I was supposed to spend the afternoon reading on the balcony.$1#$b#Then you walked past, and suddenly the book became very difficult to concentrate on.$4#$b#Honestly, @, if you're going to look like that while doing farm work, you should at least warn a girl.",
+  "maisarah.daily.mon.8": "I caught myself smiling at the window this morning. Embarrassing, isn't it?$s#$b#Then I realized I was watching you work outside.$l#$b#You have no idea how distracting a strong pair of shoulders can be from this distance.",
+  "maisarah.daily.mon.9": "I attempted breakfast this morning. It was a complete disaster.$s#$b#Perhaps I need a farmer's help. I've heard you people are very good with your hands.$4#$b#Oh, don't give me that look. I was talking about cooking... mostly.",
+  "maisarah.daily.mon.10": "Have you noticed how pretty the flowers are around here?#$b#Back in my hometown, I never had much space for a garden. Everything was crowded and noisy.$7#$b#Now I can pick something beautiful whenever I want.$4#$b#Although I suppose I already have one favorite thing to look at around here.",
+  "maisarah.daily.mon.11": "I helped Penny carry some books earlier. She thanked me and hurried away before I could tease her.$1#$b#People in this town are terribly easy to embarrass.$4#$b#You're different, though. I wonder how close I have to get before I finally make you lose that confident little smile.",
+  "maisarah.daily.mon.12": "I have a shift at the Manor House later. Apparently they trust me with important things now.$1#$b#I'm still not sure whether that's because I'm responsible or because nobody has the courage to tell me no.$4#$b#Either way, I intend to enjoy myself.",
+  "maisarah.daily.mon.13": "Your hands look rougher every time I see you.$4#$b#There's something I like about that. They look like they actually work for a living.$l#$b#I've always been curious what those hands are capable of when they're not holding a tool.",
+  "maisarah.daily.mon.14": "I spent all afternoon rearranging my room. Now my bed is facing a slightly different direction.$s#$b#A tremendous achievement, I know.$1#$b#You should come upstairs and inspect my work sometime. Just be warned... I might decide the furniture isn't the most interesting thing in the room.",
+  "maisarah.daily.mon.15": "You know, @... I'm getting rather comfortable here.$7#$b#The quiet mornings, the familiar faces, the little attic upstairs... and having a certain handsome farmer wandering into my life.$4#$b#It's dangerous, really. A woman could get used to having someone she actually wants to see waiting outside her door.",
 
   "maisarah.daily.tue.1": "Happy Tuesday, handsome. You're out and about early again today, aren't you?$4#$b#I was just thinking about how quiet this place gets during the day... and how easily I get distracted when a certain strong-shouldered farmer walks into my view.$l#$b#Don't be a stranger, @. You're always welcome to walk up and make my day a little more... interesting. Hehe~$1",
   "maisarah.daily.tue.2": "I was trying to fix a loose button on my dress this morning, but I think I made it worse.$s#$b#Honestly, @... I'm beginning to suspect some of my clothes are simply too eager to come off.$4#$b#Don't look so pleased with yourself, handsome. I noticed that confident little smile.$1",
@@ -185,97 +215,34 @@
   "maisarah.mon2.14": "I spent the entire afternoon rearranging my small bedroom upstairs in the attic.$s#$b#Now my bed is facing a slightly different direction... a truly tremendous achievement, I know... $1#$b#You should come upstairs and inspect my hard work sometime, honey... $4#$b#Just be warned... I might decide the wooden furniture isn't the most interesting thing in the room, mmmhh... $4",
   "maisarah.mon2.15": "Maybe if you play your cards right, I will tell you some scandalous stories about what I used to do back in Zuzu City... $7#$b#But only if you promise not to look so innocent while I share the details... $4#$b#It is a bit dangerous, really... a woman could get used to having someone she actually wants to see waiting right outside her door, hehehe~ $1",
 
-  "Mon4": "Hey, @! Back to the hard work on the farm already? You really are a diligent man.$1#$b#Seeing you work this hard at the start of the week actually makes me feel quite motivated too...$0#$b#Hmm... maybe you can teach me a thing or two about your 'stamina' sometime, sweetie. Mmmhh..~ $4",
-
-  "Tue2": "You've got a bit of dirt right here on your cheek, farmer boy...^Oh, look at you, farmer girl... you've got a bit of dirt right here on your pretty face...#$b#There, all clean~ Hehe... your skin feels so warm and firm under my fingertips.$0#$b#Hmm... it makes me want to touch you somewhere else next time. Do you want me to, sweetie? Mmmhh..~ $4",
-
-  "Tue6": "You wouldn't believe the things people talk about when they think no one is listening, @...$0#$b#Just last night at the saloon, I overheard some very interesting gossip about one of our prominent neighbors...$0#$b#Hmm... if you want me to share the juicy details with you, you'll have to buy me a drink first. Deal? Hehe~ $1",
-
-  "Wed4": "I swear I saw something bizarre near the old community center today.#$e#Looked like... a giant pink toy, walking around on its own. Just tired eyes, probably.$3#$b#Or maybe one of my old 'personal items' finally learned to run away from home~",
-
-  "Wed2": "Phew... taking a little afternoon break is the best part of the day, @.$1#$b#Sometimes my mind gets so noisy, but just sitting out here and watching the wind blow makes everything melt away...$0#$b#Hmm... though it would be much nicer if a handsome farmer like you came over to sit and keep me warm. Mmmhh..~ $4",
-
-  "Thu2": "Ah, @! Perfect timing. I was just trying out a new vanilla body mist in my room...$1#$b#They say sweet scents make a woman look completely irresistible to men. I wonder if that's true...$0#$b#Come closer and take a sniff right here behind my ear. Tell me if you like it, sweetie... Mmmhh..~ $4",
-
-  "Thu4": "Sometimes I just love walking around the edge of the woods when the sun starts to set, @...$0#$b#It’s so quiet out there. No crowd, no loud music, just the sound of the trees...$1#$b#It almost makes me wonder what would happen if a handsome farmer caught me out there alone in the dark... Mmmhh..~ $4",
-
-
- "Thu10": "I think I need new glasses. Or maybe just less time squinting at my phone in the dark...$2#$e#Probably the phone... or maybe I just need something much better to stare at. Present company included, mm~ $4",
-  
-  "Fri3": "This town has really been growing on me, @... it’s so peaceful here.$1#$e#No one here constantly demands my attention or my smiles... well, nobody but you, anyway.$0#$b#And honestly, you are the only exception I don't mind spending my time on. Mmmhh..~ $4",
-  
-  "Fri4": "You ever just want to sit down, have a sweet drink, and forget about everything else?$0#$b#I’m actually very good at keeping people company and pouring drinks...$1#$b#But when I'm sitting here with you, I find myself wishing the night would never end. Mmmhh..~ $4",
-  
-  "Sat2": "Ugh, I chipped my nail again! There is no decent nail salon in this whole valley...$2#$b#I think it got broken while I was cleaning up those messy inn rooms upstairs until dawn last night...$5#$e#Hehe~ I guess my hands will just have to find some other, more exciting work around here instead~ $4",
-  
-  "Sat4": "@, do you ever wonder what you'd be doing if farming didn't work out for you?$0#$b#You've got the kind of face and body that would do incredibly well on a certain kind of camera... trust me, I'd know.$4",
-  
-  "Sun2": "Oh, hey @. Nice day out, isn't it?$1#$e#Feels like nothing bad could happen on a morning this soft...$0#$b#Or maybe... something very, very good could happen instead, if you play your cards right~ Mmmhh..~ $4",
-  
-  "Sun8": "Hey there, @. You look exceptionally good today.$1#$b#Not the fake, dressed-up kind of good—but the real, raw kind that actually makes my heart skip a beat...$0#$e#Careful now, or I might start finding excuses to lock you inside my room for good. Mmmhh..~ $4",
-
-  "Saloon_Entry": "Hey everyone!/Emi, pour me a cold one, would you?/Anyone care to pull up a chair and keep me company tonight?",
-
-  "ManorHouse_Entry": "Hi Papi Lui~! Missed your favorite girl?/Mmmhh... ready to lock the office door for me, Mayor?/Ah, @... care to join my private consultation?",
-
   "spring_12": "Egg Festival is tomorrow, @... I never understood why everyone gets so incredibly excited over hunting for tiny eggs.$0#$b#Though... I suppose I do know a thing or two about handling a pair of delicate, round shapes myself... Mmmhh..~ $4#$e#Hehe~ Good luck with the festival competition tomorrow, handsome. Don't push your stamina too hard.$0",
-
-  "spring_23": "The Flower Dance is tomorrow, huh? Everyone around here is so obsessed with dancing out in the sun...$0#$b#But honestly, I’ve always preferred a different kind of 'dance'. The kind that happens in the dark, where our bodies are pressed tight and dripping in sweat... Mmmhh..~ $4#$e#If you want to practice that kind of rhythm with me tonight, @... my room upstairs is always unlocked. Hehe~ $4",
-
   "summer_Mon": "Phew... this summer heat is absolutely brutal today, @...$2#$e#It makes my skin so sticky and warm. I feel like taking my clothes off and just walking around naked... Mmmhh..~ $4",
-  
   "summer_Mon2": "Can't wait for the night to cool down, handsome...$0#$b#The summer air is just too stifling inside my room. I might have to leave my window and my shirt wide open tonight...$4#$b#You know exactly how to sneak upstairs without Big Gus noticing, right? Hehe~ $4",
-  
   "summer_Mon4": "Working out in the hot sun all day? You really have incredible stamina, @...$1#$b#Believe me, a man with that kind of endurance is highly appreciated in my line of work... Mmmhh..~ $4",
-  
   "summer_Tue": "I tried fishing near the river yesterday, but I caught absolutely nothing...$3#$b#Maybe I’m just better at catching and handling a different kind of 'rod'... if you know what I mean~ $4",
-  
   "summer_Tue2": "Drink some water right now, @. Seriously...$1#$b#I don't want you collapsing in the fields. Who's going to sneak into my room and keep me warm if you're sick? $0",
-  
   "summer_Tue4": "You make farming look so peaceful. I definitely don't have the patience to wait months for things to grow...$0#$b#I prefer things that can get big, hard, and ready to harvest in just a few minutes... Mmmhh..~ $4",
-  
   "summer_Wed": "You're probably the hardest working person in this whole town, @...$1#$e#Well, besides me, of course. Hosting those VIP guests at the bar until dawn is a real workout too~ $0",
-  
   "summer_Wed2": "Ever want to just go to the beach, lay on the sand, and do absolutely nothing?$1#$b#I look pretty good in a micro bikini, you know. Want to come along and help me apply lotion from behind?$4",
-  
   "summer_Wed4": "%Maisarah is whispering into her phone, her smile fading fast...$5#$e#...No. I told you I'm done with the city clubs. Don't call this private number ever again.$5",
-  
   "summer_Sat": "This summer heat is driving me crazy...$2#$e#Though... I guess I’m already used to experiencing a much wilder, breathless kind of 'heat' in those empty inn rooms upstairs... aughHHHHhh~ $4",
-  
   "summer_Sat2": "I completely ran out of sunscreen today...$2#$e#I think I'll go visit Pipi at his shop later. He always gets so red and nervous whenever I ask him to touch my skin... Hehe~ $0",
-  
   "summer_Sat4": "Sometimes I feel a bit guilty letting Big Gus look after me like this...$2#$b#A broken girl shows up with a suitcase, and he just lets me stay upstairs. I guess I'll just have to keep being his favorite 'Daddy's girl' to repay him... $0",
-  
   "summer_Thu": "Ugh! A bug bit me right on my inner thigh! $5#$e#It's so itchy and warm... look, it's right here. Do you want to blow on it to make it feel better, sweetie? Mmmhh..~ $4",
-  
   "summer_Thu2": "Hey, @. I was actually just thinking about you...$1#$e#Specifically, about what those strong farmer hands of yours could do to my body if we were locked in a dark room together... $4",
-  
   "summer_Thu4": "*yawn* I'm so incredibly bored today...$3#$b#Nothing to do in this quiet village but wait for a handsome man to come over and do something wicked to me... Mmmhh..~ $4",
-  
   "summer_Thu8": "@, what actually attracts you most in a woman? My face? My personality? Or...$3#$b#Is it because of how tight this skirt looks on my hips? Don't lie to me, handsome... Hehe~ $0",
-  
   "summer_Sun": "Wearing all black in this heat was definitely a mistake...$2#$e#But it makes my tits ( ͜.人 ͜. ) look absolutely perfect, so it's totally worth the sweat... Mmmhh..~ $4",
-  
   "summer_Sun2": "Hey @, taking a break from your fields just to come and tease me?$1#$e#Go ahead... I don't mind being misbehaved around you at all.$4",
-  
   "summer_Sun4": "This weather really makes me miss the ocean breeze back at Ginger Coast City...$3#$b#Those neon lights, the private yachts, the rich men buying my nights... but somehow, I'd still rather be stuck here with you.$0",
-  
   "summer_Fri": "Here, drink this Joja Cola. [167]$1#$b#Don't push yourself too hard out there. If you die, who's going to buy me drinks at the bar tonight? $0",
-  
   "summer_Fri2": "@? You look completely wiped out from the heat...$3#$b#Take this [167] and sit down next to me. Let me wipe that sweat off your neck... it's a free service just for you~ $0",
-  
   "summer_Fri4": "Come find me upstairs this weekend, @...$0#$b#The VIP guests can wait. I'll lock my door and put my phone away just for you tonight... Mmmhh..~ $4",
-  
   "summer_10": "The Luau festival is tomorrow. I hope nobody ruins the soup...$1#$e#Though... I heard the Sugar Governor is coming to town. I better prepare my best outfit so he leaves a fat pouch of gold tonight... Hehe~ $0",
-  
   "summer_27": "I've never seen the glowing jellyfish before...$3#$e#I missed them last year because I passed out drunk in one of the inn rooms upstairs after a long night... aughHHHHhh~ $2",
-  
   "fall_Mon": "Hey @! The weather's cooling off beautifully today.$1#$e#It makes me want to leave the saloon more often. Want to go for a private walk together somewhere quiet? Mmmhh..~ $4",
-  
   "fall_Mon2": "By the way, @... my birthday is coming up very soon.$0#$b#I don't expect much, but... you're definitely going to visit my room upstairs and give me a very 'special' present, right? Hehe~ $4",
-  
   "fall_Mon4": "Fall is definitely my favorite season, honestly.$0#$b#The cool breeze feels amazing on my skin... but it also makes my bed feel a bit too big and lonely at night... Mmmhh..~ $4",
-  
   "fall_Tue": "You ever get tired of people asking too many questions, @?$3#$b#That's why I like you. You don't ask about my night job, you just look at my body with those honest eyes... Hehe~ $0",
   
   "fall_Tue2": "Cooler weather means I can finally try on some tight, thigh-high stockings.$1#$e#They look incredibly seksi with my pleated skirt. Want me to show you later tonight? Mmmhh..~ $4",
@@ -337,6 +304,9 @@
   "winter_7": "The Festival of Ice is tomorrow! $1#$b#Cold outdoor sports were never my thing, but I'll gladly cheer for you while wearing something extremely tight and seksi... Hehe~ $0",
   
   "winter_24": "The Feast of the Winter Star is tomorrow, handsome! $1#$e#For the first time in my life, I'm actually looking forward to a holiday... make sure you visit my room after dark, okay?$4",
+
+  "PreServiceBasic": "Oh, just a quick session to relieve your tension?~$1#$b#Come closer, darling... let's get a little more comfortable and see where the night takes us.$1",
+  "PreServicePremium": "Oh? You want me all to yourself for the whole night, huh~$1#$b#I love a man who knows how to take what he wants.$1#$b#Let me make you forget everything else sweetheart...$4",
 
   "gift.loved.1": "Is this for me, honey? you spoil me too much! $1#$b#Mmmnhh... let me show you my gratitude... $4",
   "gift.loved.2": "Ooh, Gold well spent! You know exactly how to make me happy... $1#$b#Come here, honey... let me give you a big hug~ $1",
@@ -407,7 +377,7 @@
   
   "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $2#$b#My skin feels so sticky and warm. I think I need to drop this tiny micro bikini and jump into the water right now... want to join me? Mmmhh..~ $4",
 
-  "sched_spring.000": "Ugh, @... the wind today keeps blowing this tiny skirt right up.$0#$b#Mr. Lewis and Pierre have been staring at my backside the whole time I've been walking...$4#$b#Come walk right behind me and block their view, @... unless you want to stare at it too? Hehe~ $4",
+  "sched_spring.000": "Hi, I'm just taking selfies for my social media account, @...$1#$b#I post a lot of my outfits and pose there.$4#$b#I just got a new camera lens that makes my tits ( ͜.人 ͜. ) look absolutely perfect... Mmmhh..~ $6#$e#Anyways, have you subscribed to my OnlyFarms account yet? *giggles*$5",
 
   "sched_drink.000": "One more round, Daddy... Make it strong~ $1#$e#Ugh, @... those old men keep staring at my tits and it's making my head spin... $2#$b#Stay close to me, would you? $4",
 
@@ -436,6 +406,11 @@
   "sched_desert_festival.006": "I feel so much safer hanging around Marlon's booth...$0#$b#I heard there are strange monsters with big tentacles lurking inside the cave$2#$b#I hope he doesn't mind keeping a close eye on me.$0#$b#In return, I can help guard their Eggs.. If you know what I mean. *giggles*$4",
 
   "sched_desert_festival.007": "Oh! @, you're here!$1#$b#I was just talking to this nice cowboy about... *ahem*... local spices.$0#$b#He says he's looking for some 'extra flavor' tonight. Should I recommend him something?$4",
+  
+  "eggfestival.Maisarah": "Spring really brings out the best in everyone's outfits, doesn't it?$1#$b#Though, I think this dress is a bit too tight for running around in the dirt.$0#$b#Maybe you can help me... 'stretch' it out later?$4",
+  "eggfestival.Maisarah_y2": "Meet me by the river when the hunt starts, @.$4#$b#There are much better things to do in the grass than picking up eggs.$3#$b#...Let Abigail win. She needs it more than you do.$4",
+  "eggfestival.Maisarah_spouse": "I think I ate way too much at the food stand.$1#$b#I feel so full... but not as full as I want to be later.$4#$b#Find a quiet spot for us, hubby. I can't wait until we get home.$3",
+  "eggfestival.Maisarah_spouse_y2": "Are you joining the hunt, darling?$1#$b#Make me proud, okay? Show all the wives in Pelican Town that my husband has way more stamina than theirs.$4#$b#Don't worry about the competition... I'll make sure to keep the other men very distracted.$3",
 
   "sched_praying.000": "Mmhh... Oh, Yoba... I offer this sinful body to You... $2#$b#The sacred oil drips down my heavy chest, reminding me of all the wicked, beautiful sins I've committed this week... $2#$b#Accept this dripping, aching flesh as my highest devotion... Forgive me, for my desires are insatiable... Mmmhh...~ $2",
 
@@ -568,6 +543,76 @@
   "spouseRoom_Maisarah": "Mmmhh... I still can't believe this custom room is officially mine...$1#$b#It feels less like hiding my modeling business and more like... a cozy home for a premium girl...$0",
   "funLeave_Maisarah": "Heading out to town for a bit, @... I have a rather... private business meeting to attend to.$1#$b#Be a good boy and take care of the house, honey. Don't think too much about where my big assets are going to spend the night... *giggle*$1",
   "funReturn_Maisarah": "I'm finally back in the house...$1#$b#Did you miss your favorite slut, honey?~$1",
+
+  // =====================================================================
+  // CONVERSATION TOPICS — COMMUNITY CENTER
+  // =====================================================================
+
+  "ct.cc_Begin": "I heard some strange noises coming from the old Community Center last night.$0#$b#And I mean *strange*. Not the kind you're thinking of, darling.$1#$b#...Probably. Don't go looking for them.$0",
+
+  "ct.cc_Bus": "The bus to the desert is finally running again.$1#$b#Sandy's been nagging me to visit for months.#$b#Guess I have no excuse to keep her waiting now.$4",
+
+  "ct.cc_Bridge": "The quarry bridge is fixed.$0#$b#Now I get a front-row seat to sweaty men hauling heavy rocks all day.#$b#Best renovation this town's ever had.$4",
+
+  "ct.cc_Complete": "The Community Center actually looks... beautiful now.$1#$b#Didn't think this town had it in them.#$b#Maybe I should stop underestimating people.$4",
+
+  "ct.cc_Boulder": "That giant boulder on the mountain is finally gone.$0#$b#Used to remind me of a few men I know.#$b#Big, stubborn, and impossible to move out of the way.$1",
+
+  "ct.cc_Greenhouse": "They built a greenhouse on your farm?$1#$b#Year-round crops... and year-round excuses for me to visit.#$b#Just an observation, darling.$4",
+
+  "ct.cc_Minecart": "The minecarts are running again.$0#$b#Fast travel. Would've saved me a lot of walking after certain... late-night appointments.$4#$b#Don't ask.$1",
+
+  // =====================================================================
+  // CONVERSATION TOPICS — JOJA
+  // =====================================================================
+
+  "ct.joja_Begin": "So you're really doing this Joja thing, huh?$0#$b#Can't say I hate it. Corporate types usually tip better anyway.$1#$b#At least the place will be cleaner.$0",
+
+  "ct.joja_Complete": "Wait, so all those Joja guys moved in here?$4#$b#Why didn't anyone tell me.#$b#Are any of them... you know. Worth looking at?$3",
+
+  // =====================================================================
+  // CONVERSATION TOPICS — TOWN EVENTS
+  // =====================================================================
+
+  "ct.movieTheater": "So they finally finished that movie theater.$1#$b#Dark room, soft seats... and nobody cares what happens in the back row.#$b#Yeah. I'll be there.$4",
+
+  "ct.pamHouseUpgrade": "So you're the one who bought Pam a house.$4#$b#I should've known. You've got that look...$4#$b#The one that says you do nice things and then act all humble about it.$3#$e#...It's kind of hot, honestly.$4",
+
+  "ct.pamHouseUpgradeAnonymous": "Pam's got a new house and nobody's fessing up.$1#$b#Honey, I know every wallet in this town.$3#$b#And I've got a pretty good idea whose it was.$4",
+
+  "ct.willyCrabs": "Willy's been acting strange. Keeps muttering about crabs.$4#$b#I offered to help him... handle it.#$b#He turned red and walked away. Weird.$1",
+
+  // =====================================================================
+  // CONVERSATION TOPICS — LIFE EVENTS  
+  // =====================================================================
+
+  "ct.wedding": "Someone in town just got married.$1#$b#How romantic.$0#$b#I do love a good wedding.$4#$b#The reception is always the most interesting part.$1",
+
+  "ct.babyBoy": "I heard someone's having a baby boy.$1#$b#A new little man in town.$0#$b#How sweet. The world can always use more of those.$4",
+
+  "ct.babyGirl": "A baby girl in Pelican Town.$1#$b#Welcome to the world, little one.$0#$b#I hope she grows up knowing exactly what she's worth.$4",
+
+  "ct.divorce": "I heard someone got divorced.$2#$b#These things happen.$0#$b#Life's too short to stay somewhere you don't belong.$4",
+
+  // =====================================================================
+  // CONVERSATION TOPICS — FESTIVALS & ACHIEVEMENTS
+  // =====================================================================
+
+  "ct.wonEggHunt": "You won the egg hunt?$1#$b#Look at you, running around in the mud collecting eggs.$4#$b#Surprisingly attractive, honestly.$1",
+
+  "ct.wonGrange": "First place at the Grange Display.$1#$b#Impressive.$0#$b#You're full of surprises, @.$4",
+
+  // =====================================================================
+  // CONVERSATION TOPICS — MISC
+  // =====================================================================
+
+  "ct.GreenRainFinished": "That green rain was something else.$0#$b#I stayed inside all day.$1#$b#Well... mostly inside.$4",
+
+  "ct.Introduction": "New to Pelican Town?$1#$b#You'll fit right in.$0#$b#Everyone here has a story.$4#$b#Mine's just more interesting than most.$1",
+
+  // =====================================================================
+  // CONVERSATION TOPICS — MISC
+  // =====================================================================
 
   "event_2hearts_willy_000": "So there we were, storm rollin' in hard from the east, and I hauled up somethin' the size of my damn boat. Biggest catch I've seen in forty years at sea—",
   "event_2hearts_clint_000": "You said it was 'the size of your boat' last week too, Willy. And the week before that. The thing gets bigger every time you tell it.$s",
@@ -867,13 +912,5 @@
   "event_bachelor_willy_022": "*raises empty cup* $h#$b#...to the farmer. $1",
   "event_bachelor_lewis_022": "*quietly* ...to the farmer. $0",
   "event_bachelor_demetrius_020": "*barely audible* $0#$b#...to the farmer. $1",
-  "event_bachelor_nar_021": "*[ANIMATION: Farmer finishes his drink. Sets the glass down. Says nothing.]*",
-
-  "eggfestival.Maisarah": "Spring really brings out the best in everyone's outfits, doesn't it?$1#$b#Though, I think this dress is a bit too tight for running around in the dirt.$0#$b#Maybe you can help me... 'stretch' it out later?$4",
-
-  "eggfestival.Maisarah_y2": "Meet me by the river when the hunt starts, @.$4#$b#There are much better things to do in the grass than picking up eggs.$3#$b#...Let Abigail win. She needs it more than you do.$4",
-
-  "eggfestival.Maisarah_spouse": "I think I ate way too much at the food stand.$1#$b#I feel so full... but not as full as I want to be later.$4#$b#Find a quiet spot for us, hubby. I can't wait until we get home.$3",
-
-  "eggfestival.Maisarah_spouse_y2": "Are you joining the hunt, darling?$1#$b#Make me proud, okay? Show all the wives in Pelican Town that my husband has way more stamina than theirs.$4#$b#Don't worry about the competition... I'll make sure to keep the other men very distracted.$3"
+  "event_bachelor_nar_021": "*[ANIMATION: Farmer finishes his drink. Sets the glass down. Says nothing.]*"
 }

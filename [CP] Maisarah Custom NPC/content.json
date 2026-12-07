@@ -23,14 +23,13 @@
          "LogName": "Blank JSON load",
          "Action": "Load",
          "Target": "Characters/Dialogue/Maisarah, Characters/schedules/Maisarah, Strings/schedules/Maisarah, Characters/Dialogue/MarriageDialogueMaisarah",
-         "FromFile": "data/blank.json"
+         "FromFile": "data/Blank.json"
       },
       {
          "LogName": "Maisarah Manifestation",
          "Action": "Include",
-         "FromFile": "data/dispos.json"
+         "FromFile": "data/Dispos.json"
       },
-
       // =====================================================================
       // PORTRAITS & SPRITES
       // =====================================================================
@@ -53,7 +52,7 @@
       {
          "LogName": "Maisarah Portraits - Seasonal",
          "Action": "Load",
-         "Target": "Portraits/Maisarah_Spring, Portraits/Maisarah_Fall, Portraits/Maisarah_Winter",
+         "Target": "Portraits/Maisarah_Spring, Portraits/Maisarah_Spring, Portraits/Maisarah_Fall, Portraits/Maisarah_Winter",
          "FromFile": "assets/{{Target}}.png"
       },
       {
@@ -84,7 +83,6 @@
          "Target": "Characters/LewisDoggy",
          "FromFile": "assets/Characters/{{TargetWithoutPath}}.png"
       },
-
       // =====================================================================
       // FARMER SPRITE OVERRIDES
       // =====================================================================
@@ -153,7 +151,7 @@
          "LogName": "Blank Load - Custom Saloon Attic Events",
          "Action": "Load",
          "Target": "Data/Events/Custom_SaloonAttic",
-         "FromFile": "data/blank.json"
+         "FromFile": "data/Blank.json"
       },
 
       // =====================================================================
@@ -202,17 +200,17 @@
       {
          "LogName": "Include - Gift Tastes",
          "Action": "Include",
-         "FromFile": "data/gifttastes.json"
+         "FromFile": "data/Gifttastes.json"
       },
       {
          "LogName": "Include - Festivals",
          "Action": "Include",
-         "FromFile": "data/festivals.json"
+         "FromFile": "data/Festivals.json"
       },
       {
          "LogName": "Include - Movies",
          "Action": "Include",
-         "FromFile": "data/movies.json"
+         "FromFile": "data/Movies.json"
       },
 
       // =====================================================================
@@ -306,7 +304,7 @@
          "Action": "EditData",
          "Target": "Strings/StringsFromCSFiles",
          "Entries": {
-            "Maisarah_Engaged": "T-the Mermaid's Pendant?! Are you out of your mind, @... $6#$b#You actually want to put a ring on a girl like me?! $6#$b#Look into my eyes and tell me you're for real... $6#$b#Because if this is a dream, I never want to wake up. $1#$b#Yes, a million times yes! Come here and let your future wife reward you properly tonight, @... $4"
+            "Maisarah_Engaged": "{{i18n:Maisarah_Engaged}}"
          }
       },
       {
@@ -318,10 +316,11 @@
             "still_sleeping.000": "{{i18n:sched_still_sleeping.000}}",
             "praying.000": "{{i18n:sched_praying.000}}",
             "comcenter_lewis.000": "{{i18n:sched_comcenter_lewis.000}}",
-            "sched_comcenter_day.000": "{{i18n:sched_comcenter_day.000}}",
-            "sched_comcenter_day.001": "{{i18n:sched_comcenter_day.001}}",
+            "comcenter_day.000": "{{i18n:sched_comcenter_day.000}}",
+            "comcenter_day.001": "{{i18n:sched_comcenter_day.001}}",
             "drink.000": "{{i18n:sched_drink.000}}",
             "rain.000": "{{i18n:sched_rain.000}}",
+            "spring.000": "{{i18n:sched_spring.000}}",
             "summer.000": "{{i18n:sched_summer.000}}",
             "summer.001": "{{i18n:sched_summer.001}}",
             "fall.000": "{{i18n:sched_fall.000}}",
