@@ -62,7 +62,7 @@
   "wed6_notjealous": "Huh. Confident, aren't you?$1#$b#Or maybe you just don't care.$0#$b#Either way... now I kinda want to do it just to prove a point.$4#$b#Don't say I didn't warn you.$3",
   "wed6_fallback": "$p 770601#Still thinking about that face you made. I liked it. Maybe a little too much.$4|So you really don't care? Bold. But I'm watching you, @.$4",
   "spring_Wed8": "You know, @...$4#$b#I like the way you look at me.$1#$b#Most people here look right through me, or they just see the surface.$0#$b#But you... you actually see me.$4#$b#It's kind of dangerous, you know. Makes a girl want to show you more.$4",
-  "spring_Wed10": "I've been thinking about you all day.$4#$b#It's distracting, honestly.$4#$b#I tried to focus on my work, but my mind kept wandering back to you.$4#$b#So... here I am. What are we going to do about this, @?$4",
+  "spring_Wed10": "I've been thinking about you all day.$2#$b#It's distracting, honestly.#$b#I tried to focus on my work, but my mind kept wandering back to you.$4#$b#So... here I am. What are we going to do about this, @?$3",
 
   "spring_Thu": "Ugh, is it Thursday already?$2#$b#The week feels like it's dragging and flying by at the same time.$0#$b#Anyway, how's your morning going, @?$1",
   "spring_Thu2": "Hey @! You caught me spacing out.$1#$b#I was just thinking about a weird dream I had. Something about a giant potato chasing me.$0#$b#...Okay, maybe I'm just hungry.$1#$b#Have you eaten yet?$1",
@@ -129,7 +129,7 @@
   "su_wed6_fallback": "$p 880301#Still think hands can be comforting? I can't stop thinking about it.$4|Still think it's weird? You're probably right. But I don't care.$4",
   "summer_Wed8": "The heat makes my mind wander to strange places.$4#$b#I keep thinking about things I shouldn't.$3#$b#Things that involve you, me, and maybe... not much clothing.$4#$b#Does that scare you, @? Or does it excite you?$4",
   "summer_Wed10": "You know, @... I was talking to Harvey today.$4#$b#He said something that stuck with me.$0#$b#He said I should be careful with my lifestyle.$4#$b#But I don't want to be careful.$4#$b#I want to be reckless. With you. Right now.$4",
-  
+
   "summer_Thu": "Ahh, Thursday.$1#$b#You know, I always feel a little lucky on Thursdays.$0#$b#Maybe it's just a superstition, but I'll take any excuse to feel good.$1#$b#How's your day going, @?$1",
   "summer_Thu2": "Hey @! You ever feel like taking a risk?$1#$b#I'm not usually a gambler, but sometimes... the thrill is just too tempting.$0#$b#I wonder if today's my lucky day.$1#$b#What about you? Do you trust your luck?$1",
   "summer_Thu4": "You know, I've been thinking about how unpredictable life is.$0#$b#One minute you're playing it safe, the next... you're betting everything on a single hand.$1#$b#I think I'm starting to like the unpredictability.$3#$b#It makes my heart race.$4",
@@ -149,6 +149,26 @@
   "su_fri6_fallback": "$p 880501#Still trying to save me from myself?$1#$b#Don't bother. I'm a lost cause tonight.$4|Still wanna join me?$3#$b#Good. Because I'm not holding back tonight.$4",
   "summer_Fri8": "Fuck, I'm so hot.$4#$b#Not just the weather...$4#$b#I mean, look at me, @.$3#$b#I'm practically dripping.$4#$b#And I really, really need someone to help me cool down.$4",
   "summer_Fri10": "I've been thinking about you all day, @.$4#$b#And I'm tired of waiting.$4#$b#I don't care about the heat, or the sweat, or who might see us.$4#$b#I need you. Right now.$4#$b#Let's get out of here. Somewhere we won't be disturbed.$4",
+
+  "summer_Sat": "Ahh, Saturday night!$1#$b#The whole valley feels like it's buzzing with energy tonight.$0#$b#Are you going out, @? Or staying in?$1",
+  "summer_Sat2": "Hey @! You look like you're ready for the weekend.$1#$b#I swear, the summer nights make everyone a little bit crazy.$0#$b#In a good way, of course.$1#$b#Have you noticed?$1",
+  "summer_Sat4": "You know, I love how people look at me when I walk into a room during summer.$0#$b#It's like they can't help themselves.$3#$b#I'm not complaining. I like the attention.$4#$b#Don't you think it's fun to be watched?$1",
+  "summer_Sat6": "$q 880601/880602 su_sat6_fallback#Hey @, random question. If you saw me surrounded by a bunch of guys at a party... would you step in and claim me, or just watch from the corner?#$r 880601 0 su_sat6_claim#I'd step in. You're with me.#$r 880602 0 su_sat6_watch#I'd probably just watch.",
+  "su_sat6_claim": "Ooh, possessive.$3#$b#I like that.$4#$b#But I might make you work for it.$4#$b#I don't get claimed that easily.$3",
+  "su_sat6_watch": "A watcher, huh?$1#$b#I had a feeling.$0#$b#That's okay. I put on a much better show when I know someone's watching.$4#$b#Just don't blink.$3",
+  "su_sat6_fallback": "$p 880601#Still thinking about claiming me? I like a man who takes charge.$4|Still just watching? Good. I hope you're enjoying the view.$4",
+  "summer_Sat8": "Fuck, I'm feeling so bold tonight.$4#$b#The heat, the music, the way people are looking at me...$3#$b#It's making me want to do something completely reckless.$4#$b#You wanna be part of that recklessness, @?$4",
+  "summer_Sat10": "I'm tired of playing games, @.$4#$b#I know what I want. And I know what you want.$4#$b#Let's skip the party. Let's skip the crowd.$4#$b#Take me somewhere we can be completely alone. Right now.$4",
+
+  "summer_Sun": "Ahh, Sunday.$1#$b#The one day where I can actually breathe.$0#$b#No work, no clients, just... me.$1#$b#How are you spending your day off, @?$1",
+  "summer_Sun2": "Hey @! You caught me relaxing.$1#$b#I was just thinking about how quiet the valley gets on Sundays.$0#$b#It's almost... too quiet.$1#$b#Makes you wonder what everyone's doing behind closed doors.$1",
+  "summer_Sun4": "You know, I don't usually talk about this, but...$4#$b#Sundays are important to me.$0#$b#I spend the morning reflecting. Praying. Just... being still.$1#$b#It's the one time I feel truly at peace with myself.$4",
+  "summer_Sun6": "$q 880701/880702 su_sun6_fallback#Hey @, random question. Do you believe that everyone deserves a fresh start on Sundays? Or are some things just... unforgivable?#$r 880701 0 su_sun6_forgive#Everyone deserves a fresh start.#$r 880702 0 su_sun6_unforgive#Some things are unforgivable.",
+  "su_sun6_forgive": "That's... kind of beautiful.$4#$b#I wish I could believe that.$0#$b#Maybe one day I will.$1",
+  "su_sun6_unforgive": "Yeah...$1#$b#I thought so too.$0#$b#But then again, everyone has their own version of unforgivable.$3#$b#Even me.$4",
+  "su_sun6_fallback": "$p 880701#Still think everyone deserves a fresh start? You're too good for this world, @.$1|Still unforgiving? That's okay. We all have our limits.$3",
+  "summer_Sun8": "The summer is almost over...$0#$b#It's funny how fast it went by.$1#$b#I did a lot of things I'm not proud of this season.$3#$b#But I also did a few things I'll never forget.$4#$b#You were a big part of that, @.$4",
+  "summer_Sun10": "I'm glad you're here, @.$4#$b#Sunday used to be my day of rest.$4#$b#But now... I just want to spend it with you.$4#$b#No work, no secrets, no games.$4#$b#Just us. Is that okay?$4",
 
   "Maisarah_Engaged": "T-the Mermaid's Pendant?! Are you out of your mind, @... $6#$b#You actually want to put a ring on a girl like me?! $6#$b#Look into my eyes and tell me you're for real... $6#$b#Because if this is a dream, I never want to wake up. $1#$b#Yes, a million times yes! Come here and let your future wife reward you properly tonight, @... $4",
   "secondChance_Girls": "Hnghh... you want us to go back to the way we were, honey? Come closer then... as long as you promise not to yell at me whenever I come home late and drenched in sweat, okay?$3",
