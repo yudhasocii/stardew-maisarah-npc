@@ -173,9 +173,9 @@
          "FromFile": "data/Buffs.json"
       },
       {
-         "LogName": "Include - NPC Comments",
+         "LogName": "Include - NPC CT",
          "Action": "Include",
-         "FromFile": "data/NpcComments.json"
+         "FromFile": "data/Dialogue/VillagersCT.json"
       },
       {
          "LogName": "Include - DDFC Portrait Config",
@@ -185,12 +185,12 @@
       {
          "LogName": "Include - Dialogue",
          "Action": "Include",
-         "FromFile": "data/Dialogue/Dialogue.json"
+         "FromFile": "data/Dialogue/Maisarah/Dialogue.json"
       },
       {
          "LogName": "Include - Marriage Dialogue",
          "Action": "Include",
-         "FromFile": "data/Dialogue/MaisarahMarriageDialogue.json"
+         "FromFile": "data/Dialogue/Maisarah/MaisarahMarriageDialogue.json"
       },
       {
          "LogName": "Include - Schedule",

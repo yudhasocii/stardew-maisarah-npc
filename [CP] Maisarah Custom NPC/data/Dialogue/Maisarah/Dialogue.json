@@ -25,7 +25,10 @@
         "spring_Wed":   "{{i18n:spring_Wed}}",
         "spring_Wed2":  "{{i18n:spring_Wed2}}",
         "spring_Wed4":  "{{i18n:spring_Wed4}}",
-        "spring_Wed6":  "{{i18n:spring_Wed6}}",
+        "spring_Wed6": "{{i18n:spring_Wed6}}",
+        "wed6_jealous": "{{i18n:wed6_jealous}}",
+        "wed6_notjealous": "{{i18n:wed6_notjealous}}",
+        "wed6_fallback": "{{i18n:wed6_fallback}}",
         "spring_Wed8":  "{{i18n:spring_Wed8}}",
         "spring_Wed10": "{{i18n:spring_Wed10}}",
 
