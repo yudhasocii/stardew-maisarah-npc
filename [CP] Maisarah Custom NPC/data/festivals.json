@@ -130,17 +130,16 @@
 			"Target": "Data/Festivals/summer11",
 			"TextOperations":
    			[
-   				//SetUp
 				{
    				    "Operation": "Append",
    				    "Target": ["Entries", "Set-Up_additionalCharacters"],
-   				    "Value": "Maisarah 52 11 down",
+   				    "Value": "Maisarah 32 7 down",
    				    "Delimiter": "/"
 				},
 				{
 			        "Operation": "Append",
 			        "Target": [ "Entries", "MainEvent_additionalCharacters" ],
-			        "Value": "Maisarah 44 11 left",
+			        "Value": "Maisarah 32 19 up",
 			        "Delimiter": "/"
 		        },
                 {
@@ -155,7 +154,7 @@
                     "Value": "Maisarah 19 7 down",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Luau - dialogue",
@@ -165,20 +164,9 @@
 			{ "Maisarah": "{{i18n:luau.Maisarah}}",
 			  "Maisarah_y2": "{{i18n:luau.Maisarah_y2}}",
 			  "Maisarah_spouse": "{{i18n:luau.Maisarah_spouse}}", 
-			  "Maisarah_spouse_y2": "{{i18n:luau.Maisarah_spouse_y2}}", 
-			},
+			  "Maisarah_spouse_y2": "{{i18n:luau.Maisarah_spouse_y2}}" 
+			}
 		},
-		// Pelican Town Potluck changes the Luau to a Potluck, so you may want a variant of dialogue.
-		//{	
-		
-		//"LogName": "Luau - dialogue - Potluck compat",
-		//"Action": "EditData",
-		//"Target": "Data/Festivals/summer11",
-		//"When": { "HasMod: |contains=LenneDalben.PelicanTownPotluck": true},
-		//"Entries": 
-		//{ "CustomNPCName": "",
-		//},
-		//},
 		{	
 			"LogName": "Dance of the Moonlight Jellies",
 			"Action": "EditData",
