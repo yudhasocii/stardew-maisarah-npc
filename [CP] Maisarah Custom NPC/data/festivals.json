@@ -145,13 +145,13 @@
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 17 7 down",
+                    "Value": "Maisarah 27 9 up",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters_y2" ],
-                    "Value": "Maisarah 19 7 down",
+                    "Value": "Maisarah 27 9 down",
                     "Delimiter": "/"
                 }
 			]
@@ -174,32 +174,31 @@
 			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
 			"TextOperations":
 			[
-				//SetUp
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 35 36 down",
+					"Value": "Maisarah 25 36 down",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters" ],
-                    "Value": "Maisarah 34 36 down",
+                    "Value": "Maisarah 24 35 left",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 40 34 down",
+                    "Value": "Maisarah 75 24 down",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters_y2" ],
-                    "Value": "Maisarah 34 36 down",
+                    "Value": "Maisarah 24 32 left",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Dance of the Moonlight Jellies - SVE Compatible",
@@ -208,43 +207,42 @@
 			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true},
 			"TextOperations":
 			[
-				//SetUp
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 35 36 down",
+					"Value": "Maisarah 25 36 down",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters" ],
-                    "Value": "Maisarah 42 36 down",
+                    "Value": "Maisarah 24 35 left",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 40 34 down",
+                    "Value": "Maisarah 75 24 down",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters_y2" ],
-                    "Value": "Maisarah 40 36 down",
+                    "Value": "Maisarah 24 32 left",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Dance of the Moonlight Jellies - Dialogue",
 			"Action": "EditData",
 			"Target": "Data/Festivals/summer28",
-			"Entries": 
-			{ "Maisarah": "{{i18n:jelly.Maisarah}}", 
-			  "Maisarah_y2": "{{i18n:jelly.Maisarah_y2}}",
-			  "Maisarah_spouse": "{{i18n:jelly.Maisarah_spouse}}",
-			  "Maisarah_spouse_y2": "{{i18n:jelly.Maisarah_spouse_y2}}", 
-			},
+			"Entries": { 
+				"Maisarah": "{{i18n:jelly.Maisarah}}", 
+			  	"Maisarah_y2": "{{i18n:jelly.Maisarah_y2}}",
+			  	"Maisarah_spouse": "{{i18n:jelly.Maisarah_spouse}}",
+			  	"Maisarah_spouse_y2": "{{i18n:jelly.Maisarah_spouse_y2}}"
+			}
 		},
 		{	
 			"LogName": "Stardew Valley Fair",
@@ -253,22 +251,20 @@
 			"Target": "Data/Festivals/fall16",
 			"TextOperations":
 			[
-				//SetUp (non-SVE) - I don't believe there is a "main event" one for this"
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 26 78 left",
+					"Value": "Maisarah 27 55 right",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 38 78 left",
+                    "Value": "Maisarah 27 55 right",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
-		//SetUp (SVE) - SVE changes the fair a lot, so you may want different positions.
 		{	
 			"LogName": "Stardew Valley Fair - SVE compat",
 			"Action": "EditData",
@@ -279,27 +275,27 @@
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 26 78 left",
+					"Value": "Maisarah 27 55 right",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 38 78 left",
+                    "Value": "Maisarah 27 55 right",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Stardew Valley Fair",
 			"Action": "EditData",
 			"Target": "Data/Festivals/fall16",
-			"Entries": 
-			{ "Maisarah": "{{i18n:fair.Maisarah}}", 
-			  "Maisarah_y2": "{{i18n:fair.Maisarah_y2}}",
-			  "Maisarah_spouse": "{{i18n:fair.Maisarah_spouse}}", 
-			  "Maisarah_spouse_y2": "{{i18n:fair.Maisarah_spouse_y2}}", 
-			},
+			"Entries": { 
+				"Maisarah": "{{i18n:fair.Maisarah}}", 
+			  	"Maisarah_y2": "{{i18n:fair.Maisarah_y2}}",
+			  	"Maisarah_spouse": "{{i18n:fair.Maisarah_spouse}}", 
+			  	"Maisarah_spouse_y2": "{{i18n:fair.Maisarah_spouse_y2}}" 
+			}
 		},
 		{	
 			"LogName": "Spirit's Eve",
