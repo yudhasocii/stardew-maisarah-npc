@@ -304,20 +304,19 @@
 			"Target": "Data/Festivals/fall27",
 			"TextOperations":
 			[
-				//SetUp - again, no main
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 34 73 up",
+					"Value": "Maisarah 46 37 left",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 35 72 up",
+                    "Value": "Maisarah 46 37 left",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},			
 		{	
 			"LogName": "Spirit's Eve - SVE compat",
@@ -326,31 +325,30 @@
 			"Target": "Data/Festivals/fall27",
 			"TextOperations":
 			[
-				//SetUp (SVE) - SVE changes the maps from year to year but I don't know the specifics, so you may need more than one set of positions for SVE compat.
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 33 73 up",
+					"Value": "Maisarah 46 37 left",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 34 72 up",
+                    "Value": "Maisarah 50 32 left",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Spirit's Eve - dialogue",
 			"Action": "EditData",
 			"Target": "Data/Festivals/fall27",
-			"Entries": 
-			{ "Maisarah": "{{i18n:spiritseve.Maisarah}}", 
-			  "Maisarah_y2": "{{i18n:spiritseve.Maisarah_y2}}",
-			  "Maisarah_spouse": "{{i18n:spiritseve.Maisarah_spouse}}", 
-			  "Maisarah_spouse_y2": "{{i18n:spiritseve.Maisarah_spouse_y2}}",
-			},
+			"Entries": { 
+				"Maisarah": "{{i18n:spiritseve.Maisarah}}", 
+			  	"Maisarah_y2": "{{i18n:spiritseve.Maisarah_y2}}",
+			  	"Maisarah_spouse": "{{i18n:spiritseve.Maisarah_spouse}}", 
+			  	"Maisarah_spouse_y2": "{{i18n:spiritseve.Maisarah_spouse_y2}}"
+			}
 		},
 		{	
 			"LogName": "Festival of Ice",
@@ -359,32 +357,31 @@
 			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
 			"TextOperations":
 			[
-				//SetUp
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 64 45 right",
+					"Value": "Maisarah 66 45 left",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Main-Event_additionalCharacters" ], 
-                    "Value": "Maisarah 67 42 up",
+                    "Value": "Maisarah 60 33 right",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 62 43 left",
+                    "Value": "Maisarah 83 47 down",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Main-Event_additionalCharacters_y2" ], 
-                    "Value": "Maisarah 79 35 left",
+                    "Value": "Maisarah 60 33 right",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Festival of Ice - SVE compat",
@@ -393,29 +390,28 @@
 			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true},
 			"TextOperations":
 			[
-				//SetUp - SVE completely redoes this map too, so depending on where you are you may need compat for this.
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 62 52 right",
+					"Value": "Maisarah 66 45 left",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Main-Event_additionalCharacters" ],  
-                    "Value": "Maisarah 66 45 up",
+                    "Value": "Maisarah 60 33 right",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 62 43 left",
+                    "Value": "Maisarah 83 25 down",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Main-Event_additionalCharacters_y2" ],  
-                    "Value": "Maisarah 60 43 left",
+                    "Value": "Maisarah 60 33 right",
                     "Delimiter": "/"
                 }
 			],
@@ -424,12 +420,12 @@
 			"LogName": "Festival of Ice - Dialogue",
 			"Action": "EditData",
 			"Target": "Data/Festivals/winter8",
-			"Entries": 
-			{ "Maisarah": "{{i18n:icefestival.Maisarah}}", 
-		      "Maisarah_y2": "{{i18n:icefestival.Maisarah_y2}}",
-			  "Maisarah_spouse": "{{i18n:icefestival.Maisarah_spouse}}",
-			  "Maisarah_spouse_y2": "{{i18n:icefestival.Maisarah_spouse_y2}}",
-			  },
+			"Entries": { 
+				"Maisarah": "{{i18n:icefestival.Maisarah}}", 
+		      	"Maisarah_y2": "{{i18n:icefestival.Maisarah_y2}}",
+			  	"Maisarah_spouse": "{{i18n:icefestival.Maisarah_spouse}}",
+			  	"Maisarah_spouse_y2": "{{i18n:icefestival.Maisarah_spouse_y2}}"
+			}
 		},
 		{	
 			"LogName": "Feast of the Winter Star",
@@ -438,20 +434,19 @@
 			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
 			"TextOperations":
 			[
-				//SetUp - I think there is a MainEvent, but only during the actual gift-giving cutscene.
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 24 74 up",
+					"Value": "Maisarah 32 57 down",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 36 73 up",
+                    "Value": "Maisarah 32 57 down",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Feast of the Winter Star",
@@ -460,31 +455,30 @@
 			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true},
 			"TextOperations":
 			[
-				//SetUp - I think there is a MainEvent, but only during the actual gift-giving cutscene.
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 23 74 up",
+					"Value": "Maisarah 32 57 down",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 34 73 up",
+                    "Value": "Maisarah 32 57 down",
                     "Delimiter": "/"
                 }
-			],
+			]
 		},
 		{	
 			"LogName": "Feast of the Winter Star - Dialogue",
 			"Action": "EditData",
 			"Target": "Data/Festivals/winter25",
-			"Entries": 
-			{ "Maisarah": "{{i18n:winterstar.Maisarah}}",
-			  "Maisarah_y2": "{{i18n:winterstar.Maisarah_y2}}",
-			  "Maisarah_spouse": "{{i18n:winterstar.Maisarah_spouse}}", 
-			  "Maisarah_spouse_y2": "{{i18n:winterstar.Maisarah_spouse_y2}}",
-			},
-		},
-    ],
+			"Entries": {
+				"Maisarah": "{{i18n:winterstar.Maisarah}}",
+			  	"Maisarah_y2": "{{i18n:winterstar.Maisarah_y2}}",
+			  	"Maisarah_spouse": "{{i18n:winterstar.Maisarah_spouse}}", 
+			  	"Maisarah_spouse_y2": "{{i18n:winterstar.Maisarah_spouse_y2}}"
+			}
+		}
+    ]
 }

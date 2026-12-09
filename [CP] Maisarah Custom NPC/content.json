@@ -320,7 +320,9 @@
             "comcenter_day.001": "{{i18n:sched_comcenter_day.001}}",
             "drink.000": "{{i18n:sched_drink.000}}",
             "rain.000": "{{i18n:sched_rain.000}}",
+            "aerobics.000": "{{i18n:sched_aerobics.000}}",
             "spring.000": "{{i18n:sched_spring.000}}",
+            "spring.001": "{{i18n:sched_spring.001}}",
             "summer.000": "{{i18n:sched_summer.000}}",
             "summer.001": "{{i18n:sched_summer.001}}",
             "fall.000": "{{i18n:sched_fall.000}}",
@@ -335,7 +337,13 @@
             "desert_festival.004": "{{i18n:sched_desert_festival.004}}",
             "desert_festival.005": "{{i18n:sched_desert_festival.005}}",
             "desert_festival.006": "{{i18n:sched_desert_festival.006}}",
-            "desert_festival.007": "{{i18n:sched_desert_festival.007}}"
+            "desert_festival.007": "{{i18n:sched_desert_festival.007}}",
+            "nightmarket.d1.Maisarah.000": "{{i18n:sched_nightmarket.d1.Maisarah.000}}",
+            "nightmarket.d1.Maisarah.001": "{{i18n:sched_nightmarket.d1.Maisarah.001}}",
+            "nightmarket.d2.Maisarah.000": "{{i18n:sched_nightmarket.d2.Maisarah.000}}",
+            "nightmarket.d2.Maisarah.001": "{{i18n:sched_nightmarket.d2.Maisarah.001}}",
+            "nightmarket.d3.Maisarah.000": "{{i18n:sched_nightmarket.d3.Maisarah.000}}",
+            "nightmarket.d3.Maisarah.001": "{{i18n:sched_nightmarket.d3.Maisarah.001}}"
          }
       }
    ]

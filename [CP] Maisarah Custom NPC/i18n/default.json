@@ -45,6 +45,45 @@
   "fair.Maisarah_y2": "That strongman, Goliath, is putting on a show again.$3#$b#You know, I've been watching him for a while now.$4#$b#It makes me wonder...$1#$b#Do you think you could beat him, @?$4#$b#I'd love to see you try.$3",
   "fair.Maisarah_spouse": "Hubby, I can't stop looking at that guy at the strength booth.$4#$b#He looks... powerful.$3#$b#Say... do you think he'd make a good personal trainer for me at the gym?$4#$e#I feel like I'd get a really good workout... stretching with him.$3",
   "fair.Maisarah_spouse_y2": "Hubby, look! It's my personal trainer!$4#$b#He's demonstrating the hammer swing again.$3#$b#You know, our gym sessions have been so... intense lately.$4#$b#He really knows how to push my limits until I'm completely breathless.$4#$b#I'm so glad you approved of him.$3",
+  "spiritseve.Maisarah": "Have you seen that huge Shadow Brute in the cage?$1#$b#Look at the size of him.$0#$b#And that giant hammer...$1#$b#It's a little intimidating, but also kind of fascinating.$1#$b#I wonder if he's always this aggressive.$1",
+  "spiritseve.Maisarah_y2": "That Shadow Brute is putting on a show for the crowd.$3#$b#Look at those muscles.$4#$b#It makes me wonder what it would be like to... tame a creature like that.$1#$b#Do you think you could take him in a fight, @?$4#$b#I'd love to see you try.$3",
+  "spiritseve.Maisarah_spouse": "Hubby, come look at this Shadow Brute.$4#$b#He's massive.$3#$b#I bet he could swing that hammer all night long without getting tired.$4#$b#It makes me wonder about your... stamina.$4#$b#Or should I just stand here and admire his?$3",
+  "spiritseve.Maisarah_spouse_y2": "I've been staring at this Shadow Brute for a while now.$4#$b#Don't you think his hands are... incredibly big?$3#$b#Imagine what he could do with them.$4#$b#I know you're standing right here, Hubby, but a girl can have fantasies, right?$3#$b#Or do you want to prove you're better than him?$4",
+  "spiritseve.Maisarah": "Oh my god, I finally found you.$2#$b#That maze was a nightmare.$0#$b#I swear, every monster in there wanted a piece of me. I feel like I've been groped by a thousand slimes.$1#$b#My legs are so tired...$4#$b#Hey, what do you think about hiding inside this weird house with legs?$3#$b#Just the two of us. It looks... private.$4",
+  "spiritseve.Maisarah_y2": "I'm so done with this maze.$2#$b#Why is it that all the monsters in here are always chasing after me?$5#$b#I swear to Yoba, one of those zombies—or maybe the Shadow Brute—actually stole my panties!$5#$b#Are they even real monsters?!$4#$b#Now I'm walking around with nothing under my skirt...$3#$b#Hey, let's hide in this weird house. I need a minute to... recover.$4",
+  "spiritseve.Maisarah_spouse": "Hubby! Thank goodness you're here.$2#$b#This maze is driving me crazy.$1#$b#Those Shadow Brutes keep looking at me like I'm a piece of meat.$4#$b#I'm exhausted, my feet hurt, and my dress feels way too tight right now.$3#$b#Let's hide inside this weird house with legs.$4#$b#I need you to help me... take my mind off things.$4",
+  "spiritseve.Maisarah_spouse_y2": "Hubby... please, just hold me for a second.$2#$b#I... something happened in the maze.$5#$b#I was trying to find my way out, and then the tentacles... and the mummies... there were so many of them.$2#$b#I tried to fight them, I swear I did. But they just held me down and took turns.$2#$b#I feel so dirty...$2#$b#What a shame you missed the show, huh?$5#$b#You really are a crazy husband.$1",
+  "icefestival.Maisarah": "It's so cold I can barely feel my fingers.$2#$b#I don't know how you and Willy can stand fishing in this weather.$1#$b#Look at all these ice sculptures. They're beautiful, but I'd rather be somewhere warm.$0#$e#Hey, did you see the Traveling Merchant's igloo? I'm going to go peek inside.$4",
+  "icefestival.Maisarah_y2": "Another year, another ice fishing contest.$1#$b#I saw Elliott shivering by the lake earlier. He looked so miserable, it was kind of cute.$3#$b#How about we ditch the contest and go inside this igloo behind us? It's empty, and I think it would be a lot warmer than standing out here all day.$4#$b#What do you say, @?$3",
+  "icefestival.Maisarah_spouse": "Hubby, you're not seriously going to stand out here and fish all day, are you?$1#$b#My lips are freezing.$4#$b#And my dress feels way too thin right now.$3#$b#Let's ditch the contest and go find somewhere private.$4#$b#The igloo looks empty...$4",
+  "icefestival.Maisarah_spouse_y2": "I've been watching the fishing contest from afar.$4#$b#Willy looks so intense when he's holding his rod.$3#$b#It makes me wonder...$1#$b#Are you sure you don't want to compete, Hubby?$4#$b#Or would you rather come warm me up inside the igloo?$3",
+  "winterstar.Maisarah": "Look at this huge tree!$1#$b#They really outdid themselves this year.$0#$b#It's so warm and cozy here, even with all the snow outside.$1#$b#Have you given your secret gift yet, @?$1",
+  "winterstar.Maisarah_y2": "The Feast of the Winter Star always makes me feel a little... sentimental.$1#$b#Everyone's so happy and generous.$0#$b#But I have to admit, I'm more curious about what's in the boxes than the actual gifts.$3#$b#Unless... your secret friend is someone interesting.$4",
+  "winterstar.Maisarah_spouse": "Hubby, look at all this food!$1#$b#I'm going to eat so much I won't be able to move.$0#$b#But you know what I really want?$3#$b#I want to sneak away from all these people and find somewhere private with you.$4",
+  "winterstar.Maisarah_spouse_y2": "Another Winter Star, another year of secrets.$4#$b#I wonder who got me as their secret friend this year...$3#$b#I hope it's someone who knows what I really like.$4#$b#Or maybe I just want to see you get jealous when I open their gift.$1",
+
+  // =====================================================================
+  // PASIVE-FESTIVALS
+  // =====================================================================
+
+  "sched_comcenter_lewis.000": "Oh, @! I'm just helping Mayor Lewis organize these dusty ledgers... $0#$b#He said he needed an extra hand with the town's funds, so I offered my service. $0#$b#We're just trying to relieve his heavy burden in this dusty room. $4",
+  "sched_comcenter_day.000": "Oh, It's getting way too hot in here with all these people... $0#$b#I might need to loosen my clothes a bit. $1#$b#Don't stare too much, okay? $4",
+  "sched_comcenter_day.001": "I'm just arranging these plates on the table. $0#$b#It requires a lot of bending over, so I hope I'm not distracting the men who are trying to cook. $4#$b#I guess my outfit is a bit too revealing for a community event. $4",
+  "sched_desert_festival.000": "The heat out here is something else.$0#$b#Makes everything feel a little more... permissive.$4",
+  "sched_desert_festival.001": "See anything you like?$4#$b#...I meant the merchandise.$4",
+  "sched_desert_festival.002": "You know what pairs well with desert wine?$0#$b#Good company.$4#$b#Lucky for you, I still have room.$4",
+  "sched_desert_festival.003": "It's a lot less crowded over here by the rocks.$0#$b#Oh, this guy? Don't worry, he's an old friend from back in the city. *giggles*$1#$b#If you're looking to win big at the festival, he might be able to... *help you out* with a little secret.$4",
+  "sched_desert_festival.004": "Emily's outfit booth is right there!$1#$b#She said she picked something that 'embodies my style.'$4#$b#I hope it's something tight and barely there...$4",
+  "sched_desert_festival.005": "It's getting late, and the Traveling Cart is still open.$0#$b#Hey, @... let's slip inside and 'inspect' the merchandise.$4#$b#The purple cart looks so private in the dark... no one will hear us.$4",
+  "sched_desert_festival.006": "I feel so much safer hanging around Marlon's booth...$0#$b#I heard there are strange monsters with big tentacles lurking inside the cave$2#$b#I hope he doesn't mind keeping a close eye on me.$0#$b#In return, I can help guard their Eggs.. If you know what I mean. *giggles*$4",
+  "sched_desert_festival.007": "Oh! @, you're here!$1#$b#I was just talking to this nice cowboy about... *ahem*... local spices.$0#$b#He says he's looking for some 'extra flavor' tonight. Should I recommend him something?$4",
+  "sched_nightmarket.d1.Maisarah.000": "Have you seen the Traveling Cart?$1#$b#She's parked right there on the docks.$0#$b#I swear, she always has the most interesting things.$1#$b#I'm so glad she shows up for the Night Market.$4#$b#It gives me an excuse to shop... and to drag you along with me.$1",
+  "sched_nightmarket.d1.Maisarah.001": "Mmm, this coffee is exactly what I needed.$1#$b#It's so warm and bitter, just the way I like it.$0#$b#Have you checked out the submarine yet?$1#$b#I heard you can go down and catch some really weird fish.$3#$b#Wanna dive in with me later?$1",
+  "sched_nightmarket.d2.Maisarah.000": "I just saw Robin and Demetrius walking by.$1#$b#They look so... domestic.$0#$b#It's cute, but I don't know if I could ever be that settled down.$3#$b#I prefer a little more excitement in my life.$4#$b#What about you, @?$1",
+  "sched_nightmarket.d2.Maisarah.001": "This coffee from the Desert Trader is so good.$1#$b#It's keeping my hands warm.$0#$b#Though...$3#$b#I wouldn't mind sharing some body heat if you're feeling cold.$4#$b#Just saying.$1",
+  "sched_nightmarket.d3.Maisarah.000": "You always look so surprised to see me at these big events.$1#$b#I know, I know. But I'm just a very sociable person!$0#$b#I like to keep my connections... warm.$3#$b#And maybe I just like knowing everyone is watching me.$4#$b#Anyway, having fun, @?$1",
+  "sched_nightmarket.d3.Maisarah.001": "Hey @, quick question.$1#$b#Do you like the mermaid show on that boat?$0#$b#It's so beautiful and mysterious.$1#$b#Say... do you think I'd make a good mermaid?$3#$b#Though I have to warn you, my show would be a *lot* different from hers.$4#$b#Interested?$1",
+
   // =====================================================================
   // HEART DIALOGUE & CORE RELATIONSHIP
   // =====================================================================
@@ -394,7 +433,11 @@
   
   "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $2#$b#My skin feels so sticky and warm. I think I need to drop this tiny micro bikini and jump into the water right now... want to join me? Mmmhh..~ $4",
 
+  "sched_aerobics.000": "Okay ladies, let's go— squats, ten more!$h#$b#Come on, feel that burn~ my ass is already screaming but we're not stopping!$1#$b#Alright, now shake it out— like this!$6#$e#Mmh, gotta keep this body tight somehow, right? *giggles*$4",
+
   "sched_spring.000": "Hi, I'm just taking selfies for my social media account, @...$1#$b#I post a lot of my outfits and pose there.$4#$b#I just got a new camera lens that makes my tits ( ͜.人 ͜. ) look absolutely perfect... Mmmhh..~ $6#$e#Anyways, have you subscribed to my OnlyFarms account yet? *giggles*$5",
+
+  "sched_spring.001": "Oh, hey you~ $h#$b#Just catching up with Mrs. Jodi and Mrs. Caroline for a bit.$1#$b#We were just talking about the kids and how the store's been doing lately.$0#$e#Anyways, don't mind us, we're just gossiping~ *giggles*$4",
 
   "sched_drink.000": "One more round, Daddy... Make it strong~ $1#$e#Ugh, @... those old men keep staring at my tits and it's making my head spin... $2#$b#Stay close to me, would you? $4",
 
@@ -402,28 +445,6 @@
 
   "sched_still_sleeping.000": "Zzzzz... zzz..... $10",
 
-  "sched_comcenter_lewis.000": "Oh, @! I'm just helping Mayor Lewis organize these dusty ledgers... $0#$b#He said he needed an extra hand with the town's funds, so I offered my service. $0#$b#We're just trying to relieve his heavy burden in this dusty room. $4",
-
-  "sched_comcenter_day.000": "Oh, It's getting way too hot in here with all these people... $0#$b#I might need to loosen my clothes a bit. $1#$b#Don't stare too much, okay? $4",
-
-  "sched_comcenter_day.001": "I'm just arranging these plates on the table. $0#$b#It requires a lot of bending over, so I hope I'm not distracting the men who are trying to cook. $4#$b#I guess my outfit is a bit too revealing for a community event. $4",
-
-  "sched_desert_festival.000": "The heat out here is something else.$0#$b#Makes everything feel a little more... permissive.$4",
-
-  "sched_desert_festival.001": "See anything you like?$4#$b#...I meant the merchandise.$4",
-
-  "sched_desert_festival.002": "You know what pairs well with desert wine?$0#$b#Good company.$4#$b#Lucky for you, I still have room.$4",
-
-  "sched_desert_festival.003": "It's a lot less crowded over here by the rocks.$0#$b#Oh, this guy? Don't worry, he's an old friend from back in the city. *giggles*$1#$b#If you're looking to win big at the festival, he might be able to... *help you out* with a little secret.$4",
-
-  "sched_desert_festival.004": "Emily's outfit booth is right there!$1#$b#She said she picked something that 'embodies my style.'$4#$b#I hope it's something tight and barely there...$4",
-
-  "sched_desert_festival.005": "It's getting late, and the Traveling Cart is still open.$0#$b#Hey, @... let's slip inside and 'inspect' the merchandise.$4#$b#The purple cart looks so private in the dark... no one will hear us.$4",
-
-  "sched_desert_festival.006": "I feel so much safer hanging around Marlon's booth...$0#$b#I heard there are strange monsters with big tentacles lurking inside the cave$2#$b#I hope he doesn't mind keeping a close eye on me.$0#$b#In return, I can help guard their Eggs.. If you know what I mean. *giggles*$4",
-
-  "sched_desert_festival.007": "Oh! @, you're here!$1#$b#I was just talking to this nice cowboy about... *ahem*... local spices.$0#$b#He says he's looking for some 'extra flavor' tonight. Should I recommend him something?$4",
-  
   "eggfestival.Maisarah": "Spring really brings out the best in everyone's outfits, doesn't it?$1#$b#Though, I think this dress is a bit too tight for running around in the dirt.$0#$b#Maybe you can help me... 'stretch' it out later?$4",
   "eggfestival.Maisarah_y2": "Meet me by the river when the hunt starts, @.$4#$b#There are much better things to do in the grass than picking up eggs.$3#$b#...Let Abigail win. She needs it more than you do.$4",
   "eggfestival.Maisarah_spouse": "I think I ate way too much at the food stand.$1#$b#I feel so full... but not as full as I want to be later.$4#$b#Find a quiet spot for us, hubby. I can't wait until we get home.$3",
