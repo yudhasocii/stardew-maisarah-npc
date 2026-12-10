@@ -1,7 +1,7 @@
 {
    "Changes":    [
       {
-         "LogName": "Maisarah DDF Large Portrait",
+         "LogName": "Maisarah DDF Large Portrait - Default",
          "Action": "EditData",
          "Target": "aedenthorn.DialogueDisplayFramework/dictionary",
          "Entries": {
@@ -17,6 +17,7 @@
                   "width": 880
                },
                "portrait": {
+                  "texturePath": "Portraits/Maisarah",
                   "xOffset": -850,
                   "yOffset": -932,
                   "h": 1000,
@@ -66,6 +67,104 @@
                      "height": 0
                   }
                ]
+            },
+            "Maisarah_Spring": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Spring",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
+            },
+            "Maisarah_Summer": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Summer",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
+            },
+            "Maisarah_Fall": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Fall",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
+            },
+            "Maisarah_Winter": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Winter",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
+            },
+            "Maisarah_Beach": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Beach",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
+            },
+            "Maisarah_Work_Saloon": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Work_Saloon",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
+            },
+            "Maisarah_Work_Manor": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Work_Manor",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
             }
          }
       }

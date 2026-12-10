@@ -140,13 +140,14 @@ namespace MaisarahServiceMenu
             string appearanceId = speaker.LastAppearanceId ?? "";
             string correctAsset = appearanceId switch
             {
-                "Spring"            => "Portraits/Maisarah_Spring",
-                "Fall"              => "Portraits/Maisarah_Fall",
-                "Winter"            => "Portraits/Maisarah_Winter",
-                "Summer" or "Beach" => "Portraits/Maisarah_Beach",
-                "Work_Saloon"       => "Portraits/Maisarah_Work_Saloon",
-                "Work_Manor"        => "Portraits/Maisarah_Work_Manor",
-                _                   => "Portraits/Maisarah"
+                "Spring"             => "Portraits/Maisarah_Spring",
+                "Summer"             => "Portraits/Maisarah_Summer",
+                "Fall"               => "Portraits/Maisarah_Fall",
+                "Winter"             => "Portraits/Maisarah_Winter",
+                "Beach" or "Island"  => "Portraits/Maisarah_Beach",
+                "Work_Saloon"        => "Portraits/Maisarah_Work_Saloon",
+                "Work_Manor"         => "Portraits/Maisarah_Work_Manor",
+                _                    => "Portraits/Maisarah"
             };
 
             if (e.Data.TexturePath != correctAsset)

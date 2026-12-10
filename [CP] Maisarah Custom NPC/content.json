@@ -52,7 +52,7 @@
       {
          "LogName": "Maisarah Portraits - Seasonal",
          "Action": "Load",
-         "Target": "Portraits/Maisarah_Spring, Portraits/Maisarah_Spring, Portraits/Maisarah_Fall, Portraits/Maisarah_Winter",
+         "Target": "Portraits/Maisarah_Spring, Portraits/Maisarah_Summer, Portraits/Maisarah_Fall, Portraits/Maisarah_Winter",
          "FromFile": "assets/{{Target}}.png"
       },
       {

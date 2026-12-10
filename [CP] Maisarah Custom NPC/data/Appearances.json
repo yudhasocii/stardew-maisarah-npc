@@ -53,6 +53,7 @@
             "Summer": {
                "Id": "Summer",
                "Season": "summer",
+               "Condition": "!LOCATION_NAME Target Beach, !LOCATION_CONTEXT Target Island",
                "Portrait": "Portraits/Maisarah_Summer",
                "Sprite": "Characters/Maisarah_Summer",
                "Precedence": 10
@@ -118,14 +119,14 @@
                "Condition": "LOCATION_NAME Target Beach, !IS_EVENT",
                "Portrait": "Portraits/Maisarah_Beach",
                "Sprite": "Characters/Maisarah_Beach",
-               "Precedence": 0
+               "Precedence": 11
             },
             "Island": {
                "Id": "Island",
                "Condition": "LOCATION_CONTEXT Target Island, !IS_EVENT, !LOCATION_NAME Target DesertFestival",
                "Portrait": "Portraits/Maisarah_Beach",
                "Sprite": "Characters/Maisarah_Beach",
-               "Precedence": 0
+               "Precedence": 11
             }
          }
       },
