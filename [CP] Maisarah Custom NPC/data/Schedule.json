@@ -7,7 +7,8 @@
       "Entries": {
         "spring": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/730 Town 42 72 2 maisarah/900 SeedShop 2 20 3/1100 Town 30 27 3 maisarah_solicit \"Strings\\schedules\\Maisarah:spring.000\"/1400 Town 34 57 2 maisarah_solicit/1630 Saloon 20 19 2 maisarah_solicit/2400 Custom_SaloonAttic 2 6 1 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
 		"spring_Mon": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/700 ManorHouse 3 6 0/900 SeedShop 2 20 3/1330 Town 23 73 0 maisarah_solicit \"Strings\\schedules\\Maisarah:spring.001\"/1630 Saloon 20 19 2 maisarah_solicit/2400 Custom_SaloonAttic 2 6 1 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
-		"spring_Tue": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/700 ManorHouse 3 6 0/1000 SeedShop 28 17 3/1300 SeedShop 24 18 2 maisarah_allfours \"Strings\\schedules\\Maisarah:aerobics.000\"/1600 Town 46 57 2 maisarah_solicit/1800 Saloon 20 19 2 maisarah_solicit/2400 Custom_SaloonAttic 2 6 1 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
+		"spring_Tue": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/700 ManorHouse 3 6 0/1000 SeedShop 28 17 3/1300 SeedShop 24 18 2 maisarah_allfours \"Strings\\schedules\\Maisarah:aerobics.000\"/1600 Town 46 57 2 maisarah_solicit \"Strings\\schedules\\Maisarah:spring.000\"/1800 Saloon 20 19 2 maisarah_solicit/2400 Custom_SaloonAttic 2 6 1 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
+		"spring_Wed": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/800 Hospital 6 17 0 \"Strings\\schedules\\Maisarah:hospital.Maisarah.000\"/1000 Town 63 64 2 maisarah_solicit/1200 Town 23 28 1/1500 Saloon 16 5 2 \"Strings\\schedules\\Maisarah:gusroom.Maisarah.000\"/1800 Saloon 20 19 2 maisarah_solicit/2400 Custom_SaloonAttic 2 6 1 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
         "marriage_Mon": "900 Beach 41 36 2 maisarah_glasses/1630 Saloon 26 18 2 maisarah_drink \"Strings\\schedules\\Maisarah:marriage.000\"/2030 BusStop 1 23 3",
         "summer": "830 Town 27 97 2 maisarah_glasses \"Strings\\schedules\\Maisarah:summer.000\"/1530 Beach 23 5 2/1730 Saloon 26 18 2/2200 Town 38 69 2 maisarah_smoke \"Strings\\schedules\\Maisarah:summer.001\"/2400 Custom_SaloonAttic 2 6 1",
         "fall": "830 Saloon 16 20 0/1100 Forest 41 10 2 maisarah_glasses \"Strings\\schedules\\Maisarah:fall.001\"/1630 Saloon 26 18 2 maisarah_drink \"Strings\\schedules\\Maisarah:drink.000\"/2200 Town 38 69 2 maisarah_smoke \"Strings\\schedules\\Maisarah:fall.000\"/2400 Custom_SaloonAttic 2 6 1",
@@ -25,11 +26,22 @@
 		}
 	},
 	{
+		"LogName": "Maisarah Schedule - Sandy visit Schedule on Thursday",
+		"Action": "EditData",
+		"Target": "Characters/schedules/Maisarah",
+		"When": {
+			"HasFlag |contains=ccVault, jojaVault": "true"
+		},
+		"Entries": {
+			"spring_Thu": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/730 Town 42 72 2 maisarah/1000 SandyHouse 3 4 2 \"Strings\\schedules\\Maisarah:oasis.Maisarah.000\"/1300 SandyHouse 9 7 1 \"Strings\\schedules\\Maisarah:oasis.Maisarah.001\"/1600 Saloon 20 19 2 maisarah_solicit/2400 Custom_SaloonAttic 2 6 1 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\""
+		}
+	},
+	{
 		"LogName": "Maisarah Schedule - Desert Festival (Bus Repaired)",
 		"Action": "EditData",
 		"Target": "Characters/schedules/Maisarah",
 		"When": {
-			"HasFlag": "ccVault"
+			"HasFlag |contains=ccVault, jojaVault": "true"
 		},
 		"Entries": {
 			"DesertFestival_1": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 14 16 3 \"strings\\schedules\\Maisarah:desert_festival.000\"/1200 DesertFestival 25 42 0 \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1900 DesertFestival 4 21 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",

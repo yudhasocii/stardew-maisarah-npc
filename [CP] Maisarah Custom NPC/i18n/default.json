@@ -27,6 +27,10 @@
   // =====================================================================
 
   "spring_12": "Egg Festival is tomorrow, @... I never understood why everyone gets so incredibly excited over hunting for tiny eggs.$0#$b#Though... I suppose I do know a thing or two about handling a pair of delicate, round shapes myself... Mmmhh..~ $4#$e#Hehe~ Good luck with the festival competition tomorrow, handsome. Don't push your stamina too hard.$0",
+  "eggfestival.Maisarah": "Spring really brings out the best in everyone's outfits, doesn't it?$1#$b#Though, I think this dress is a bit too tight for running around in the dirt.$0#$b#Maybe you can help me... 'stretch' it out later?$4",
+  "eggfestival.Maisarah_y2": "Meet me by the river when the hunt starts, @.$4#$b#There are much better things to do in the grass than picking up eggs.$3#$b#...Let Abigail win. She needs it more than you do.$4",
+  "eggfestival.Maisarah_spouse": "I think I ate way too much at the food stand.$1#$b#I feel so full... but not as full as I want to be later.$4#$b#Find a quiet spot for us, hubby. I can't wait until we get home.$3",
+  "eggfestival.Maisarah_spouse_y2": "Are you joining the hunt, darling?$1#$b#Make me proud, okay? Show all the wives in Pelican Town that my husband has way more stamina than theirs.$4#$b#Don't worry about the competition... I'll make sure to keep the other men very distracted.$3",
   "spring_23": "The Flower Dance is tomorrow, huh?$0#$b#Everyone's so excited to twirl beneath all that sunshine.#$b#I've always preferred a more private kind of dancing, though.#$b#The kind with dim lights, close steps, and an all-night rhythm.$4#$e#Want to practice with me tonight, @? My room's upstairs. I'll leave the door unlocked. Hehe~$3",
   "flowerdance.Maisarah": "Oh, hello there, handsome. I  was just come to socialize with the other townsfolk.$0#$b#You know, dance a little, drink a little...$4#$b#I was hoping to find someone to dance with today, but it seems like everyone else is already paired up. Hehe~$1",
   "flowerdance.Maisarah_y2": "Many boys invited me to dance today, but I was hoping to find someone a little more... interesting.",
@@ -83,6 +87,31 @@
   "sched_nightmarket.d2.Maisarah.001": "This coffee from the Desert Trader is so good.$1#$b#It's keeping my hands warm.$0#$b#Though...$3#$b#I wouldn't mind sharing some body heat if you're feeling cold.$4#$b#Just saying.$1",
   "sched_nightmarket.d3.Maisarah.000": "You always look so surprised to see me at these big events.$1#$b#I know, I know. But I'm just a very sociable person!$0#$b#I like to keep my connections... warm.$3#$b#And maybe I just like knowing everyone is watching me.$4#$b#Anyway, having fun, @?$1",
   "sched_nightmarket.d3.Maisarah.001": "Hey @, quick question.$1#$b#Do you like the mermaid show on that boat?$0#$b#It's so beautiful and mysterious.$1#$b#Say... do you think I'd make a good mermaid?$3#$b#Though I have to warn you, my show would be a *lot* different from hers.$4#$b#Interested?$1",
+
+  // =====================================================================
+  // LOCATION-SPECIFIC DIALOGUE
+  // =====================================================================
+
+  "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $2#$b#My skin feels so sticky and warm. I think I need to drop this tiny micro bikini and jump into the water right now... want to join me? Mmmhh..~ $4",
+  "sched_aerobics.000": "Okay ladies, let's go— squats, ten more!$h#$b#Come on, feel that burn~ my ass is already screaming but we're not stopping!$1#$b#Alright, now shake it out— like this!$6#$e#Mmh, gotta keep this body tight somehow, right? *giggles*$4",
+  "sched_spring.000": "Hi, I'm just taking selfies for my social media account, @...$1#$b#I post a lot of my outfits and pose there.$4#$b#I just got a new camera lens that makes my tits ( ͜.人 ͜. ) look absolutely perfect... Mmmhh..~ $6#$e#Anyways, have you subscribed to my OnlyFarms account yet? *giggles*$5",
+  "sched_spring.001": "Oh, hey you~ $h#$b#Just catching up with Mrs. Jodi and Mrs. Caroline for a bit.$1#$b#We were just talking about the kids and how the store's been doing lately.$0#$e#Anyways, don't mind us, we're just gossiping~ *giggles*$4",
+  "sched_hospital.Maisarah.000": "Oh, hi @!#$b#Just waiting for my check-up.#$b#You know how it is, gotta make sure everything is... in working order.$3#$e#What brings you here? Are you feeling alright?",
+  "sched_gusroom.Maisarah.000": "Oh, hey @!$1#$b#Don't worry, Gus doesn't mind me being up here.$0#$b#I always borrow his TV when I'm bored.$1#$b#His couch is way more comfortable than my bed, anyway.$4#$b#Wanna sit? There's plenty of room.$4#$b#...If you don't mind sharing.$1",
+  "sched_oasis.Maisarah.000": "Oh, hi @!$1#$b#I was just catching up with Sandy.$0#$b#She's always so sweet to me.$1#$e#Actually, I was just pitching her an idea.$3#$b#Can you imagine if she collabed with me for my OnlyFarms content?$4#$b#A mysterious desert beauty... it would break the internet.$3#$b#She's thinking about it.$4",
+  "sched_oasis.Maisarah.001": "Look at all the stuff Sandy has in stock today.$1#$b#She always has the most... exotic items.$3#$b#You know, oils, certain lotions... things you can't find in the valley.$4#$b#I always stock up when I'm here.$0#$b#They make things so much more... comfortable.$4#$b#Want me to show you what I bought, @?$3",
+  "sched_drink.000": "One more round, Daddy... Make it strong~ $1#$e#Ugh, @... those old men keep staring at my tits and it's making my head spin... $2#$b#Stay close to me, would you? $4",
+  "sched_morning_after.000": "The ocean breeze is nice, but it doesn't help my throat at all. I am still so incredibly thirsty...$0#$b#Willy is completely losing his mind over there.$1#$b#He keeps dropping his fishing bait every time I pull these rainbow straps... *giggles*$4#$e#Hey, eyes up here... are my nipples distracting you? *giggles*$4",
+  "sched_still_sleeping.000": "Zzzzz... zzz..... $10",
+  "sched_praying.000": "Mmhh... Oh, Yoba... I offer this sinful body to You... $2#$b#The sacred oil drips down my heavy chest, reminding me of all the wicked, beautiful sins I've committed this week... $2#$b#Accept this dripping, aching flesh as my highest devotion... Forgive me, for my desires are insatiable... Mmmhh...~ $2",
+  "sched_rain.000": "Ugh, my hair is getting completely ruined by this weather, @...$2#$b#I should just go hide inside the saloon and see if Big Gus has any hot tea ready. Care to join me? $0",
+  "sched_summer.000": "Hmm... walking around the valley at noon is always a bad idea. My head is spinning...$3#$b#I think I'm just going to skip my walk and find a quiet shade to take some fresh previews for my phone... $4",
+  "sched_summer.001": "Whew... it’s been a long day. This quick smoke break is the only thing keeping me sane...$3#$b#The twilight looks beautiful from here, @. It almost makes me want to just sit down on the grass and relax. $0",
+  "sched_fall.000": "The autumn leaves are quite pretty tonight, aren't they, @? $1#$b#Just taking one last breath of fresh air before locking my doors. The nights are getting so long lately... $0",
+  "sched_fall.001": "I love how the woods smell during this season. It's so quiet and deeply peaceful...$0#$b#Though... sometimes the silence makes me wonder if a handsome farmer like you ever thinks about me. Hehe~ $4",
+  "sched_winter.000": "Brr! I seriously need to buy some hot cocoa from the saloon right now, @...$2#$b#My hands are practically numb. If you're not busy, you should come over and help me warm them up later... $4",
+  "sched_winter.001": "It’s a very slow day at the lower bar today, @...$3#$b#Gus is just polishing glasses, and there's barely anyone around. I actually prefer it when the saloon is this quiet. $0",
+  "sched_marriage.000": "Mm... I'm finally home, @~ Big Gus and Pam kept pouring me drinks tonight, so I'm feeling a little bit tipsy...$4#$b#I'm so lucky some of my guy friends from the bar were sweet enough to walk me all the way back to the farm...$0#$b#Hehe~ don't look at me with those scary, jealous eyes, baby. Come here and make me forget about them... Mmmhh..~ $4",
 
   // =====================================================================
   // HEART DIALOGUE & CORE RELATIONSHIP
@@ -430,43 +459,6 @@
   "breakUp": "Oh, we're done? Alright then, honey. Good luck with your little crops...$3",
   
   "AcceptGift_(O)StardropTea": "Mmmhh... is this Stardrop Tea for me, @? You really know how to spoil a high-maintenance girl...$4#$b#This tastes absolutely divine and expensive... Thank you, honey. $1#$b#You might actually win my heart if you keep treating me this well... *giggle*$1",
-  
-  "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $2#$b#My skin feels so sticky and warm. I think I need to drop this tiny micro bikini and jump into the water right now... want to join me? Mmmhh..~ $4",
-
-  "sched_aerobics.000": "Okay ladies, let's go— squats, ten more!$h#$b#Come on, feel that burn~ my ass is already screaming but we're not stopping!$1#$b#Alright, now shake it out— like this!$6#$e#Mmh, gotta keep this body tight somehow, right? *giggles*$4",
-
-  "sched_spring.000": "Hi, I'm just taking selfies for my social media account, @...$1#$b#I post a lot of my outfits and pose there.$4#$b#I just got a new camera lens that makes my tits ( ͜.人 ͜. ) look absolutely perfect... Mmmhh..~ $6#$e#Anyways, have you subscribed to my OnlyFarms account yet? *giggles*$5",
-
-  "sched_spring.001": "Oh, hey you~ $h#$b#Just catching up with Mrs. Jodi and Mrs. Caroline for a bit.$1#$b#We were just talking about the kids and how the store's been doing lately.$0#$e#Anyways, don't mind us, we're just gossiping~ *giggles*$4",
-
-  "sched_drink.000": "One more round, Daddy... Make it strong~ $1#$e#Ugh, @... those old men keep staring at my tits and it's making my head spin... $2#$b#Stay close to me, would you? $4",
-
-  "sched_morning_after.000": "The ocean breeze is nice, but it doesn't help my throat at all. I am still so incredibly thirsty...$0#$b#Willy is completely losing his mind over there.$1#$b#He keeps dropping his fishing bait every time I pull these rainbow straps... *giggles*$4#$e#Hey, eyes up here... are my nipples distracting you? *giggles*$4",
-
-  "sched_still_sleeping.000": "Zzzzz... zzz..... $10",
-
-  "eggfestival.Maisarah": "Spring really brings out the best in everyone's outfits, doesn't it?$1#$b#Though, I think this dress is a bit too tight for running around in the dirt.$0#$b#Maybe you can help me... 'stretch' it out later?$4",
-  "eggfestival.Maisarah_y2": "Meet me by the river when the hunt starts, @.$4#$b#There are much better things to do in the grass than picking up eggs.$3#$b#...Let Abigail win. She needs it more than you do.$4",
-  "eggfestival.Maisarah_spouse": "I think I ate way too much at the food stand.$1#$b#I feel so full... but not as full as I want to be later.$4#$b#Find a quiet spot for us, hubby. I can't wait until we get home.$3",
-  "eggfestival.Maisarah_spouse_y2": "Are you joining the hunt, darling?$1#$b#Make me proud, okay? Show all the wives in Pelican Town that my husband has way more stamina than theirs.$4#$b#Don't worry about the competition... I'll make sure to keep the other men very distracted.$3",
-
-  "sched_praying.000": "Mmhh... Oh, Yoba... I offer this sinful body to You... $2#$b#The sacred oil drips down my heavy chest, reminding me of all the wicked, beautiful sins I've committed this week... $2#$b#Accept this dripping, aching flesh as my highest devotion... Forgive me, for my desires are insatiable... Mmmhh...~ $2",
-
-  "sched_rain.000": "Ugh, my hair is getting completely ruined by this weather, @...$2#$b#I should just go hide inside the saloon and see if Big Gus has any hot tea ready. Care to join me? $0",
-  
-  "sched_summer.000": "Hmm... walking around the valley at noon is always a bad idea. My head is spinning...$3#$b#I think I'm just going to skip my walk and find a quiet shade to take some fresh previews for my phone... $4",
-  
-  "sched_summer.001": "Whew... it’s been a long day. This quick smoke break is the only thing keeping me sane...$3#$b#The twilight looks beautiful from here, @. It almost makes me want to just sit down on the grass and relax. $0",
-  
-  "sched_fall.000": "The autumn leaves are quite pretty tonight, aren't they, @? $1#$b#Just taking one last breath of fresh air before locking my doors. The nights are getting so long lately... $0",
-  
-  "sched_fall.001": "I love how the woods smell during this season. It's so quiet and deeply peaceful...$0#$b#Though... sometimes the silence makes me wonder if a handsome farmer like you ever thinks about me. Hehe~ $4",
-  
-  "sched_winter.000": "Brr! I seriously need to buy some hot cocoa from the saloon right now, @...$2#$b#My hands are practically numb. If you're not busy, you should come over and help me warm them up later... $4",
-  
-  "sched_winter.001": "It’s a very slow day at the lower bar today, @...$3#$b#Gus is just polishing glasses, and there's barely anyone around. I actually prefer it when the saloon is this quiet. $0",
-  
-  "sched_marriage.000": "Mm... I'm finally home, @~ Big Gus and Pam kept pouring me drinks tonight, so I'm feeling a little bit tipsy...$4#$b#I'm so lucky some of my guy friends from the bar were sweet enough to walk me all the way back to the farm...$0#$b#Hehe~ don't look at me with those scary, jealous eyes, baby. Come here and make me forget about them... Mmmhh..~ $4",
 
   "Rainy_Day_0": "Mmmhh... it's pouring outside today, honey. The sound of the rain makes me just want to stay in bed all day...$1#$b#Why don't you skip the farm work for today, @? My body feels so warm and sensitive on rainy mornings... *giggle*$1",
 
