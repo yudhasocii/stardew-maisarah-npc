@@ -216,50 +216,11 @@
       // =====================================================================
       // EVENTS
       // =====================================================================
+
       {
-         "LogName": "Include - Events Custom_SaloonAttic",
+         "LogName": "Include - Events",
          "Action": "Include",
-         "FromFile": "data/Events/Custom_SaloonAttic.json"
-      },
-      {
-         "LogName": "Include - Events Beach",
-         "Action": "Include",
-         "FromFile": "data/Events/Beach.json"
-      },
-      {
-         "LogName": "Include - Events Forest",
-         "Action": "Include",
-         "FromFile": "data/Events/Forest.json"
-      },
-      {
-         "LogName": "Include - Events Saloon",
-         "Action": "Include",
-         "FromFile": "data/Events/Saloon.json"
-      },
-      {
-         "LogName": "Include - Events Town",
-         "Action": "Include",
-         "FromFile": "data/Events/Town.json"
-      },
-      {
-         "LogName": "Include - Events Farm",
-         "Action": "Include",
-         "FromFile": "data/Events/Farm.json"
-      },
-      {
-         "LogName": "Include - Events Farmhouse",
-         "Action": "Include",
-         "FromFile": "data/Events/Farmhouse.json"
-      },
-      {
-         "LogName": "Include - Events SeedShop",
-         "Action": "Include",
-         "FromFile": "data/Events/SeedShop.json"
-      },
-      {
-         "LogName": "Include - Events ManorHouse",
-         "Action": "Include",
-         "FromFile": "data/Events/ManorHouse.json"
+         "FromFile": "data/Events.json"
       },
 
       // =====================================================================
