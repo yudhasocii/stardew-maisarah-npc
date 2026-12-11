@@ -94,6 +94,10 @@
 
   "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $2#$b#My skin feels so sticky and warm. I think I need to drop this tiny micro bikini and jump into the water right now... want to join me? Mmmhh..~ $4",
   "sched_aerobics.000": "Okay ladies, let's go— squats, ten more!$h#$b#Come on, feel that burn~ my ass is already screaming but we're not stopping!$1#$b#Alright, now shake it out— like this!$6#$e#Mmh, gotta keep this body tight somehow, right? *giggles*$4",
+  "sched_aerobics.001": "Hh— keep going, don't stop!$1#$b#My legs are burning, but I'm not giving up!$1#$b#Come on, @, join us!$4#$e#Or just stand there and watch me sweat.$3",
+  "sched_aerobics.002": "Oh my Yoba, my core is on fire!$2#$b#Caroline is trying to kill us!$1#$e#But hey, at least I'll have a nice body to show you later, @.$4",
+  "sched_aerobics.003": "One, two, one, two... hh!$1#$b#I can barely breathe.$2#$e#Don't stare too much, @. I know I look a mess when I'm sweaty... or maybe you like it?$3",
+  "sched_aerobics.004": "Stretch it out, ladies!$1#$b#Ahh, that feels so good on my thighs.$2#$e#You know, I'm really flexible, @.$4",
   "sched_spring.000": "Hi, I'm just taking selfies for my social media account, @...$1#$b#I post a lot of my outfits and pose there.$4#$b#I just got a new camera lens that makes my tits ( ͜.人 ͜. ) look absolutely perfect... Mmmhh..~ $6#$e#Anyways, have you subscribed to my OnlyFarms account yet? *giggles*$5",
   "sched_spring.001": "Oh, hey you~ $h#$b#Just catching up with Mrs. Jodi and Mrs. Caroline for a bit.$1#$b#We were just talking about the kids and how the store's been doing lately.$0#$e#Anyways, don't mind us, we're just gossiping~ *giggles*$4",
   "sched_hospital.Maisarah.000": "Oh, hi @!#$b#Just waiting for my check-up.#$b#You know how it is, gotta make sure everything is... in working order.$3#$e#What brings you here? Are you feeling alright?",
@@ -101,10 +105,15 @@
   "sched_oasis.Maisarah.000": "Oh, hi @!$1#$b#I was just catching up with Sandy.$0#$b#She's always so sweet to me.$1#$e#Actually, I was just pitching her an idea.$3#$b#Can you imagine if she collabed with me for my OnlyFarms content?$4#$b#A mysterious desert beauty... it would break the internet.$3#$b#She's thinking about it.$4",
   "sched_oasis.Maisarah.001": "Look at all the stuff Sandy has in stock today.$1#$b#She always has the most... exotic items.$3#$b#You know, oils, certain lotions... things you can't find in the valley.$4#$b#I always stock up when I'm here.$0#$b#They make things so much more... comfortable.$4#$b#Want me to show you what I bought, @?$3",
   "sched_drink.000": "One more round, Daddy... Make it strong~ $1#$e#Ugh, @... those old men keep staring at my tits and it's making my head spin... $2#$b#Stay close to me, would you? $4",
+  "sched_petting.Dusty.000": "Oh, hey @! Dusty's been following me around all morning.$1#$b#He's a sweet boy, aren't you?#$e#Ah—! Well, aren't you a bold one?$6#$b#Jumping on me like that...$6#$b#You really know how to make a girl feel special.$3",
+  "sched_river.Maisarah.000": "Oh, hey @.#$b#I was just watching the river.#$b#It's so calming, listening to the water flow.$4#$e#Makes me want to just lay down and do nothing for the rest of the day.#$b#Care to join me?$4",
   "sched_morning_after.000": "The ocean breeze is nice, but it doesn't help my throat at all. I am still so incredibly thirsty...$0#$b#Willy is completely losing his mind over there.$1#$b#He keeps dropping his fishing bait every time I pull these rainbow straps... *giggles*$4#$e#Hey, eyes up here... are my nipples distracting you? *giggles*$4",
   "sched_still_sleeping.000": "Zzzzz... zzz..... $10",
   "sched_praying.000": "Mmhh... Oh, Yoba... I offer this sinful body to You... $2#$b#The sacred oil drips down my heavy chest, reminding me of all the wicked, beautiful sins I've committed this week... $2#$b#Accept this dripping, aching flesh as my highest devotion... Forgive me, for my desires are insatiable... Mmmhh...~ $2",
-  "sched_rain.000": "Ugh, my hair is getting completely ruined by this weather, @...$2#$b#I should just go hide inside the saloon and see if Big Gus has any hot tea ready. Care to join me? $0",
+  "sched_rain.000": "Ugh, it's raining again.$2#$b#I hate getting my hair wet.#$e#I guess I'm staying in today.#$b#It's so boring being stuck in here alone...",
+  "sched_rain.001": "There's nothing good on TV today.#$b#I've played enough arcade games at the Saloon, my fingers hurt.$1#$b#Maybe I should just go downstairs and grab a drink with the regulars.$3#$b#But drinking alone in the rain is kind of sad, isn't it?$1#$e#Unless you want to come with me and share a bottle?$4",
+  "sched_green_rain.000": "Ugh, look at the window.$2#$b#The sky is literally glowing green.$0#$b#I am *not* stepping foot outside today.$1#$b#I don't care how magical it is, I am not ruining my hair.$2#$e#Come keep me company inside instead?$4",
+  "sched_green_rain.001": "Look at that sky. It's so creepy.$2#$b#And it's glowing green!$0#$b#Are you crazy? I'm not going out in that.$1#$b#It'll ruin my hair and stain my favorite dress!$2",
   "sched_beach_Maisarah.000":"Ahh, the sun feels so good today.$1#$b#I'm trying to get a nice tan, but I can't reach my back.$0#$b#Hey @, do you want to help me put some sunscreen on?$4#$b#If you're too busy, it's fine. I can just ask Elliott to do it.$4#$e#Or maybe Uncle Willy... I bet he's very thorough with his hands.$4#$b#So, do you want to rub it from the top first, or from the bottom?$3",
   "sched_icecream.Maisarah.000": "There's nothing better than eating ice cream after sunbathing all day.$1#$b#Especially when it's this creamy, sticky, and sweet.$4#$b#It's dripping everywhere...$3#$e#You know, this is exactly why I love summer.$1#$b#Are you just gonna stand there and watch me lick it, @?$3",
   "sched_summer.000": "Hmm... walking around the valley at noon is always a bad idea. My head is spinning...$3#$b#I think I'm just going to skip my walk and find a quiet shade to take some fresh previews for my phone... $4",
@@ -192,7 +201,7 @@
   "su_mon6_no": "Honest. I like that.$3#$b#Well, I guess I should wear something... distracting then.$4#$b#Just to make sure you can't.#$b#Hope you're ready for a show.$3",
   "su_mon6_yes": "A gentleman, huh?$1#$b#That's cute.$0#$b#But I have a feeling you'd fail miserably once I take off my cover-up.$4#$b#Maybe I'll test you.$3",
   "su_mon6_fallback": "$p 880101#Still think you wouldn't be able to look away? Good. I like being watched.$4|Still trying to be a gentleman? We'll see how long that lasts.$3",
-  "summer_Mon8": "Fuck, it's too hot to think.$4#$b#You know, the heat makes people do crazy things.$3#$b#I ran into someone earlier... and well, we couldn't even make it inside.$4#$b#Just a quick, messy fuck under the summer sun.$4#$b#I'm still sweating just thinking about it.$4#$b#Does that make you jealous, @? Or does it turn you on?$3",
+  "summer_Mon8": "@! Perfect timing, actually.$1#$b#Here, tie this strap back for me, my hands are useless right now.$3#$b#...what? Oh, don't mind the mark on my neck, it's nothing.$4#$e#Mm, you're cute when you get quiet like that.$4",
   "summer_Mon10": "Mmm, @... I've been thinking about you all day.$4#$b#The heat is making me crazy.$4#$b#I need you to touch me. Right now.$4#$b#Just find a cool spot, and let's see how long we can last before we both melt.$4",
 
   "summer_Tue": "Ahh, the sun is relentless today.$2#$b#I was actually thinking about dropping by your farm later.$0#$b#Just to see how it looks in this season. And maybe steal some shade under your trees.$1#$b#Would you mind if I hung out there for a bit, @?$1",
@@ -453,10 +462,6 @@
   "refusal_knownB": "If you keep asking me that, honey, I'm just going to have to ignore you permanently. Let's keep things sweet instead...$1",
   "refusal_botherA": "Oh, @, sweetie... you really need to give it a rest. Persistent boys can get a little bit annoying, don't you think? $3^Oh, @, sweetie... you really need to give it a rest. Persistent girls can get a little bit annoying, don't you think? $3",
   "refusal_botherB": "I've already said what I needed to say, babe. Let it go before I decide to lock you out of my room completely...$0",
-
-  "GreenRain": "Mmmhh... the air feels so warm and humid today, @...$1#$b#Everyone is panicking outside, but this green rain actually makes my body feel so sensitive and wet... *giggle*$1",
-  
-  "GreenRain_2": "My, my... what a strange weather, honey. Aren't you afraid of getting soaked in this glowing rain? $1#$b#Look at how the raindrops are dripping down my skin... it makes me want to find a warm place to hide with a rich handsome guy...$1",
   
   "breakUp": "Oh, we're done? Alright then, honey. Good luck with your little crops...$3",
   
