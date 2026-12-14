@@ -212,6 +212,16 @@
          "Action": "Include",
          "FromFile": "data/Movies.json"
       },
+      {
+         "LogName": "Include - Mail",
+         "Action": "Include",
+         "FromFile": "data/Mail.json"
+      },
+      {
+         "LogName": "Include - Mail Trigger Actions",
+         "Action": "Include",
+         "FromFile": "data/TriggerActions/MailTriggerActions.json"
+      },
 
       // =====================================================================
       // EVENTS

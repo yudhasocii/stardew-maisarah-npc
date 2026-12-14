@@ -1,0 +1,19 @@
+{
+    "Changes": [
+        {
+            "Action": "EditData",
+            "Target": "Data/TriggerActions",
+            "Entries": {
+                "Mai.Heart6Invite.MailTrigger": 
+                {
+                    "Id": "Mai.Heart6Invite.MailTrigger",
+                    "Trigger": "DayEnding",
+                    "Condition": "PLAYER_HAS_SEEN_EVENT Current 958610, PLAYER_FRIENDSHIP_POINTS Current Maisarah 1500, !PLAYER_HAS_MAIL Current Mai.Heart6Invite Received",
+                    "Actions": [
+                        "AddMail Current Mai.Heart6Invite"
+                    ]
+                }
+            }
+        }
+    ]
+}

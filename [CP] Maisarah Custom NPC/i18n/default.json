@@ -2,6 +2,12 @@
   "Maisarah.Name": "Maisarah",
 
   // =====================================================================
+  // MAISARAH MAIL
+  // =====================================================================
+
+  "mail.Mai.Heart6Invite": "Hey @,^I'm still laughing about that mess at Pierre's shop. It was ridiculous, but it actually made my day.^But... there's something I want to talk to you about. It's not about work, and it's not about that chaos.^Meet me on the bench in Town tomorrow night. 8 PM.^Don't be late, or I'll assume you're too busy playing with your... tools.^   - Mai %item object 348 1 %%[letterbg 3][#]An Invitation from Mai",
+
+  // =====================================================================
   // MAISARAH SERVICES DIALOGUE
   // =====================================================================
 
@@ -754,6 +760,31 @@
   "event_4hearts_caroline_004": "Mai, honey, see you at aerobics!$1",
   "event_4hearts_mai_013": "Wouldn't miss it, Caroline!$1",
   "event_4hearts_mai_014": "And thanks again, @. Don't miss me too much~$4",
+
+  "event_6hearts_bench_mai_001": "Oh, hey you.$1#$b#Didn't expect to see you out this late.$0",
+  "event_6hearts_bench_q_001": "She scoots over slightly, making room on the bench.",
+  "event_6hearts_bench_q_001_a": "Sit down next to her.",
+  "event_6hearts_bench_q_001_b": "Ask if everything's okay first.",
+
+  "event_6hearts_bench_mai_002a": "There you go.$1#$b#Just needed some air. It gets loud in there after a while.$0",
+  "event_6hearts_bench_mai_002b": "Hah, I'm fine. Just taking five before I go back in.$1#$b#Sit with me for a bit?$0",
+
+  "event_6hearts_bench_mai_003": "Been a while since it's just been the two of us like this.$0#$b#Feels different.$1",
+  "event_6hearts_bench_q_002": "What do you ask her?",
+  "event_6hearts_bench_q_002_a": "Are you ever tired of all this?",
+  "event_6hearts_bench_q_002_b": "What do you actually want, underneath it all?",
+
+  "event_6hearts_bench_mai_004a": "Tired?$0#$b#Honestly? No. I like what I do.$0#$b#I'm not pretending to be happy, if that's what you're asking.$1",
+  "event_6hearts_bench_mai_004b": "...Huh.$0#$b#Nobody's asked me that before. Not like that.$2",
+
+  "event_6hearts_bench_mai_005": "Most people either want the version of me they already decided on, or they don't bother looking past it at all.$2#$b#You're the first one who looked like he actually wanted an answer.$0",
+
+  "event_6hearts_bench_mai_006": "Can I tell you something kind of embarrassing?$1#$b#I used to know your grandfather. Back before you ever showed up here.$0",
+  "event_6hearts_bench_mai_007": "He was... different from most men I've known. Never once made me feel like I owed him an explanation for who I was.$2",
+  "event_6hearts_bench_mai_008": "I think that's part of why I never lied to you about what I do. Didn't feel right, starting things with you any other way.$0",
+
+  "event_6hearts_bench_mai_009": "Anyway. Enough of the sappy stuff, I'll scare you off.$4#$b#Thanks for asking, though. Really.$1",
+  "event_6hearts_bench_mai_010": "Walk me back inside?$4#$b#Gus probably thinks I fell in the river by now.$1",
 
   "event_6hearts_nar_000": "*The rhythmic sound of skin hitting skin echoes through the dim, stormy bedroom.*",
   "event_6hearts_mai_000": "Ahhn... mmhh—$8#$b#Yes— right there—!$8#$b#Ngh... don't you dare slow down...! Ahh!!$8",

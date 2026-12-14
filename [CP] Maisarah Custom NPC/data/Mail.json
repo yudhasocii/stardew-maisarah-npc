@@ -1,0 +1,12 @@
+{
+    "Changes": [
+        {
+            "LogName": "Maisarah Heart 6 Invite Mail",
+            "Action": "EditData",
+            "Target": "Data/Mail",
+            "Entries": {
+                "Mai.Heart6Invite": "{{i18n:mail.Mai.Heart6Invite}}"
+            }
+        }
+    ]
+}
