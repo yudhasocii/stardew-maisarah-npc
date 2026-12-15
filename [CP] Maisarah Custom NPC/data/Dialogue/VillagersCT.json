@@ -23,6 +23,46 @@
             "Entries": {
                 "Maisarah_Heart4Event": "{{i18n:Pierre.Maisarah_Heart4Event}}"
             }
+        },
+        {
+            "LogName": "Maisarah CT Dialogue Evelyn",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Evelyn",
+            "Entries": {
+                "Maisarah_Heart8Manor": "{{i18n:Evelyn.Maisarah_Heart8Manor}}"
+            }
+        },
+        {
+            "LogName": "Maisarah CT Dialogue George",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/George",
+            "Entries": {
+                "Maisarah_Heart8Manor": "{{i18n:George.Maisarah_Heart8Manor}}"
+            }
+        },
+        {
+            "LogName": "Maisarah CT Dialogue Pam",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Pam",
+            "Entries": {
+                "Maisarah_Heart8Manor": "{{i18n:Pam.Maisarah_Heart8Manor}}"
+            }
+        },
+        {
+            "LogName": "Maisarah CT Dialogue Lewis",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Lewis",
+            "Entries": {
+                "Maisarah_Heart8Manor": "{{i18n:Lewis.Maisarah_Heart8Manor}}"
+            }
+        },
+        {
+            "LogName": "Maisarah CT Dialogue Maisarah",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Maisarah",
+            "Entries": {
+                "Maisarah_Heart8Manor": "{{i18n:Maisarah.Maisarah_Heart8Manor}}"
+            }
         }
     ]
 }
