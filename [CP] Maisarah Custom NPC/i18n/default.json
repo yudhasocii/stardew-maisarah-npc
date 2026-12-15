@@ -8,6 +8,15 @@
   "mail.Mai.Heart6Invite": "Hey @,^I'm still laughing about that mess at Pierre's shop. It was ridiculous, but it actually made my day.^But... there's something I want to talk to you about. It's not about work, and it's not about that chaos.^Meet me on the bench in Town tomorrow night. 8 PM.^Don't be late, or I'll assume you're too busy playing with your... tools.^   - Mai %item object 348 1 %%[letterbg 3][#]An Invitation from Mai",
 
   // =====================================================================
+  // MAISARAH CT
+  // =====================================================================
+
+  "Alex.Maisarah_Heart4Event": "Hey, you remember that whole thing at Pierre's shop?$1#$b#I still can't believe we actually lifted her up like that. Felt like some kind of training exercise, haha.$4#$b#Worth every second of Pierre yelling at us, though.$1",
+  "Demetrius.Maisarah_Heart4Event": "I've been meaning to ask—did you witness the incident at Pierre's store?$0#$b#From a purely scientific standpoint, the center-of-mass calculations alone were worth documenting.$4#$b#...Robin would not approve of how much time I've spent thinking about this.$0",
+  "Pierre.Maisarah_Heart4Event": "I still haven't fully recovered from that day in my shop.$5#$b#My shelves took a beating, and Caroline... well, she certainly surprised me.$2#$b#Let's just say business has been quieter since. Probably for the best.$0",
+
+
+  // =====================================================================
   // MAISARAH SERVICES DIALOGUE
   // =====================================================================
 
@@ -813,6 +822,39 @@
   "event_6hearts_lewis_006": "Ah, @! The delivery, yes.$0#$b#You've already loaded it onto the truck? Excellent.$1#$b#Good lad.$0",
   "event_6hearts_lewis_007": "Disheveled? Haha.$0#$b#That's just what the job does to you, son.$1#$b#Fortunately, Mai here knows exactly how to ease a man's burden after a long night.$0#$b#*coughs*$1",
   "event_6hearts_mai_011": "Hehe~$4#$b#Papi Lui was so stiff tonight, @.$1#$b#I had to take him to the bedroom...$4#$b#Bend him over the sofa...$1#$b#And work out all that tension until he finally let go.$4#$b#Mmmhh...~$4",
+  "event_6hearts_lewis_008": "Ahem!$5#$b#Yes. Exactly that.$1#$b#Maisarah is very... skilled at administrative support.$0#$b#Thank you for the delivery, @.$0#$b#It's getting late, you should head back.$1",
+  "event_6hearts_mai_012": "Hehe~ Why the rush, Papi Lui?$4#$b#@ worked hard tonight.$1#$b#Cold night, heavy delivery, perfect discretion...$0#$b#Don't you think that deserves a little something from the town budget?$4",
+  "event_6hearts_lewis_009": "Ah— yes. Of course.$1#$b#Here, @.$0#$b#An extra delivery fee.$1#$b#For your... professionalism.$0",
+  "event_6hearts_mai_013": "Wise choice, Lewis.$1#$b#Come on, @.$0#$b#Let me walk you out.$1#$b#I think my work here is officially done for the night.$4#$b#*giggles*$1",
+
+
+  "event_6hearts_nar_000": "*Thunder rolls over the valley. In the dim bedroom, the old leather couch creaks under the rhythmic slap of skin on skin, the storm drowning out everything but their breathing.*",
+  "event_6hearts_mai_000": "Ahhn... mmhh—$8#$b#Yes— right there, Papi— don't move—!$8#$b#Ngh... don't you dare slow down... not now...! Ahh!!$8",
+  "event_6hearts_lewis_000": "Hah... hah... Ugh... almost... hold on, Mai... hah... sweet Yoba...$4#$b#You're going to be the end of me... ngh...$4",
+  "event_6hearts_nar_001": "*Mai's fingers dig into the edge of the couch, knuckles white, as Lewis drives deeper. The lamp shakes, throwing wild shadows across the wall.*",
+  "event_6hearts_mai_001": "Ah— ah— ah—!$8#$b#Ngh... haah...~ so full... so deep...$8#$b#Harder, Lewis— take what you want— AHHH!!$8",
+  "event_6hearts_mai_002": "Oh god— Papi—!!$8#$b#Mmhh— it's— nghh— hitting every spot— don't you dare stop—!!$8#$b#F-fuck me harder— I'm yours tonight— all of me—!!$8",
+  "event_6hearts_lewis_001": "Gah! Mai... so tight... so hot... I-I'm about to—$4#$b#Ugh... hah... can't hold... much longer...$4",
+  "event_6hearts_nar_002": "*The wet slaps climb to a frantic, messy peak, her breathless cries cracking in the dark.*",
+  "event_6hearts_mai_003": "Yes— yes— give it ALL to me—!!$8#$b#Spill every drop inside— nghh— fill me up, Papi—!!$8#$b#Ahhn...~ Ahh— YES— YES— RIGHT THERE—!!$8",
+  "event_6hearts_lewis_002": "G-Gah! I-I'm— cumming!$4#$b#Ohhh... Ugh... Aaah... Mai...!$4",
+  "event_6hearts_mai_004": "Ahhn—!! Y-yes— so warm— f-fill me—$8#$b#Mmhh— ngh— haaah...~$8#$b#D-don't pull out— not yet— stay inside—!!$8",
+  "event_6hearts_nar_003": "*Lewis grips her hips tight, trembling, emptying everything deep inside her as she shudders around him.*",
+  "event_6hearts_mai_005": "Aahh~... hh... hh...$4#$b#Look what you did to me...$1#$b#*giggles breathlessly*$1#$b#My legs are shaking. I'm such a mess right now.$4",
+  "event_6hearts_nar_004": "*Mai shifts down slowly, fingers tracing the mess he left behind: warm, thick, dripping.*",
+  "event_6hearts_mai_006": "Mmmhh...~$8#$b#Papi Lui...$4#$b#You really filled me up tonight... look how much...$1#$b#*scoops slowly, eyes locked on him*$4#$b#Waste not, want not...$1",
+  "event_6hearts_nar_005": "*She brings it to her lips, unhurried and deliberate, tasting him clean with soft, satisfied hums.*",
+  "event_6hearts_mai_007": "Mmmhh... sluurp...~$8#$b#Thick tonight...$4#$b#*hums, savoring*$1#$b#You've been saving up for me, haven't you, Papi?$4",
+  "event_6hearts_lewis_003": "M-Mai— sweet Yoba— you really don't have to—$6#$b#Ugh... hah... my heart...$4",
+  "event_6hearts_mai_008": "Shhh.$4#$b#*licks fingers clean, one by one, slowly*$1#$b#Let me finish. I like my meals complete.$4",
+  "event_6hearts_lewis_004": "...$6#$b#*grips the couch, knuckles pale*$6#$b#You're going to be the death of me, woman.$0#$b#And I'd thank you for it.$1",
+  "event_6hearts_mai_009": "Mmmhh~$4#$b#*wipes the corner of her mouth with her thumb*$1#$b#There.$0#$b#All clean.$1#$b#*giggles*$4",
+  "event_6hearts_lewis_005": "Wait— someone's coming.$6#$b#That must be @, he's delivering my orders tonight.$1#$b#Go out and greet him first. I need a minute... and some dignity.$1",
+  "event_6hearts_nar_006": "*Mai throws her clothes back on, smooths her hair with her fingers, and steps out into the living room, still flushed and glowing.*",
+  "event_6hearts_mai_010": "Oh— @.$0#$b#You brought the Mayor's delivery?$1#$b#Perfect timing...$4#$b#*straightens hair, cheeks still pink*$1#$b#I was just finishing up some overtime work in there.$0#$b#Poor Papi Lui, he really can't manage all those village matters alone.$1",
+  "event_6hearts_lewis_006": "Ah, @! The delivery, yes.$0#$b#You've already loaded it onto the truck? Excellent.$1#$b#Good lad.$0",
+  "event_6hearts_lewis_007": "Disheveled? Haha.$0#$b#That's just what the job does to you, son.$1#$b#Fortunately, Mai here knows exactly how to ease a man's burden after a long night.$0#$b#*coughs*$1",
+  "event_6hearts_mai_011": "Hehe~$4#$b#Papi Lui was so stiff tonight, @.$1#$b#I had to take him to the bedroom...$4#$b#Bend him over the sofa...$1#$b#And work out all that tension until he finally let go.$4#$b#*licks lips* Mmmhh...~$4",
   "event_6hearts_lewis_008": "Ahem!$5#$b#Yes. Exactly that.$1#$b#Maisarah is very... skilled at administrative support.$0#$b#Thank you for the delivery, @.$0#$b#It's getting late, you should head back.$1",
   "event_6hearts_mai_012": "Hehe~ Why the rush, Papi Lui?$4#$b#@ worked hard tonight.$1#$b#Cold night, heavy delivery, perfect discretion...$0#$b#Don't you think that deserves a little something from the town budget?$4",
   "event_6hearts_lewis_009": "Ah— yes. Of course.$1#$b#Here, @.$0#$b#An extra delivery fee.$1#$b#For your... professionalism.$0",
