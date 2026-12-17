@@ -12,13 +12,13 @@
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 21 53 up",
+					"Value": "Maisarah 21 54 up",
 					"Delimiter": "/"
 				},
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "MainEvent_additionalCharacters"],
-					"Value": "Maisarah 32 64 down",
+					"Value": "Maisarah 25 63 down",
 					"Delimiter": "/"
 				},
 				{
