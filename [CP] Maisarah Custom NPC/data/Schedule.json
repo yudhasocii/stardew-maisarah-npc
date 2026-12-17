@@ -40,11 +40,24 @@
 		}
 	},
 	{
-		"LogName": "Maisarah Schedule - Desert Festival (Bus Repaired)",
+		"LogName": "Maisarah Schedule - Desert Festival (Vanilla)",
 		"Action": "EditData",
 		"Target": "Characters/schedules/Maisarah",
 		"When": {
-			"HasFlag |contains=ccVault, jojaVault": "true"
+			"HasFlag |contains=ccVault, jojaVault": "true", "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false
+		},
+		"Entries": {
+			"DesertFestival_1": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 14 16 3 \"strings\\schedules\\Maisarah:desert_festival.000\"/1200 DesertFestival 25 42 0 \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1900 DesertFestival 4 21 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
+			"DesertFestival_2": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 4 21 3 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/1200 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 2 51 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.003\"/1800 DesertFestival 21 52 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.004\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",
+			"DesertFestival_3": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/730 DesertFestival 14 16 3 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.000\"/1100 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 20 8 2 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.006\"/2000 DesertFestival 46 17 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.005\"/2300 Saloon 22 4 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\""
+		}
+	},
+	{
+		"LogName": "Maisarah Schedule - Desert Festival (SVE Compatible)",
+		"Action": "EditData",
+		"Target": "Characters/schedules/Maisarah",
+		"When": {
+			"HasFlag |contains=ccVault, jojaVault": "true", "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true
 		},
 		"Entries": {
 			"DesertFestival_1": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/830 DesertFestival 14 16 3 \"strings\\schedules\\Maisarah:desert_festival.000\"/1200 DesertFestival 25 42 0 \"strings\\schedules\\Maisarah:desert_festival.001\"/1500 DesertFestival 9 24 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.001\"/1900 DesertFestival 4 21 0 maisarah_solicit \"strings\\schedules\\Maisarah:desert_festival.007\"/2300 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"",

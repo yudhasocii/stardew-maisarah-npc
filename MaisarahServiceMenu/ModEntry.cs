@@ -22,6 +22,7 @@ namespace MaisarahServiceMenu
         {
             "Portraits/Maisarah", "Characters/Maisarah",
             "Portraits/Maisarah_Spring", "Characters/Maisarah_Spring",
+            "Portraits/Maisarah_Summer", "Characters/Maisarah_Summer",
             "Portraits/Maisarah_Fall", "Characters/Maisarah_Fall",
             "Portraits/Maisarah_Winter", "Characters/Maisarah_Winter",
             "Portraits/Maisarah_Beach", "Characters/Maisarah_Beach",

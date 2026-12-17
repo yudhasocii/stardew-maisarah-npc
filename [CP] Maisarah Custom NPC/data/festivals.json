@@ -6,13 +6,13 @@
 			"Action": "EditData",
 			"Target": "Data/Festivals/spring13",
 			"When": { 
-				"HasMod": "!FlashShifter.StardewValleyExpandedCP" 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false
 			},
 			"TextOperations": [
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 21 54 up",
+					"Value": "Maisarah 25 60 right",
 					"Delimiter": "/"
 				},
 				{
@@ -24,7 +24,7 @@
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters_y2"],
-					"Value": "Maisarah 17 58 down",
+					"Value": "Maisarah 42 60 up",
 					"Delimiter": "/"
 				},
 				{
@@ -40,7 +40,7 @@
 			"Action": "EditData",
 			"Target": "Data/Festivals/spring13",
 			"When": { 
-				"HasMod": "FlashShifter.StardewValleyExpandedCP" 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true
 			},
 			"TextOperations": [
 				{
