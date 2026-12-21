@@ -7,8 +7,6 @@
       "Entries": {
         "Introduction": "{{i18n:Introduction}}",
         "spring_1": "{{i18n:spring_1}}",
-
-        "divorced": "{{i18n:divorced}}",
         "HitBySlingshot": "{{i18n:HitBySlingshot}}",
         "DumpsterDiveComment": "{{i18n:DumpsterDiveComment}}",
         "MovieInvitation": "{{i18n:MovieInvitation}}",
@@ -37,7 +35,7 @@
         "Fair_Judged_PlayerLost_Skipped": "{{i18n:Fair_Judged_PlayerLost_Skipped}}",
         "Fair_Judged_PlayerLost": "{{i18n:Fair_Judged_PlayerLost}}",
         "Fair_Judged_PlayerWon": "{{i18n:Fair_Judged_PlayerWon}}",
-        "Fair_Judged_": "{{i18n:Fair_Judged_}}",
+        "Fair_Judged": "{{i18n:Fair_Judged}}",
         "FlowerDance_Accept_Roommate": "{{i18n:FlowerDance_Accept_Roommate}}",
         "FlowerDance_Accept_Spouse": "{{i18n:FlowerDance_Accept_Spouse}}",
         "FlowerDance_Accept": "{{i18n:FlowerDance_Accept}}",
@@ -326,7 +324,7 @@
         "danceRejection": "{{i18n:danceRejection}}",
         "PreServiceBasic": "{{i18n:PreServiceBasic}}",
         "PreServicePremium": "{{i18n:PreServicePremium}}",
-        "Divorced": "{{i18n:Divorced}}",
+        "divorced": "{{i18n:divorced}}",
         "secondChance_Girls": "{{i18n:secondChance_Girls}}",
         "Saloon_Entry": "{{i18n:Saloon_Entry}}",
         "ManorHouse_Entry": "{{i18n:ManorHouse_Entry}}",

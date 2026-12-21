@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" compressionlevel="0" width="4" height="4" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="1">
+ <properties>
+  <property name="Outdoors" value="T"/>
+ </properties>
+ <tileset firstgid="1" name="Paths" tilewidth="16" tileheight="16" tilecount="64" columns="4">
+  <image source="paths.png" width="64" height="256"/>
+ </tileset>
+ <tileset firstgid="65" source="MaisarahSpousePatio.tsx"/>
+ <tileset firstgid="100" source="../../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
+ <tileset firstgid="2276" source="mytiles.tsx"/>
+ <tileset firstgid="2386" source="../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
+ <layer id="1" name="Back" width="4" height="4" visible="0">
+  <data encoding="csv">
+0,0,0,0,
+0,0,0,0,
+0,0,0,0,
+0,0,0,0
+</data>
+ </layer>
+ <layer id="2" name="Buildings" width="4" height="4">
+  <data encoding="csv">
+0,0,0,3522,
+2336,2337,2338,3554,
+2346,2347,2348,3586,
+0,2700,0,0
+</data>
+ </layer>
+ <layer id="3" name="Paths" width="4" height="4">
+  <data encoding="csv">
+0,0,0,0,
+0,0,0,0,
+0,0,0,0,
+0,0,8,0
+</data>
+ </layer>
+ <layer id="4" name="Front" width="4" height="4">
+  <data encoding="csv">
+0,0,0,0,
+3774,0,0,0,
+0,0,0,0,
+0,0,0,0
+</data>
+ </layer>
+ <layer id="5" name="AlwaysFront" width="4" height="4">
+  <data encoding="csv">
+0,0,0,0,
+0,0,0,0,
+0,0,0,0,
+0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="6" name="Back" visible="0"/>
+ <objectgroup id="7" name="Buildings"/>
+ <objectgroup id="8" name="Paths" visible="0"/>
+ <objectgroup id="9" name="Front" visible="0"/>
+ <objectgroup id="10" name="AlwaysFront" visible="0"/>
+</map>

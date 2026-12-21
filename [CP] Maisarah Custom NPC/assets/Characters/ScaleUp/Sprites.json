@@ -4,7 +4,7 @@
             "LogName": "Maisarah ScaleUp - Load Character Sprites",
             "Action": "Load",
             "Priority": "High",
-            "Target": "Characters/Maisarah, Characters/Maisarah_Beach, Characters/Maisarah_Spring, Characters/Maisarah_Summer, Characters/Maisarah_Fall, Characters/Maisarah_Winter, Characters/Maisarah_Work_Manor, Characters/Maisarah_Work_Saloon",
+            "Target": "Characters/Maisarah, Characters/Maisarah_Beach, Characters/Maisarah_Spring, Characters/Maisarah_Summer, Characters/Maisarah_Fall, Characters/Maisarah_Winter, Characters/Maisarah_Work_Manor, Characters/Maisarah_Work_Saloon, Characters/Maisarah_Farm",
             "FromFile": "assets/Characters/ScaleUp/{{TargetWithoutPath}}.png"
         },
 
@@ -24,7 +24,7 @@
                 "yudhasocii.MaisarahScaleUp": [
                     {
                         "Target": "Characters",
-                        "Assets": "Maisarah, Maisarah_Beach, Maisarah_Spring, Maisarah_Summer, Maisarah_Fall, Maisarah_Winter, Maisarah_Work_Manor, Maisarah_Work_Saloon",
+                        "Assets": "Maisarah, Maisarah_Beach, Maisarah_Spring, Maisarah_Summer, Maisarah_Fall, Maisarah_Winter, Maisarah_Work_Manor, Maisarah_Work_Saloon, Maisarah_Farm",
                         "Scale": 4,
                         "Sprite": {
                             "BreathType": "None",

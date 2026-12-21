@@ -32,6 +32,24 @@
          }
       },
       {
+         "LogName": "Maisarah - Married Farm Outfit",
+         "Action": "EditData",
+         "Target": "Data/Characters",
+         "TargetField": [
+            "Maisarah",
+            "Appearance"
+         ],
+         "Entries": {
+            "MarriedFarm": {
+               "Id": "MarriedFarm",
+               "Condition": "PLAYER_NPC_RELATIONSHIP Target Maisarah Married, ANY \"LOCATION_NAME Target Farm\" \"LOCATION_NAME Target FarmHouse\"",
+               "Portrait": "Portraits/Maisarah_Farm",
+               "Sprite": "Characters/Maisarah_Farm",
+               "Precedence": 5
+            }
+         }
+      },
+      {
          "LogName": "Maisarah - Seasonal Appearances",
          "Action": "EditData",
          "Target": "Data/Characters",

@@ -28,6 +28,7 @@ namespace MaisarahServiceMenu
             "Portraits/Maisarah_Beach", "Characters/Maisarah_Beach",
             "Portraits/Maisarah_Work_Saloon", "Characters/Maisarah_Work_Saloon",
             "Portraits/Maisarah_Work_Manor", "Characters/Maisarah_Work_Manor",
+            "Portraits/Maisarah_Farm", "Characters/Maisarah_Farm",
             "Characters/MaiDoggy",
         };
 
@@ -148,6 +149,7 @@ namespace MaisarahServiceMenu
                 "Beach" or "Island"  => "Portraits/Maisarah_Beach",
                 "Work_Saloon"        => "Portraits/Maisarah_Work_Saloon",
                 "Work_Manor"         => "Portraits/Maisarah_Work_Manor",
+                "MarriedFarm"        => "Portraits/Maisarah_Farm",
                 _                    => "Portraits/Maisarah"
             };
 

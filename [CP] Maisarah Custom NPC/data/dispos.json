@@ -13,10 +13,13 @@
                     "SocialAnxiety": "Outgoing",
                     "Optimism": "Neutral",
                     "BirthSeason": "fall",
-                    "BirthDay": "17",
+                    "BirthDay": 17,
                     "HomeRegion": "Town",
                     "CanBeRomanced": true,
                     "CanVisitIsland": true,
+                    "KissSpriteIndex": 28,
+                    "KissSpriteFacingRight": true,
+                    "Breather": false,
                     "SpouseAdopts": true,
                     "IntroductionsQuest": true,
                     "ItemDeliveryQuests": true,
@@ -35,6 +38,12 @@
                     ],
                     "SpouseRoom": {
                         "MapAsset": "MaisarahSpouseRoom"
+                    },           
+                    "SpousePatio": {
+                        "MapAsset": "MaisarahSpousePatio",
+                        "MapSourceRect": { "X": 0, "Y": 0, "Width": 4, "Height": 4 },
+                        "SpriteAnimationFrames": [[35, 100], [35, 100], [35, 100]],
+                        "SpriteAnimationPixelOffset": { "X": 2, "Y": 3 }
                     }
                 }
             }

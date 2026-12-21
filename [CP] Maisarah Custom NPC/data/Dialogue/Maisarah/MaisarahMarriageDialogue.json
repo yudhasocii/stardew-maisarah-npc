@@ -1,19 +1,20 @@
 {
   "Changes":
   [
-
     {
       "LogName": "Maisarah Marriage Dialogue",
       "Action": "EditData",
       "Target": "Characters/Dialogue/MarriageDialogueMaisarah",
       "Entries": {
-        "spring_14": "The Desert Festival?! Like, actually going tomorrow?$1#$b#Oh I am absolutely coming.$2#$b#It's Friday, I can make it work.$0#$b#You know it's going to be HOT out there...$4#$b#I'm going to sweat through whatever I wear.$2#$b#...which is exactly why I'm wearing something thin.$4#$b#Are you showing me off, or just bad at planning?$2#$b#Either way — give me twenty minutes.$1#$b#I'll make it worth the trip.$4",
+        "marriage_oasis": "{{i18n:sched_marriage_oasis.000}}",
         "Rainy_Day_0": "{{i18n:Rainy_Day_0}}",
         "Rainy_Day_1": "{{i18n:Rainy_Day_1}}",
         "Rainy_Day_2": "{{i18n:Rainy_Day_2}}",
         "Rainy_Day_3": "{{i18n:Rainy_Day_3}}",
         "Rainy_Day_4": "{{i18n:Rainy_Day_4}}",
         "Rainy_Night_0": "{{i18n:Rainy_Night_0}}",
+        "Rainy_Night_1": "{{i18n:Rainy_Night_1}}",
+        "Rainy_Night_2": "{{i18n:Rainy_Night_2}}",
         "Rainy_Night_3": "{{i18n:Rainy_Night_3}}",
         "Rainy_Night_4": "{{i18n:Rainy_Night_4}}",
         "Rainy_Night_5": "{{i18n:Rainy_Night_5}}",
@@ -22,6 +23,7 @@
         "Indoor_Day_2": "{{i18n:Indoor_Day_2}}",
         "Indoor_Day_3": "{{i18n:Indoor_Day_3}}",
         "Indoor_Day_4": "{{i18n:Indoor_Day_4}}",
+        "Indoor_Day_5": "{{i18n:Indoor_Day_5}}",
         "Indoor_Night_0": "{{i18n:Indoor_Night_0}}",
         "Indoor_Night_1": "{{i18n:Indoor_Night_1}}",
         "Indoor_Night_2": "{{i18n:Indoor_Night_2}}",
@@ -36,6 +38,7 @@
         "OneKid_1": "{{i18n:OneKid_1}}",
         "OneKid_2": "{{i18n:OneKid_2}}",
         "OneKid_3": "{{i18n:OneKid_3}}",
+        "OneKid_4": "{{i18n:OneKid_4}}",
         "TwoKids_0": "{{i18n:TwoKids_0}}",
         "TwoKids_1": "{{i18n:TwoKids_1}}",
         "TwoKids_2": "{{i18n:TwoKids_2}}",
@@ -71,7 +74,6 @@
         "Bad_8": "{{i18n:Bad_8}}",
         "Bad_9": "{{i18n:Bad_9}}",
         "spring_1": "{{i18n:spring_1_married}}",
-        "spring_8": "{{i18n:spring_8_married}}",
         "spring_23": "{{i18n:spring_23_married}}",
         "summer_1": "{{i18n:summer_1_married}}",
         "summer_8": "{{i18n:summer_8_married}}",
@@ -87,7 +89,7 @@
         "spouseRoom_Maisarah": "{{i18n:spouseRoom_Maisarah}}",
         "funLeave_Maisarah": "{{i18n:funLeave_Maisarah}}",
         "funReturn_Maisarah": "{{i18n:funReturn_Maisarah}}"
-      },
-    },
-  ],
+      }
+    }
+  ]
 }

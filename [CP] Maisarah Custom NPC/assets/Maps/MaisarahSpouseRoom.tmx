@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.11.2" orientation="orthogonal" renderorder="right-down" width="7" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="22">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="7" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="22">
  <tileset firstgid="1" name="indoor" tilewidth="16" tileheight="16" tilecount="2176" columns="32">
   <image source="townInterior.png" width="512" height="1088"/>
   <tile id="308">
@@ -354,92 +354,94 @@
    </animation>
   </tile>
  </tileset>
+ <tileset firstgid="4152" source="../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
+ <tileset firstgid="6328" source="../../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
  <layer id="1" name="Back" width="7" height="10">
   <data encoding="csv">
-331,331,331,331,331,331,0,
-331,331,331,331,331,331,0,
-113,113,113,113,113,113,0,
-200,1274,200,201,200,201,0,
-232,1661,1662,1664,232,233,0,
-264,1693,1694,1696,264,265,0,
-232,1789,1790,1792,232,233,0,
-233,232,232,232,232,233,0,
-264,264,264,264,264,265,0,
-0,0,0,0,0,0,0
+4417,4417,4417,4417,4417,4417,1,
+4417,4417,4417,4417,4417,4417,61,
+4417,4417,4417,4417,4417,4417,118,
+27,4417,4417,4417,4417,4417,1219,
+169,169,169,169,169,169,169,
+169,5693,5693,5693,169,169,169,
+169,5693,5693,5693,169,169,169,
+169,5693,5693,5693,169,169,1161,
+169,169,169,169,169,169,1161,
+4162,0,0,0,0,0,0
 </data>
  </layer>
  <layer id="2" name="Buildings" width="7" height="10">
   <data encoding="csv">
-0,0,0,0,0,0,69,
-0,0,0,0,0,0,69,
-0,0,0,0,487,488,69,
-525,526,527,1201,519,520,69,
-0,3111,315,0,0,0,69,
-0,0,0,0,0,3083,69,
-0,0,0,0,0,0,69,
-0,0,0,0,856,857,69,
-0,0,402,887,888,889,168,
+7321,0,0,0,4818,4819,69,
+6540,0,0,4943,4850,4851,69,
+0,7582,0,0,4882,4883,69,
+4704,557,558,559,4914,4915,69,
+4736,589,590,591,4946,4947,69,
+0,0,0,0,0,6740,69,
+0,0,0,0,7010,6772,69,
+0,0,0,0,7042,6804,69,
+0,0,0,0,0,0,168,
 1,1,1,1,1,1,1
 </data>
  </layer>
  <layer id="3" name="Front" width="7" height="10">
   <data encoding="csv">
-0,257,0,0,0,0,0,
-0,289,0,276,81,81,0,
-493,494,495,1169,192,513,0,
+0,4417,0,0,0,0,4417,
+0,4417,244,245,0,0,4417,
+5053,4417,276,277,0,0,4417,
+810,0,0,0,0,0,4417,
 0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,
-0,0,0,0,3165,3068,0,
 0,0,0,0,0,0,0,
 0,0,0,0,0,0,0
 </data>
  </layer>
  <layer id="5" name="AlwaysFront" width="7" height="10">
   <data encoding="csv">
-1427,1427,1427,244,245,1427,0,
-81,81,81,1137,277,1388,0,
-0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,
-0,0,370,0,0,0,0,
-166,166,166,166,166,167,0,
-0,0,0,0,0,0,0
+0,0,0,0,0,0,4216,
+0,0,0,0,0,0,4216,
+0,0,0,0,0,0,4216,
+0,0,0,0,0,0,4216,
+0,0,0,0,0,0,4216,
+0,0,0,0,0,0,4216,
+0,0,0,0,0,0,4216,
+0,0,0,0,0,4483,4216,
+0,0,0,0,0,4515,4216,
+4162,4162,4162,4162,4162,4162,4346
 </data>
  </layer>
  <objectgroup id="6" name="Back" locked="1"/>
  <objectgroup id="7" name="Buildings">
   <object id="12" name="TileData" x="64" y="48" width="16" height="16">
    <properties>
-    <property name="Action" value="Message &quot;ShikoHouse.1&quot;"/>
+    <property name="Action" value="Message &quot;MaisarahRoom.1&quot;"/>
    </properties>
   </object>
   <object id="13" name="TileData" x="16" y="64" width="16" height="16">
    <properties>
-    <property name="Action" value="Message &quot;ShikoHouse.2&quot;"/>
+    <property name="Action" value="Message &quot;MaisarahRoom.2&quot;"/>
    </properties>
   </object>
   <object id="14" name="TileData" x="80" y="80" width="16" height="16">
    <properties>
-    <property name="Action" value="Message &quot;ShikoHouse.3&quot;"/>
+    <property name="Action" value="Message &quot;MaisarahRoom.3&quot;"/>
    </properties>
   </object>
   <object id="19" name="TileData" x="64" y="112" width="16" height="16">
    <properties>
-    <property name="Action" value="Message &quot;ShikoHouse.4&quot;"/>
+    <property name="Action" value="Message &quot;MaisarahRoom.4&quot;"/>
    </properties>
   </object>
   <object id="20" name="TileData" x="80" y="112" width="16" height="16">
    <properties>
-    <property name="Action" value="Message &quot;ShikoHouse.5&quot;"/>
+    <property name="Action" value="Message &quot;MaisarahRoom.5&quot;"/>
    </properties>
   </object>
   <object id="21" name="TileData" x="80" y="48" width="16" height="16">
    <properties>
-    <property name="Action" value="Message &quot;ShikoHouse.6&quot;"/>
+    <property name="Action" value="Message &quot;MaisarahRoom.6&quot;"/>
    </properties>
   </object>
  </objectgroup>

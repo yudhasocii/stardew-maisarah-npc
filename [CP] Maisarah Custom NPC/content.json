@@ -50,6 +50,12 @@
          }
       },
       {
+         "LogName": "Maisarah Portrait - Marriage",
+         "Action": "Load",
+         "Target": "Portraits/Maisarah_Farm",
+         "FromFile": "assets/{{Target}}.png"
+      },
+      {
          "LogName": "Maisarah Portraits - Seasonal",
          "Action": "Load",
          "Target": "Portraits/Maisarah_Spring, Portraits/Maisarah_Summer, Portraits/Maisarah_Fall, Portraits/Maisarah_Winter",
@@ -144,8 +150,8 @@
       {
          "LogName": "Maisarah Spouse Room Map",
          "Action": "Load",
-         "Target": "Maps/ShikoSpouseRoom",
-         "FromFile": "assets/Maps/ShikoSpouseRoom.tmx"
+         "Target": "Maps/MaisarahSpouseRoom",
+         "FromFile": "assets/Maps/MaisarahSpouseRoom.tmx"
       },
       {
          "LogName": "Blank Load - Custom Saloon Attic Events",
@@ -320,6 +326,14 @@
             "desert_festival.005": "{{i18n:sched_desert_festival.005}}",
             "desert_festival.006": "{{i18n:sched_desert_festival.006}}",
             "desert_festival.007": "{{i18n:sched_desert_festival.007}}",
+            "marriage_desert_festival.000": "{{i18n:sched_marriage_desert_festival.000}}",
+            "marriage_desert_festival.001": "{{i18n:sched_marriage_desert_festival.001}}",
+            "marriage_desert_festival.002": "{{i18n:sched_marriage_desert_festival.002}}",
+            "marriage_desert_festival.003": "{{i18n:sched_marriage_desert_festival.003}}",
+            "marriage_desert_festival.004": "{{i18n:sched_marriage_desert_festival.004}}",
+            "marriage_desert_festival.005": "{{i18n:sched_marriage_desert_festival.005}}",
+            "marriage_desert_festival.006": "{{i18n:sched_marriage_desert_festival.006}}",
+            "marriage_desert_festival.007": "{{i18n:sched_marriage_desert_festival.007}}",
             "nightmarket.d1.Maisarah.000": "{{i18n:sched_nightmarket.d1.Maisarah.000}}",
             "nightmarket.d1.Maisarah.001": "{{i18n:sched_nightmarket.d1.Maisarah.001}}",
             "nightmarket.d2.Maisarah.000": "{{i18n:sched_nightmarket.d2.Maisarah.000}}",
@@ -327,6 +341,12 @@
             "nightmarket.d3.Maisarah.000": "{{i18n:sched_nightmarket.d3.Maisarah.000}}",
             "nightmarket.d3.Maisarah.001": "{{i18n:sched_nightmarket.d3.Maisarah.001}}"
          }
+      },
+      {
+         "LogName": "Maisarah Spouse Patio Map",
+         "Action": "Load",
+         "Target": "Maps/MaisarahSpousePatio",
+         "FromFile": "assets/Maps/MaisarahSpousePatio.tmx"
       }
    ]
 }

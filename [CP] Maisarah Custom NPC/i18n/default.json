@@ -1,7 +1,6 @@
 {
   "Maisarah.Name": "Maisarah",
 
-  "divorced": "Oh, we're done?$1#$b#Fine by me, sweetheart.$0#$b#Go cry to your crops. I've got plenty of other men waiting to spoil me.$4",
   "HitBySlingshot": "Ouch! What the hell, @?!$5#$b#You think shooting me with that thing is gonna turn me on?$a#$b#Try again and I'll break your slingshot over your head.$5",
   "DumpsterDiveComment": "Ew, @. Seriously?$2",
   "MovieInvitation": "A movie? Ooh, I love a dark theater, darling.$1#$b#Just make sure you pick a seat in the back row.$4#$b#I get bored easily during the slow parts.$3",
@@ -21,7 +20,7 @@
   "RejectMermaidPendant_NotDatable": "A shell? Oh, honey...$1#$b#I'm flattered, really.$0#$b#But I'm not looking for commitment.$3#$b#...At least not with you.$4",
   "RejectMermaidPendant_NpcWithSomeoneElse": "Sorry, @. I'm already engaged to {0}.$1#$b#You snooze, you lose, sweetheart.$0#$b#...Unless you've got a better offer?$4",
   "RejectMermaidPendant_PlayerWithSomeoneElse": "Um... is this a joke...?$1#$b#Proposing to me...?$1#$b#But you're married to %spouse...?$2#$b#Too bad you can't have two spouses.$4#$b#Take care of %spouse first, then. I'll be waiting~$3",
-  "RejectMermaidPendant_Under8Hearts": "A pendant...$2#$b#Whoa. Hold on, @.$0#$b#I know we've gotten close, but...$2#$b#Are you sure about this? Really sure?$0#$b#Because I'm not the kind of girl you propose to on a whim.$3#$b#Give me some time to be sure it's not just the moment talking.$4",
+  "RejectMermaidPendant_Under8Hearts": "Put that shell away before somebody sees it.#$b#Men hand out shiny promises when they're lonely, @.#$b#Sigh... come back when you actually know who I am off the clock.",
   "RejectMermaidPendant_Under10Hearts": "A mermaid's pendant...$4#$b#You're serious about this, aren't you?$0#$b#I'm almost there, @. Almost.$3#$b#But if we do this... you're not just marrying a girl. You're marrying my whole life.$2#$b#Give me a little more time. Prove to me you're ready for all of it.$4",
   "RejectMermaidPendant_Under10Hearts_AskedAgain": "I already told you no, @.$2#$b#Persistence is cute...$0#$b#But I'm not ready to lock myself down.$3#$b#Ask me again when I'm completely yours.$4",
   "RejectMermaidPendant": "A pendant? For me?$1#$b#You're sweet, @, but I'm not ready for that.$0#$b#My life's a little... complicated right now.$3",
@@ -41,7 +40,12 @@
   "WinterStar_GiveGift_After_Spouse": "So, was I a good gift-giver this year, hubby?$1#$b#Open it. I want to see your face.$4#$b#And maybe your gratitude later.$3",
   "WinterStar_GiveGift_After": "You opened it!$1#$b#What do you think?$0#$b#I'm pretty good at this secret gift thing, huh?$4",
   "WinterStar_ReceiveGift": "Oh, for me?$1#$b#You didn't have to, @.$0#$b#...But I'm glad you did.$4#$b#Come here, let me say thank you properly.$3",
-
+  "MaisarahRoom.1": "A photo of Mai with her parents. She looks younger here, same confident smile though.$0",
+  "MaisarahRoom.2": "A fashion magazine. The cover model's pose looks eerily similar to one of Mai's go-to poses.$0",
+  "MaisarahRoom.3": "A bottle of iridium-grade wine. Only the expensive stuff makes it onto her shelf.$0",
+  "MaisarahRoom.4": "A stack of receipts and gift notes from various admirers around town.$0",
+  "MaisarahRoom.5": "A small jar of black earrings and a spare choker, neatly organized.$0",
+  "MaisarahRoom.6": "There's a faint scent of perfume and skincare products lingering in the air.$0",
   // =====================================================================
   // MAISARAH MAIL
   // =====================================================================
@@ -138,6 +142,13 @@
   "sched_desert_festival.005": "It's getting late, and the Traveling Cart is still open.$0#$b#Hey, @... let's slip inside and 'inspect' the merchandise.$4#$b#The purple cart looks so private in the dark... no one will hear us.$4",
   "sched_desert_festival.006": "I feel so much safer hanging around Marlon's booth...$0#$b#I heard there are strange monsters with big tentacles lurking inside the cave$2#$b#I hope he doesn't mind keeping a close eye on me.$0#$b#In return, I can help guard their Eggs.. If you know what I mean. *giggles*$4",
   "sched_desert_festival.007": "Oh! @, you're here!$1#$b#I was just talking to this nice cowboy about... *ahem*... local spices.$0#$b#He says he's looking for some 'extra flavor' tonight. Should I recommend him something?$4",
+  "sched_marriage_desert_festival.000": "Hey honey, mind if I sunbathe out here with Uncle Will?$4#$b#Don't worry, I'll behave.$4",
+  "sched_marriage_desert_festival.001": "Look at all this!$1#$b#Come on, hubby, spoil me a little?$4#$b#You know you want to see me happy~$3",
+  "sched_marriage_desert_festival.003": "hi again babe, I'm just chatting with old friend here.$4#$b#He says he can help you with the race.$1#$b#Want me to ask him for a favor?$3",
+  "sched_marriage_desert_festival.004": "Oh, you found me!$1#$b#This is where all the girls hang out.$4#$b#Anyway, rate my outfit, honey—be honest!$3#$b#Does it look good on me, or... too much?$4",
+  "sched_marriage_desert_festival.005": "Hey, hubby... I'm gonna be out here until late tonight.$1^Hey, wifey... I'm gonna be out here until late tonight.$1#$b#Got a little meeting with a client.$3#$b#You can head home if you want, or... stay and keep me company?$4#$b#Your choice~$3",
+  "sched_marriage_desert_festival.006": "Marlon's booth feels safer.$1#$b#All those monsters with big tentacles lurking around...$2#$b#He's keeping an eye on me.$4",
+  "sched_marriage_desert_festival.007": "Oh, honey, this is my acquaintance.$0#$b#We're just having a meal together right now.$4#$b#Mind giving us a little time?$4#$b#I'll make it up to you later, hm?$3",
   "sched_nightmarket.d1.Maisarah.000": "Have you seen the Traveling Cart?$1#$b#She's parked right there on the docks.$0#$b#I swear, she always has the most interesting things.$1#$b#I'm so glad she shows up for the Night Market.$4#$b#It gives me an excuse to shop... and to drag you along with me.$1",
   "sched_nightmarket.d1.Maisarah.001": "Mmm, this coffee is exactly what I needed.$1#$b#It's so warm and bitter, just the way I like it.$0#$b#Have you checked out the submarine yet?$1#$b#I heard you can go down and catch some really weird fish.$3#$b#Wanna dive in with me later?$1",
   "sched_nightmarket.d2.Maisarah.000": "I just saw Robin and Demetrius walking by.$1#$b#They look so... domestic.$0#$b#It's cute, but I don't know if I could ever be that settled down.$3#$b#I prefer a little more excitement in my life.$4#$b#What about you, @?$1",
@@ -149,7 +160,7 @@
   // LOCATION-SPECIFIC DIALOGUE
   // =====================================================================
 
-  "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $2#$b#My skin feels so sticky and warm. I think I need to drop this tiny micro bikini and jump into the water right now... want to join me? Mmmhh..~ $4",
+  "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $1#$b#My skin feels so sticky and warm.$4#$e#Can you be a darling and help me with this tanning lotions?$3#$b#I can't quite reach my back, and I refuse to go home like a lobster.$1",
   "sched_aerobics.000": "Okay ladies, let's go— squats, ten more!$h#$b#Come on, feel that burn~ my ass is already screaming but we're not stopping!$1#$b#Alright, now shake it out— like this!$6#$e#Mmh, gotta keep this body tight somehow, right? *giggles*$4",
   "sched_aerobics.001": "Hh— keep going, don't stop!$1#$b#My legs are burning, but I'm not giving up!$1#$b#Come on, @, join us!$4#$e#Or just stand there and watch me sweat.$3",
   "sched_aerobics.002": "Oh my Yoba, my core is on fire!$2#$b#Caroline is trying to kill us!$1#$e#But hey, at least I'll have a nice body to show you later, @.$4",
@@ -180,6 +191,7 @@
   "sched_winter.000": "Brr! I seriously need to buy some hot cocoa from the saloon right now, @...$2#$b#My hands are practically numb. If you're not busy, you should come over and help me warm them up later... $4",
   "sched_winter.001": "It’s a very slow day at the lower bar today, @...$3#$b#Gus is just polishing glasses, and there's barely anyone around. I actually prefer it when the saloon is this quiet. $0",
   "sched_marriage.000": "Mm... I'm finally home, @~ Big Gus and Pam kept pouring me drinks tonight, so I'm feeling a little bit tipsy...$4#$b#I'm so lucky some of my guy friends from the bar were sweet enough to walk me all the way back to the farm...$0#$b#Hehe~ don't look at me with those scary, jealous eyes, baby. Come here and make me forget about them... Mmmhh..~ $4",
+  "sched_marriage_oasis.000": "Honey what are you doing here?$1#$b#I was just catching up with Sandy.$0#$b#She's always so sweet to me.$1#$e#Actually, I was just pitching her an idea.$3#$b#Can you imagine if she collabed with me for my OnlyFarms content?$4#$b#A mysterious desert beauty... it would break the internet.$3#$b#She's thinking about it.$4",
 
   // =====================================================================
   // HEART DIALOGUE & CORE RELATIONSHIP
@@ -524,33 +536,39 @@
   
   "AcceptGift_(O)StardropTea": "Mmmhh... is this Stardrop Tea for me, @? You really know how to spoil a high-maintenance girl...$4#$b#This tastes absolutely divine and expensive... Thank you, honey. $1#$b#You might actually win my heart if you keep treating me this well... *giggle*$1",
 
-  "Rainy_Day_0": "Mmmhh... it's pouring outside today, honey. The sound of the rain makes me just want to stay in bed all day...$1#$b#Why don't you skip the farm work for today, @? My body feels so warm and sensitive on rainy mornings... *giggle*$1",
+  "Rainy_Day_0": "Mmmhh... it's pouring outside today, honey. The sound of the rain makes me just want to stay in bed all day...$2#$b#Why don't you skip the farm work for today, @?$4#$b#My body feels so warm and sensitive on rainy mornings... $4",
 
-  "Rainy_Day_1": "My, my... look at you, all soaked from the fields, @. You should change out of those wet clothes before you catch a cold...$1#$b#Unless... you want me to help you take them off? I promise to be very gentle, sweetie...$1",
+  "Rainy_Day_1": "My, my... look at you, all soaked from the fields, babe. You should change out of those wet clothes before you catch a cold...$1#$b#You want me to help you take them off? come...$4",
 
-  "Rainy_Day_2": "The weather is so gloomy today, but having a rich, hardworking spouse like you keeps me so warm...$4#$b#Just remember to keep bringing in that premium gold, honey. A high-maintenance girl like me needs her skincare and expensive treats, even when it rains...$1",
+  "Rainy_Day_2": "Mmmhh... I love the sound of the rain, @. It's so relaxing and makes me feel so naughty...$1#$b#I can't help but think about all the things we could do together on a rainy day like this... $4",
 
-  "Rainy_Day_3": "Mmmhh... I love rainy days in this house, @. It's so quiet and perfect for some... private time...$1#$b#Don't worry, your secrets are always safe with a sweet, obedient wife like me. Now, come closer and keep me warm...$1",
+  "Rainy_Day_3": "Mmmhh... I love rainy days in this house, @. It's so quiet and perfect for some... private time...$4#$b#Now, come closer and keep me warm...$3",
 
-  "Rainy_Day_4": "Ugh, the rain is ruining my plans to go out and show off my new sexy dress today...$3#$b#But I guess staying inside with you isn't a bad alternative, @. Why don't you spoil your favorite girl with some sweet cheese cake right now? $1",
+  "Rainy_Day_4": "Ugh, the rain is ruining my plans to go out and show off my new sexy dress today...$3#$b#But I guess staying inside with you isn't a bad alternative.$3#$b#Why don't you spoil your favorite girl with some sweet cheese cake right now? $1",
   
   "Rainy_Night_0": "The storm is really picking up tonight, @... $2#$b#Come sit close to me. I don't love being alone, it makes my mind wander to some very... wicked thoughts~ $4",
+
+  "Rainy_Night_1": "Mmm... listen to that rain, @.$1#$b#It's pouring so hard outside.$0#$b#Kinda makes me want to stay in bed all night...$3#$b#Or at least until you tire me out.$4",
+
+  "Rainy_Night_2": "Ugh, the thunder is so loud tonight.$2#$b#Every time it hits, I jump a little.$0#$b#Come hold me, @.$3",
   
   "Rainy_Night_3": "It's so freezing tonight, @... the storm is making me feel so restless in this quiet house... $2#$b#Hey, I have a fun idea. Why don't you invite some of your guy friends to stay over and watch a movie with us tonight? $0#$b#The more men we have in the living room, the 'warmer' the vibe will get... don't you think, baby? Mmmhh..~ $4",
   
-  "Rainy_Night_4": "I'm so glad I'm here with you, @... but Big Gus just texted me saying the saloon is completely packed tonight... $0#$b#Can I please go over for just a little bit, baby? I promise I won't stay out until dawn this time... $4#$b#Let me just have some fun with my guy friends, and I'll give you a very wild reward when I get back~ Mmmhh..~ $4",
+  "Rainy_Night_4": "Still can't sleep, @...$2#$b#This storm is driving me crazy.$0#$b#Hey, come here. Let's just... do something to pass the time.$4#$b#Unless you're already asleep.$3",
   
-  "Rainy_Night_5": "Are you still awake, @...? I can't sleep, the storm is way too loud... $2#$b#My skin feels so warm and restless... slide your hands over me and quiet my mind down right now... Mmmhh..~ $4",
+  "Rainy_Night_5": "Are you still awake, @...? I can't sleep, the storm is way too loud... $2#$b#My skin feels so warm and restless... #$b#Slide your hands over me and quiet my mind down right now... Mmmhh..~ $4",
   
   "Indoor_Day_0": "Morning, @. Don't get used to me being this pleasant and sweet before I get my hot coffee... $1",
   
-  "Indoor_Day_1": "The farmhouse feels so different with you in it... $0#$b#But you should check your mailbox, @. Lewis was lurking near our fence earlier... I wonder what he wants~ Hehe... $0",
+  "Indoor_Day_1": "The house feels different with you in it, @.$1#$b#Oh—check the mailbox later. I saw Lewis lurking near our fence.$0#$b#Wonder what he wants...$3",
 
-  "Indoor_Day_2": "Why are you staring at me like that? ({O}) $4#$b#Hehe, if you're free... come rub my shoulders. I'm so sore from cleaning up the house... ( • ) ( • )ԅ( ̅⌣ ̅ԅ) $4",
+  "Indoor_Day_2": "Why are you staring at me like that?$4#$b#Mmh... if you're free, come rub my shoulders.$3#$b#All this cleaning made me sore.$4",
 
-  "Indoor_Day_3": "Are you heading to the mines today, @? $3#$b#Please, be careful down there... I don't want you coming home hurt. Who's going to hold me tight tonight then? aughHHHHhh~ $2",
-  
-  "Indoor_Day_4": "Come here for a second, @... No real reason, I just wanted your body closer to mine... Mmmhh..~ $4",
+  "Indoor_Day_3": "Heading to the mines today, @?$2#$b#Be careful down there.$0#$b#Don't come home hurt. Who's gonna hold me tight tonight?$4",
+
+  "Indoor_Day_4": "Come here for a second, @.$4#$b#No reason. Just wanted you closer.$3",
+
+  "Indoor_Day_5": "Mmmh, it's so quiet in here today...$1#$b#Almost boring.$0#$b#Hey, @... come keep me company. Or at least let me watch you work.$3",
   
   "Indoor_Night_0": "Had a long day on the farm, @? Come sit down with me... $0#$b#You don't have to say a word. Just lay your head on my chest and let me play with your hair... $4",
   
@@ -568,61 +586,103 @@
   
   "Outdoor_2": "Careful out here in the sun, @. I don't want you completely overworking yourself... $1#$b#Who's going to satisfy your binal wife tonight if you're too exhausted to move? $4",
   
-  "Outdoor_3": "This peaceful place still doesn't feel real to me some days, @... $0#$b#Especially when I think about how chaotic my nights used to be when men fought over my time in the city... $3",
-  
-  "Outdoor_4": "Come take a break and sit with me, @. The farm isn't going anywhere... $1#$b#Besides, Mr. Lewis has been walking past our gate three times already. Let's give him a real show... $4",
-  
-  "OneKid_0": "I never pictured a girl like me becoming someone's mom, @... $2#$b#It's completely terrifying, but... looking at this baby actually makes me want to be a good girl for once. $0",
-  
-  "OneKid_1": "Look at our boy, @... he's already flexing his little arms just like you do. $1#$b#I just hope he learns how to respect women, unlike those wild, predatory beasts who used to tear me apart back in the city clubs... Hehe~ $4",
-  
-  "OneKid_2": "Waking up next to a sweet daughter and a hardworking farmer like you feels so surreal, @... $0#$b#A corrupted, broken girl like me never thought she'd deserve a peaceful family life instead of getting used on a cold mattress every single night. $4",
-  
-  "OneKid_3": "Seeing our little princess smile makes me realize how far I've come, @... $4#$b#My past was a toxic, crowded mess, but settling down and giving my body to a real man like you made every single scar worth it. $4",
-  
-  "TwoKids_0": "A boy and a girl... our hands are officially full now, @! $1#$b#The house is a beautiful mess, but seeing you take care of them makes this naughty wife of yours want to bend over right here on the kitchen floor~ Hehe... $4",
-  
-  "TwoKids_1": "The house is constantly filled with their screams and laughter these days, @... $0#$b#I don't mind it at all. It's much better than the dirty, breathless moans I used to make while getting double-teamed in those private VIP lounges... $3",
-  
-  "TwoKids_2": "I never pictured myself trapped on a quiet farm with a son and a daughter, @... $0#$b#Honestly, I thought I'd spend my whole life getting shared by wealthy strangers. Look how deeply you've ruined my old self... $4",
-  
-  "TwoKids_3": "They're growing up so fast, thinking their mom is just a sweet housewife, @... $1#$b#Let's keep it that way. They never need to find out about the explicit, hardcore videos their slutty mom still keeps hidden on her phone... $4",
+  "Outdoor_3": "I got a little bored earlier...$1#$b#So I flashed the next guy who walked past the fence.$4#$b#He looked so shocked. It was hilarious.$3",
 
-  "Good_0": "Mmmhh... I still can't believe a plain farmer like you managed to put a ring on an expensive model like me... You're quite the lucky one, honey... *giggle*$1",
+  "Outdoor_4": "Ugh, I'm so bored inside.$2#$b#Think I'll just hang out here for a while.$0#$b#Maybe someone walks by looking for company.$4",
+  
+  "OneKid_0": "Never pictured myself as someone's mom, @...$2#$b#Terrifying, honestly.$0#$b#But looking at this little one... makes me want to try being good for once.$4",
 
-  "Good_1": "You know, @... my body gets so many expensive offers every single day, but waking up next to you is the only thing I look forward to...$1",
-  "Good_2": "Are you enjoying the married life with me so far, sweetie?~$1#$b#I hope my tight outfits and late-night... services... are keeping you fully satisfied...$1",
-  "Good_3": "My, my... you look incredibly handsome this morning, honey...$1#$b#Careful now, if you keep looking at my chest like that, you might forget to do your farm work today...$1",
-  "Good_4": "I noticed the subscriber count on my OnlyFarms hit a new record today! I'm in such a fantastic mood, @! Let me know if you want a special reward tonight...$4",
-  "Good_5": "Mmmhh... you smell like fresh dirt and pure masculinity today, honey... It's making my body feel a little too sensitive... $1",
-  "Good_6": "Don't worry about the rumors in town, babe. Even if I'm out making gold with other men, you're still the only husband who gets to own this premium body for free...$1",
-  "Good_7": "Did you just drop off a massive chest of gold in our house, @? That is the quickest way to make your favorite girl feel extremely loved...$4",
-  "Good_8": "Let's keep things sweet and smooth between us, honey. As long as you keep spoiling me with skin care and luxury gifts, I'll be your perfect, obedient wife...$0",
-  "Good_9": "Mmmhh... I had a very generous premium client at the Saloon last night, @...$1#$b#Here is a little gold bar from my earnings for our farm budget, honey. Consider it a reward from your favorite girl...$4%item id (O)336 1",
+  "OneKid_1": "Look at %kid1, @.$1#$b#Already flexing his little arms like you do.$4#$b#Just hope he learns to respect women... unlike the beasts I used to know.$3#$b#Hehe~$1",
 
-  "Neutral_0": "Mmmhh... just an ordinary day, huh? Hopefully, your farm budget isn't as boring as the weather today, honey...$1",
-  "Neutral_1": "Nothing exciting happening today, @. But as long as my skincare budget is secure, I won't complain...$0",
-  "Neutral_2": "Such a quiet day around the house...$3#$e#It actually gives me plenty of time to plan my next premium outfit for OnlyFarms...*giggle*$1",
-  "Neutral_3": "Nothing much to report on my end either, babe. Just counting the gold from my online subscribers...$1",
-  "Neutral_4": "Same old, same old, @. I hope you're working hard in the fields today, my wardrobe needs a luxury upgrade...$3",
-  "Neutral_5": "Not every day brings a massive profit, honey. This slow day is fine, though, as long as it's temporary...$0",
-  "Neutral_6": "Totally uneventful today. I guess my body gets a short break from all those tiring photoshoot sessions...$1",
-  "Neutral_7": "Just another plain day on the farm. Go hit the rocks in the mine, @, standing around won't bring us any gold...$3",
-  "Neutral_8": "Nothing special today, honey. Why don't you go buy me some expensive wine from Gus to cheer me up? $1",
-  "Neutral_9": "An ordinary, peaceful day... Mmmhh, I suppose I can appreciate a calm morning before my busy night schedule...$0",
-  "Bad_0": "Had a rough day in the mines, @? Oh well...$3#$b#Don't expect me to comfort you in bed tonight. My premium services are strictly for successful men...$3",
-  "Bad_1": "You look completely exhausted, @...$3#$e#Go take a seat in the corner. You're honestly ruining the high-end vibe of my room right now...$3",
-  "Bad_2": "A bad day, huh? Trust me, honey, your low energy is starting to reflect on our farm's poor income...$3",
-  "Bad_3": "Something is clearly bothering you, @...$3#$e#But I won't push. I have better things to do, like checking my subscriber list anyway...$3",
-  "Bad_4": "Ugh, today sucked for you? Please, spare me the details...$3#$b#If you're just going to sit there looking miserable and broke, do it somewhere away from me...$3",
-  "Bad_5": "You don't have to pretend you're fine, @. Your face looks just as disappointing as your 5-minute performance in bed...$3",
-  "Bad_6": "I can tell something is totally off with you today...$3#$e#Whatever it is, deal with it quickly. I don't entertain a moody, unproductive husband...$3",
-  "Bad_7": "A long, tiring day, I get it...$3#$b#Just stay on your side of the bed tonight, @. I'm not in the mood for any clumsy attempts...$3",
-  "Bad_8": "I absolutely hate seeing you look this pathetic.$3#$e#Whether you want to talk or not, your negative energy is completely draining my mood...$3",
-  "Bad_9": "Not every day can be a winning day on the farm...$3#$b#But if tomorrow's profit is just as low as today, I might have to spend more nights checkin-in at the Saloon...$1",
-  "spring_1_married": "Mmmhh... the first day of spring is already here, honey...$1#$e#Time flies so fast when your husband is busy managing my high-earning business lendir...*giggle*$1",
-  "spring_8_married": "The Egg Festival is taking place today, @...$1#$b#Let's go watch those townsfolk take a silly egg hunt way too seriously while I secretly scout for rich clients...$1",
-  "spring_23_married": "The Flower Dance is tomorrow, sweetie...$1#$e#I guess my binal dance moves are legally yours now. Though exceptions always apply if someone offers a mountain of gold...$4",
+  "OneKid_2": "Waking up next to %kid2 and a hardworking farmer like you... feels surreal.$0#$b#A broken girl like me never thought she'd deserve a quiet life.$2#$b#...I'm glad I was wrong.$4",
+
+  "OneKid_3": "Seeing %kid2 smile makes me realize how far I've come.$4#$b#My past was a crowded mess.$0#$b#But settling down with a real man like you made it all worth it.$4",
+
+  "OneKid_4": "I used to think I wasn't cut out for this...$2#$b#Changing diapers, waking up early, all that.$0#$b#But seeing %kid1 reach for me like I'm the whole world?$4#$b#Makes me want to be better. For them. For you.$1",
+  
+  "TwoKids_0": "A boy and a girl... our hands are officially full, @!$1#$b#The house is a beautiful mess.$4#$b#But watching you with them makes this naughty wife wanna bend over right here on the kitchen floor...$3#$b#Hehe~$4",
+
+  "TwoKids_1": "The house is nothing but screams and laughter these days.$0#$b#I don't mind it.$1#$b#Honestly, it beats the loud, messy nights I used to know.$3#$b#This is way better.$4",
+
+  "TwoKids_2": "Never pictured myself stuck on a quiet farm with a son and a daughter.$0#$b#Thought I'd spend my whole life being shared around.$2#$b#Look how thoroughly you've ruined my old self...$4#$b#And I love it.$1",
+
+  "TwoKids_3": "They're growing up so fast, thinking their mom is just a sweet housewife.$1#$b#Let's keep it that way.$0#$b#They never need to find out about the... *other* videos their mom still keeps on her phone.$4#$b#Hehe~$3",
+
+  "TwoKids_4": "Sometimes I look at %kid1 and %kid2 and wonder how I got this lucky.$2#$b#A girl like me... with a family this sweet.$4#$b#Guess I got something right after all.$1",
+
+  "NoBed_0": "Morning, @...$2#$b#Or should I say, morning from the floor.$5#$b#What happened to our bed?$2#$b#Care to explain, or do I have to be grumpy all day?$a",
+
+  "NoBed_1": "My back is killing me, @.$2#$b#Spent the whole night on the floor like a stray cat.$5#$b#You better make this up to me tonight. Massage. Dinner. Everything.$3",
+
+  "NoBed_2": "Did something happen to our bed...?$2#$b#I'm sore in places I shouldn't be.$0#$b#...And not in the fun way.$5#$b#Fix it, or I'm sleeping at the Saloon tomorrow.$3",
+
+  "NoBed_3": "Ugh... worst sleep of my life, @.$2#$b#My back's killing me.$5#$b#Guess I'll just sleep at my boyfriend's place tonight.$3#$b#He's got a much softer bed... and warmer company.$4",
+
+  "Good_0": "Mmmhh... still can't believe a plain farmer like you put a ring on a girl like me.$1#$b#Guess I'm the lucky one, huh?$4",
+
+  "Good_1": "My body gets plenty of offers every day, @...$3#$b#But waking up next to you is the only one I actually look forward to.$4",
+
+  "Good_2": "Enjoying married life so far, sweetie?$1#$b#Hope my tight outfits and late-night... services... are keeping you satisfied.$4",
+
+  "Good_3": "My, my... you look handsome this morning, honey.$1#$b#Careful staring at my chest like that. You'll forget to do your farm work.$4",
+
+  "Good_4": "My OnlyFarms just hit a new record today!$1#$b#I'm in such a good mood, @. Ask me for a special reward tonight.$4",
+
+  "Good_5": "Mmmhh... you smell like fresh dirt and pure masculinity today, honey.$4#$b#It's making my body feel a little too sensitive...$3",
+
+  "Good_6": "Don't worry about the rumors in town, babe.$1#$b#Even if I'm out making gold with other men, you're still the only husband who owns this body for free.$3",
+
+  "Good_7": "Did you just drop a massive chest of gold in our house, @?$1#$b#That's the quickest way to make your wife feel loved.$4",
+
+  "Good_8": "Let's keep things sweet and smooth, honey.$1#$b#Keep spoiling me with skincare and luxury gifts, and I'll be your perfect, obedient wife.$4",
+
+  "Good_9": "Mmmhh... had a very generous client at the Saloon last night, @...$1#$b#Here's a little gold bar from my earnings for the farm budget.$4#$b#Consider it a reward from your favorite girl...%item object 336 1 %%",
+
+  "Neutral_0": "Mmmhh... just an ordinary day, huh?$1#$b#Hopefully your farm budget isn't as boring as the weather today, honey.$0",
+
+  "Neutral_1": "Nothing exciting today, @.$0#$b#But as long as my skincare budget is secure, I won't complain.$1",
+
+  "Neutral_2": "Such a quiet day around the house...$1#$e#Gives me plenty of time to plan my next premium outfit for OnlyFarms... *giggle*$3",
+
+  "Neutral_3": "Nothing much to report on my end either, babe.$0#$b#Just counting the gold from my online subscribers.$1",
+
+  "Neutral_4": "Same old, same old, @.$0#$b#Hope you're working hard in the fields today. My wardrobe needs a luxury upgrade.$3",
+
+  "Neutral_5": "Not every day brings massive profit, honey.$0#$b#This slow day is fine... as long as it's temporary.$1",
+
+  "Neutral_6": "Totally uneventful today.$1#$b#Guess my body gets a short break from all those photoshoot sessions.$3",
+
+  "Neutral_7": "Just another plain day on the farm.$0#$b#Go hit the rocks in the mine, @. Standing around won't bring us gold.$1",
+
+  "Neutral_8": "Nothing special today, honey.$1#$b#Why don't you go buy me some expensive wine from Gus to cheer me up?$3",
+
+  "Neutral_9": "An ordinary, peaceful day...$0#$b#Mmmhh, I suppose I can appreciate a calm morning before my busy night schedule.$1",
+  
+  "Bad_0": "Had a rough day in the mines, @?$2#$b#Don't expect me to comfort you tonight.$3#$b#My premium services are for successful men...$4#$b#...Kidding. Come here, let me hold you.$1",
+
+  "Bad_1": "You look completely exhausted, @...$2#$e#Go sit in the corner. You're ruining the high-end vibe of my room.$3#$b#...Fine, come sit on the bed instead. Just don't drool on my pillows.$1",
+
+  "Bad_2": "A bad day, huh?$2#$b#Your low energy is starting to reflect on our farm's income, honey.$3#$b#Cheer up. I don't like seeing my man look this broke.$1",
+
+  "Bad_3": "Something's bothering you, @...$2#$e#I won't push.$0#$b#But I have better things to do than watch you sulk... like checking my subscriber list.$3",
+
+  "Bad_4": "Ugh, today sucked for you?$2#$b#Spare me the details.$3#$b#If you're gonna sit there looking miserable, at least do it somewhere I can't see.$4",
+
+  "Bad_5": "You don't have to pretend you're fine, @.$2#$b#Your face looks as disappointed as your 5-minute performance in bed.$3#$b#...That was a joke. Mostly.$4",
+
+  "Bad_6": "I can tell something's off with you today...$2#$e#Deal with it quickly, okay?$3#$b#I don't entertain a moody husband.$1",
+
+  "Bad_7": "A long, tiring day, I get it...$2#$b#Just stay on your side of the bed tonight.$3#$b#I'm not in the mood for any clumsy attempts... unless you're begging.$4",
+
+  "Bad_8": "I hate seeing you look this pathetic.$3#$e#Whether you want to talk or not, your mood is draining mine.$2#$b#...Come here. Let me at least fix your hair.$1",
+
+  "Bad_9": "Not every day can be a winning day on the farm...$2#$b#But if tomorrow's profit is just as low, I might have to spend more nights checking in at the Saloon.$4#$b#So work hard, okay?$1",
+
+   "divorced": "Oh, we're done?$1#$b#Fine by me, sweetheart.$0#$b#Go cry to your crops. I've got plenty of other men waiting to spoil me.$4",
+
+  "spring_1_married": "Time flies when I'm busy being spoiled by you.$4#$b#Just make sure you keep up this season too, hubby.$3",
+  "spring_12_married": "Egg Festival tomorrow?$1#$b#I'm just worried about my heels in that grass.$0#$b#Still, guys get bored after the hunt and wander into the saloon with cash.$4#$b#Easy money.$3#$b#Don't lose to Abigail again, @.$1",
+  "spring_23_married": "Flower Dance tomorrow, hon?$1#$b#I already picked something a bit... revealing.$4#$b#Don't get jealous if the men stare.$3#$b#Just remember who gets to take it off at the end of the night.$4",
   "summer_1_married": "Summer is finally here, @. I hope you're ready to hear me complain about the sticky heat ruining my makeup every single day...$1",
   "summer_8_married": "It feels like just yesterday I moved into this farmhouse...$1#$e#Our partnership has been quite profitable so far, honey. Keep up the good work...$0",
   "summer_15_married": "What a perfect, sunny day for a lazy break, @...$1#$b#Come find some shade with me, but remember to bring a cold, expensive drink for your favorite girl...$1",
@@ -633,9 +693,9 @@
   "winter_1_married": "Winter is officially here, babe. Which means I'm stealing all the warm blankets tonight, deal with it...*giggle*$1",
   "winter_7_married": "The Festival of Ice is happening today, @...$3#$e#Go ahead and stand in the freezing cold, honey. I'll be cheering for you from inside Gus's warm, cozy bar...$1",
   "winter_28_married": "The absolute last day of the entire year, @...$1#$b#Whatever scandalous things come next year, I'm glad I have a reliable manager like you to share the gold with...$4",
-  "patio_Maisarah": "The weather feels so fresh out here on the patio...$1#$e#Come sit close to me for a while, @, and appreciate how stunning your wife looks today...$1",
+  "patio_Maisarah": "Oh, honey! Perfect timing.$1#$b#Just setting up for today's OnlyFarms shoot in the garden.$4#$b#You don't mind being my cameraman, right?$3#$b#Try not to get too distracted.$4",
   "spouseRoom_Maisarah": "Mmmhh... I still can't believe this custom room is officially mine...$1#$b#It feels less like hiding my modeling business and more like... a cozy home for a premium girl...$0",
-  "funLeave_Maisarah": "Heading out to town for a bit, @... I have a rather... private business meeting to attend to.$1#$b#Be a good boy and take care of the house, honey. Don't think too much about where my big assets are going to spend the night... *giggle*$1",
+  "funLeave_Maisarah": "Going out to stretch my legs, babe.$1#$b#Keep those strong hands busy on the farm, okay?$4#$e#I'll give you a proper reward when I'm home.$3",
   "funReturn_Maisarah": "I'm finally back in the house...$1#$b#Did you miss your favorite slut, honey?~$1",
 
   // =====================================================================

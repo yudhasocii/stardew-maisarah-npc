@@ -165,6 +165,20 @@
                   "bottom": true,
                   "scale": 1
                }
+            },
+            "Maisarah_Farm": {
+               "packName": "yudhasocii.MaisarahNPC",
+               "copyFrom": "Maisarah",
+               "portrait": {
+                  "texturePath": "Portraits/Maisarah_Farm",
+                  "xOffset": -850,
+                  "yOffset": -932,
+                  "h": 1000,
+                  "w": 1000,
+                  "right": false,
+                  "bottom": true,
+                  "scale": 1
+               }
             }
          }
       }
