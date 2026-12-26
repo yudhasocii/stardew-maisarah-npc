@@ -40,12 +40,6 @@
   "WinterStar_GiveGift_After_Spouse": "So, was I a good gift-giver this year, hubby?$1#$b#Open it. I want to see your face.$4#$b#And maybe your gratitude later.$3",
   "WinterStar_GiveGift_After": "You opened it!$1#$b#What do you think?$0#$b#I'm pretty good at this secret gift thing, huh?$4",
   "WinterStar_ReceiveGift": "Oh, for me?$1#$b#You didn't have to, @.$0#$b#...But I'm glad you did.$4#$b#Come here, let me say thank you properly.$3",
-  "MaisarahRoom.1": "A photo of Mai with her parents. She looks younger here, same confident smile though.$0",
-  "MaisarahRoom.2": "A fashion magazine. The cover model's pose looks eerily similar to one of Mai's go-to poses.$0",
-  "MaisarahRoom.3": "A bottle of iridium-grade wine. Only the expensive stuff makes it onto her shelf.$0",
-  "MaisarahRoom.4": "A stack of receipts and gift notes from various admirers around town.$0",
-  "MaisarahRoom.5": "A small jar of black earrings and a spare choker, neatly organized.$0",
-  "MaisarahRoom.6": "There's a faint scent of perfume and skincare products lingering in the air.$0",
   // =====================================================================
   // MAISARAH MAIL
   // =====================================================================
@@ -114,10 +108,14 @@
   "fair.Maisarah_y2": "That strongman, Goliath, is putting on a show again.$3#$b#You know, I've been watching him for a while now.$4#$b#It makes me wonder...$1#$b#Do you think you could beat him, @?$4#$b#I'd love to see you try.$3",
   "fair.Maisarah_spouse": "Hubby, I can't stop looking at that guy at the strength booth.$4#$b#He looks... powerful.$3#$b#Say... do you think he'd make a good personal trainer for me at the gym?$4#$e#I feel like I'd get a really good workout... stretching with him.$3",
   "fair.Maisarah_spouse_y2": "Hubby, look! It's my personal trainer!$4#$b#He's demonstrating the hammer swing again.$3#$b#You know, our gym sessions have been so... intense lately.$4#$b#He really knows how to push my limits until I'm completely breathless.$4#$b#I'm so glad you approved of him.$3",
-  "spiritseve.Maisarah": "Oh my god, I finally found you.$2#$b#That maze was a nightmare.$0#$b#I swear, every monster in there wanted a piece of me. I feel like I've been groped by a thousand slimes.$1#$b#My legs are so tired...$4#$b#Hey, what do you think about hiding inside this weird house with legs?$3#$b#Just the two of us. It looks... private.$4",
-  "spiritseve.Maisarah_y2": "I'm so done with this maze.$2#$b#Why is it that all the monsters in here are always chasing after me?$5#$b#I swear to Yoba, one of those zombies—or maybe the Shadow Brute—actually stole my panties!$5#$b#Are they even real monsters?!$4#$b#Now I'm walking around with nothing under my skirt...$3#$b#Hey, let's hide in this weird house. I need a minute to... recover.$4",
-  "spiritseve.Maisarah_spouse": "Hubby! Thank goodness you're here.$2#$b#This maze is driving me crazy.$1#$b#Those Shadow Brutes keep looking at me like I'm a piece of meat.$4#$b#I'm exhausted, my feet hurt, and my dress feels way too tight right now.$3#$b#Let's hide inside this weird house with legs.$4#$b#I need you to help me... take my mind off things.$4",
-  "spiritseve.Maisarah_spouse_y2": "Hubby... please, just hold me for a second.$2#$b#I... something happened in the maze.$5#$b#I was trying to find my way out, and then the tentacles... and the mummies... there were so many of them.$2#$b#I tried to fight them, I swear I did. But they just held me down and took turns.$2#$b#I feel so dirty...$2#$b#What a shame you missed the show, huh?$5#$b#You really are a crazy husband.$1",
+  "spiritseve.Maisarah": "This festival's pretty spooky, huh?$1#$b#Kinda makes me need some... warmth.$4#$e#Hey, could you grab me some of that pumpkin soup?$3",
+  "spiritseve.Maisarah_y2": "Oh! Hey, I wasn't hiding—just looking at Pierre's stuff.$1#$b#I swear, these little trinkets are... interesting.$1#$e#Besides, it's warmer back here than out there.$4#$b#You know, with the wind and all...$3",
+  "spiritseve.Maisarah_spouse": "Hubby, this festival's pretty spooky, huh?$1#$b#Kinda makes me need some... warmth.$4#$e#Hey, could you grab me some of that pumpkin soup?$3#$b#Or... maybe you can warm me up yourself later.$4",
+  "spiritseve.Maisarah_spouse_y2": "@!$6#$b#I—uh, we were just... checking Pierre's inventory!$6#$b#Yeah, that's it. Just inventory stuff.$4#$e#He was showing me where he keeps the... 'special' goods.$3#$b#Wait—why are you looking at me like that?$4",
+  "spiritseve.Maisarah_sve": "Oh my god, I finally found you.$2#$b#That maze was a nightmare.$0#$b#I swear, every monster in there wanted a piece of me. I feel like I've been groped by a thousand slimes.$1#$b#My legs are so tired...$4#$b#Hey, what do you think about hiding inside this weird house with legs?$3#$b#Just the two of us. It looks... private.$4",
+  "spiritseve.Maisarah_y2_sve": "I'm so done with this maze.$2#$b#Why is it that all the monsters in here are always chasing after me?$5#$b#I swear to Yoba, one of those zombies—or maybe the Shadow Brute—actually stole my panties!$5#$b#Are they even real monsters?!$4#$b#Now I'm walking around with nothing under my skirt...$3#$b#Hey, let's hide in this weird house. I need a minute to... recover.$4",
+  "spiritseve.Maisarah_spouse_sve": "Hubby! Thank goodness you're here.$2#$b#This maze is driving me crazy.$1#$b#Those Shadow Brutes keep looking at me like I'm a piece of meat.$4#$b#I'm exhausted, my feet hurt, and my dress feels way too tight right now.$3#$b#Let's hide inside this weird house with legs.$4#$b#I need you to help me... take my mind off things.$4",
+  "spiritseve.Maisarah_spouse_y2_sve": "Hubby... please, just hold me for a second.$2#$b#I... something happened in the maze.$5#$b#I was trying to find my way out, and then the tentacles... and the mummies... there were so many of them.$2#$b#I tried to fight them, I swear I did. But they just held me down and took turns.$2#$b#I feel so dirty...$2#$b#What a shame you missed the show, huh?$5#$b#You really are a crazy husband.$1",
   "icefestival.Maisarah": "It's so cold I can barely feel my fingers.$2#$b#I don't know how you and Willy can stand fishing in this weather.$1#$b#Look at all these ice sculptures. They're beautiful, but I'd rather be somewhere warm.$0#$e#Hey, did you see the Traveling Merchant's igloo? I'm going to go peek inside.$4",
   "icefestival.Maisarah_y2": "Another year, another ice fishing contest.$1#$b#I saw Elliott shivering by the lake earlier. He looked so miserable, it was kind of cute.$3#$b#How about we ditch the contest and go inside this igloo behind us? It's empty, and I think it would be a lot warmer than standing out here all day.$4#$b#What do you say, @?$3",
   "icefestival.Maisarah_spouse": "Hubby, you're not seriously going to stand out here and fish all day, are you?$1#$b#My lips are freezing.$4#$b#And my dress feels way too thin right now.$3#$b#Let's ditch the contest and go find somewhere private.$4#$b#The igloo looks empty...$4",
@@ -160,6 +158,11 @@
   // LOCATION-SPECIFIC DIALOGUE
   // =====================================================================
 
+  "MaisarahRoom.1": "*A worn black casting couch. The cushions are soft, but the stains tell a story you'd rather not ask about.*",
+  "MaisarahRoom.2": "*A camera on a tripod, lens pointed straight at the couch. The red recording light is still on.*",
+  "MaisarahRoom.3": "*A drawer packed full of toys. Vibrators, plugs, ropes... Mai's collection is well-organized.*",
+  "MaisarahRoom.4": "*A PC setup with a ring light and a webcam. The stream is on, but the chat's moving too fast to read.*",
+  "MaisarahRoom.5": "*A small fireplace. The warmth fills the room, making it feel almost cozy.*",
   "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $1#$b#My skin feels so sticky and warm.$4#$e#Can you be a darling and help me with this tanning lotions?$3#$b#I can't quite reach my back, and I refuse to go home like a lobster.$1",
   "sched_aerobics.000": "Okay ladies, let's go— squats, ten more!$h#$b#Come on, feel that burn~ my ass is already screaming but we're not stopping!$1#$b#Alright, now shake it out— like this!$6#$e#Mmh, gotta keep this body tight somehow, right? *giggles*$4",
   "sched_aerobics.001": "Hh— keep going, don't stop!$1#$b#My legs are burning, but I'm not giving up!$1#$b#Come on, @, join us!$4#$e#Or just stand there and watch me sweat.$3",
@@ -491,11 +494,11 @@
   "gift.neutral.4": "Thank you. It's simple, but it's the thought that counts, right? $1#$b#See you around the town. $1",
   "gift.neutral.5": "Oh, thank you. That's very polite of you. $1#$b#Make sure you don't overwork yourself today. $1",
 
-  "gift.disliked.1": "...Really? This? $2#$b#Ugh, you clearly don't know how to treat a high-end girl properly, do you? $0",
-  "gift.disliked.2": "Ugh... what a boring choice, @. This doesn't suit a girl like me at all. $3#You are going to have to work much harder if you want to keep my attention... $5",
-  "gift.disliked.3": "Are you being serious right now, handsome? This is rather disappointing... $3#You better find something much better next time to make up for this... $4",
-  "gift.disliked.4": "Oh... I see. You don't have very sophisticated taste, do you? $3#Don't just give ordinary things to a pretty girl and expect her to be thrilled... try harder next time... $5",
-  "gift.disliked.5": "Mmm... no, this won't do at all. What a cheap little piece... $3#You owe me a serious explanation tonight... let's see how you plan to fix this attitude... $4",
+  "gift.disliked.1": "...Really? This?#$b#Ugh, you clearly don't know how to treat a high-end girl properly, do you?",
+  "gift.disliked.2": "Ugh... nice try, @. But no, thanks.$5#$b#You are going to have to work much harder if you want to keep my attention...",
+  "gift.disliked.3": "Are you being serious right now, handsome? This is rather disappointing...#You better find something much better next time to make up for this...",
+  "gift.disliked.4": "Oh... I see. You don't have very sophisticated taste, do you?#Don't just give ordinary things to a pretty girl and expect her to be thrilled... try harder next time...",
+  "gift.disliked.5": "Mmm... no, this won't do at all. What a cheap little piece...#You owe me a serious explanation tonight... let's see how you plan to fix this attitude...",
 
   "gift.hated.1": "@. No. Absolutely not. $5#Get that piece of trash out of my face before I get genuinely angry... $5",
   "gift.hated.2": "Are you trying to insult me, @? This is completely pathetic. $5#Get out of my sight... I have much better things to do with my time... $5",
@@ -694,7 +697,7 @@
   "winter_7_married": "The Festival of Ice is happening today, @...$3#$e#Go ahead and stand in the freezing cold, honey. I'll be cheering for you from inside Gus's warm, cozy bar...$1",
   "winter_28_married": "The absolute last day of the entire year, @...$1#$b#Whatever scandalous things come next year, I'm glad I have a reliable manager like you to share the gold with...$4",
   "patio_Maisarah": "Oh, honey! Perfect timing.$1#$b#Just setting up for today's OnlyFarms shoot in the garden.$4#$b#You don't mind being my cameraman, right?$3#$b#Try not to get too distracted.$4",
-  "spouseRoom_Maisarah": "Mmmhh... I still can't believe this custom room is officially mine...$1#$b#It feels less like hiding my modeling business and more like... a cozy home for a premium girl...$0",
+  "spouseRoom_Maisarah": "Hey there, hubby^Hey there, wifey.$1#$b#Just getting ready in here... don't mind me.$0#$b#I'm about to film a little something for OnlyFarms.$4#$b#Unless you wanna be my cameraman?$4#$b#How do I look?$3#$b#Sexy enough?$4#$b#And this outfit—too much, or just right?$4#$b#Are my nipples looking good yet?$3",
   "funLeave_Maisarah": "Going out to stretch my legs, babe.$1#$b#Keep those strong hands busy on the farm, okay?$4#$e#I'll give you a proper reward when I'm home.$3",
   "funReturn_Maisarah": "I'm finally back in the house...$1#$b#Did you miss your favorite slut, honey?~$1",
 

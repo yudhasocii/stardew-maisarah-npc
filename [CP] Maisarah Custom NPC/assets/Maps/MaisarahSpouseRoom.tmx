@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="7" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="11" nextobjectid="22">
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="7" height="10" tilewidth="16" tileheight="16" infinite="0" nextlayerid="13" nextobjectid="22">
  <tileset firstgid="1" name="indoor" tilewidth="16" tileheight="16" tilecount="2176" columns="32">
   <image source="townInterior.png" width="512" height="1088"/>
   <tile id="308">
@@ -356,43 +356,58 @@
  </tileset>
  <tileset firstgid="4152" source="../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
  <tileset firstgid="6328" source="../../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
+ <tileset firstgid="8504" source="Paths.tsx"/>
  <layer id="1" name="Back" width="7" height="10">
   <data encoding="csv">
-4417,4417,4417,4417,4417,4417,1,
-4417,4417,4417,4417,4417,4417,61,
-4417,4417,4417,4417,4417,4417,118,
-27,4417,4417,4417,4417,4417,1219,
-169,169,169,169,169,169,169,
-169,5693,5693,5693,169,169,169,
-169,5693,5693,5693,169,169,169,
-169,5693,5693,5693,169,169,1161,
-169,169,169,169,169,169,1161,
-4162,0,0,0,0,0,0
+4417,4417,4417,4417,4417,4417,0,
+4417,4417,4417,4417,4417,4417,0,
+4417,4417,4417,4417,4417,4417,0,
+27,4417,4417,4417,4417,4417,0,
+169,169,169,169,169,169,0,
+169,5693,5693,5693,169,169,0,
+169,5693,5693,5693,169,169,0,
+169,5693,5693,5693,169,169,0,
+169,169,169,169,169,169,0,
+0,0,0,0,0,0,0
 </data>
  </layer>
  <layer id="2" name="Buildings" width="7" height="10">
   <data encoding="csv">
-7321,0,0,0,4818,4819,69,
-6540,0,0,4943,4850,4851,69,
-0,7582,0,0,4882,4883,69,
-4704,557,558,559,4914,4915,69,
-4736,589,590,591,4946,4947,69,
-0,0,0,0,0,6740,69,
-0,0,0,0,7010,6772,69,
-0,0,0,0,7042,6804,69,
-0,0,0,0,0,0,168,
-1,1,1,1,1,1,1
+7321,0,0,0,4818,4819,0,
+6540,0,0,4943,4850,4851,0,
+0,7582,0,0,4882,4883,0,
+4704,557,558,559,4914,4915,0,
+4736,589,590,591,4946,4947,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,6772,0,
+0,0,6325,0,7042,6804,0,
+0,0,0,0,0,5669,0,
+0,0,0,0,0,0,0
+</data>
+ </layer>
+ <layer id="11" name="Paths" width="7" height="10">
+  <data encoding="csv">
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,
+0,0,8511,0,0,0,0,
+0,0,0,0,0,0,0
 </data>
  </layer>
  <layer id="3" name="Front" width="7" height="10">
   <data encoding="csv">
-0,4417,0,0,0,0,4417,
-0,4417,244,245,0,0,4417,
-5053,4417,276,277,0,0,4417,
-810,0,0,0,0,0,4417,
+0,4417,0,0,0,0,0,
+0,4417,244,245,0,0,0,
+5053,4417,276,277,0,0,0,
+810,0,0,0,0,0,0,
 0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,
-0,0,0,0,0,0,0,
+0,0,5540,0,3091,0,0,
 0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,
 0,0,0,0,0,0,0
@@ -400,51 +415,47 @@
  </layer>
  <layer id="5" name="AlwaysFront" width="7" height="10">
   <data encoding="csv">
-0,0,0,0,0,0,4216,
-0,0,0,0,0,0,4216,
-0,0,0,0,0,0,4216,
-0,0,0,0,0,0,4216,
-0,0,0,0,0,0,4216,
-0,0,0,0,0,0,4216,
-0,0,0,0,0,0,4216,
-0,0,0,0,0,4483,4216,
-0,0,0,0,0,4515,4216,
-4162,4162,4162,4162,4162,4162,4346
+0,0,0,0,0,0,6396,
+0,0,0,0,0,0,6396,
+0,0,0,0,0,0,6396,
+0,0,0,0,0,0,6396,
+0,0,0,0,0,0,6396,
+0,0,0,0,0,0,6396,
+0,0,0,0,0,0,6396,
+0,0,0,0,0,4483,6396,
+6493,6493,6493,6493,6493,6493,6458,
+6328,6328,6328,6328,6328,6328,6328
 </data>
  </layer>
  <objectgroup id="6" name="Back" locked="1"/>
  <objectgroup id="7" name="Buildings">
-  <object id="12" name="TileData" x="64" y="48" width="16" height="16">
+  <object id="12" name="TileData" x="32" y="64" width="16" height="16">
    <properties>
     <property name="Action" value="Message &quot;MaisarahRoom.1&quot;"/>
    </properties>
   </object>
-  <object id="13" name="TileData" x="16" y="64" width="16" height="16">
+  <object id="13" name="TileData" x="32" y="112" width="16" height="16">
    <properties>
     <property name="Action" value="Message &quot;MaisarahRoom.2&quot;"/>
    </properties>
   </object>
-  <object id="14" name="TileData" x="80" y="80" width="16" height="16">
+  <object id="19" name="TileData" x="0" y="64" width="16" height="16">
    <properties>
     <property name="Action" value="Message &quot;MaisarahRoom.3&quot;"/>
    </properties>
   </object>
-  <object id="19" name="TileData" x="64" y="112" width="16" height="16">
+  <object id="20" name="TileData" x="80" y="96" width="16" height="16">
    <properties>
     <property name="Action" value="Message &quot;MaisarahRoom.4&quot;"/>
    </properties>
   </object>
-  <object id="20" name="TileData" x="80" y="112" width="16" height="16">
+  <object id="21" name="TileData" x="64" y="64" width="16" height="16">
    <properties>
     <property name="Action" value="Message &quot;MaisarahRoom.5&quot;"/>
    </properties>
   </object>
-  <object id="21" name="TileData" x="80" y="48" width="16" height="16">
-   <properties>
-    <property name="Action" value="Message &quot;MaisarahRoom.6&quot;"/>
-   </properties>
-  </object>
  </objectgroup>
+ <objectgroup id="12" name="Paths" visible="0"/>
  <objectgroup id="8" name="Front" locked="1"/>
  <objectgroup id="10" name="AlwaysFront" locked="1"/>
 </map>

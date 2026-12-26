@@ -89,6 +89,26 @@
          "Target": "Characters/LewisDoggy",
          "FromFile": "assets/Characters/{{TargetWithoutPath}}.png"
       },
+      {
+         "LogName": "Maisarah Sex Sprite Inject",
+         "Action": "EditImage",
+         "Target": "Characters/Maisarah_Spring, Characters/Maisarah_Summer, Characters/Maisarah_Fall, Characters/Maisarah_Winter, Characters/Maisarah_Beach, Characters/Maisarah_Work_Manor, Characters/Maisarah_Work_Saloon, Characters/Maisarah_Farm",
+         "FromFile": "assets/Characters/ScaleUp/Maisarah_Sex.png",
+         "FromArea": {"X": 0, "Y": 0, "Width": 256, "Height": 128},
+         "ToArea": {"X": 0, "Y": 1664, "Width": 256, "Height": 128},
+         "Update": "OnLocationChange",
+         "Priority": "Late"
+      },
+      {
+         "LogName": "Sebastian Sex Sprite Inject",
+         "Action": "EditImage",
+         "Target": "Characters/Sebastian, Characters/Sebastian_Winter",
+         "FromFile": "assets/Characters/Sebastian.png",
+         "Update": "OnLocationChange",
+         "Priority": "Late",
+         "FromArea": {"X": 0, "Y": 0, "Width": 64, "Height": 64},
+         "ToArea": {"X": 0, "Y": 480, "Width": 64, "Height": 64}
+      },
       // =====================================================================
       // FARMER SPRITE OVERRIDES
       // =====================================================================
@@ -283,6 +303,18 @@
          "Entries": {
             "Maisarah_Engaged": "{{i18n:Maisarah_Engaged}}"
          }
+      },
+      {
+      "LogName": "Maisarah Spouse Room Strings",
+		"Action": "EditData",
+		"Target": "strings/StringsFromMaps",
+		"Entries": {
+			"MaisarahRoom.1": "{{i18n:MaisarahRoom.1}}",
+			"MaisarahRoom.2": "{{i18n:MaisarahRoom.2}}",
+			"MaisarahRoom.3": "{{i18n:MaisarahRoom.3}}",
+			"MaisarahRoom.4": "{{i18n:MaisarahRoom.4}}",
+			"MaisarahRoom.5": "{{i18n:MaisarahRoom.5}}"
+		   }
       },
       {
          "LogName": "Maisarah Schedule Strings",

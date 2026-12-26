@@ -10,6 +10,7 @@
  <tileset firstgid="100" source="../../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
  <tileset firstgid="2276" source="mytiles.tsx"/>
  <tileset firstgid="2386" source="../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
+ <tileset firstgid="4562" source="Paths.tsx"/>
  <layer id="1" name="Back" width="4" height="4" visible="0">
   <data encoding="csv">
 0,0,0,0,
@@ -23,15 +24,15 @@
 0,0,0,3522,
 2336,2337,2338,3554,
 2346,2347,2348,3586,
-0,2700,0,0
+0,0,0,0
 </data>
  </layer>
  <layer id="3" name="Paths" width="4" height="4">
   <data encoding="csv">
 0,0,0,0,
 0,0,0,0,
-0,0,0,0,
-0,0,8,0
+0,4569,0,0,
+0,0,0,0
 </data>
  </layer>
  <layer id="4" name="Front" width="4" height="4">

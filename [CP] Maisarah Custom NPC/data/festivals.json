@@ -130,7 +130,7 @@
 			"Target": "Data/Festivals/summer11",
 			"TextOperations":
    			[
-				{
+				{ 
    				    "Operation": "Append",
    				    "Target": ["Entries", "Set-Up_additionalCharacters"],
    				    "Value": "Maisarah 32 7 down",
@@ -247,7 +247,9 @@
 		{	
 			"LogName": "Stardew Valley Fair",
 			"Action": "EditData",
-			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
+			"When": { 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false
+			},
 			"Target": "Data/Festivals/fall16",
 			"TextOperations":
 			[
@@ -300,20 +302,22 @@
 		{	
 			"LogName": "Spirit's Eve",
 			"Action": "EditData",
-			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
+			"When": { 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false
+			},
 			"Target": "Data/Festivals/fall27",
 			"TextOperations":
 			[
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 46 37 left",
+					"Value": "Maisarah 23 70 right",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 46 37 left",
+                    "Value": "Maisarah 25 49 left",
                     "Delimiter": "/"
                 }
 			]
@@ -321,7 +325,9 @@
 		{	
 			"LogName": "Spirit's Eve - SVE compat",
 			"Action": "EditData",
-			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": true},
+			"When": {
+				"HasMod": "FlashShifter.StardewValleyExpandedCP"
+			},
 			"Target": "Data/Festivals/fall27",
 			"TextOperations":
 			[
@@ -342,6 +348,9 @@
 		{	
 			"LogName": "Spirit's Eve - dialogue",
 			"Action": "EditData",
+			"When": { 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false
+			},
 			"Target": "Data/Festivals/fall27",
 			"Entries": { 
 				"Maisarah": "{{i18n:spiritseve.Maisarah}}", 
@@ -351,34 +360,50 @@
 			}
 		},
 		{	
+			"LogName": "Spirit's Eve - dialogue SVE",
+			"Action": "EditData",
+			"When": {
+				"HasMod": "FlashShifter.StardewValleyExpandedCP"
+			},
+			"Target": "Data/Festivals/fall27",
+			"Entries": { 
+				"Maisarah": "{{i18n:spiritseve.Maisarah_sve}}", 
+			  	"Maisarah_y2": "{{i18n:spiritseve.Maisarah_y2_sve}}",
+			  	"Maisarah_spouse": "{{i18n:spiritseve.Maisarah_spouse_sve}}", 
+			  	"Maisarah_spouse_y2": "{{i18n:spiritseve.Maisarah_spouse_y2_sve}}"
+			}
+		},
+		{	
 			"LogName": "Festival of Ice",
 			"Action": "EditData",
 			"Target": "Data/Festivals/winter8",
-			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
+			"When": { 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false
+			},
 			"TextOperations":
 			[
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 66 45 left",
+					"Value": "Maisarah 62 25 down",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Main-Event_additionalCharacters" ], 
-                    "Value": "Maisarah 60 33 right",
+                    "Value": "Maisarah 63 35 right",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 83 47 down",
+                    "Value": "Maisarah 82 33 down",
                     "Delimiter": "/"
                 },
                 {
                     "Operation": "Append",
                     "Target": [ "Entries", "Main-Event_additionalCharacters_y2" ], 
-                    "Value": "Maisarah 60 33 right",
+                    "Value": "Maisarah 63 34 right",
                     "Delimiter": "/"
                 }
 			]
@@ -431,19 +456,21 @@
 			"LogName": "Feast of the Winter Star",
 			"Action": "EditData",
 			"Target": "Data/Festivals/winter25",
-			"When": { "HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false},
+			"When": { 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false
+			},
 			"TextOperations":
 			[
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 32 57 down",
+					"Value": "Maisarah 26 68 left",
 					"Delimiter": "/"
 				},
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "Set-Up_additionalCharacters_y2" ],
-                    "Value": "Maisarah 32 57 down",
+                    "Value": "Maisarah 17 54 up",
                     "Delimiter": "/"
                 }
 			]

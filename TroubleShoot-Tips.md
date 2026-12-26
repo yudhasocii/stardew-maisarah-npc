@@ -45,7 +45,7 @@ A concise guide to routing a custom NPC from the Valley onto the passive **Deser
         "HasFlag": "ccVault"
       },
       "Entries": {
-        "DesertFestival_1": "610 Custom_SaloonAttic 2 23 2 maisarah_bedtime \"Strings\\schedules\\Maisarah:still_sleeping.000\"/700 BusStop 22 9 0/800 DesertFestival 44 17 2/2400 Custom_SaloonAttic 2 23 2 maisarah_bedtime"
+        "DesertFestival_1": "610 Custom_SaloonAttic 2 23 2 maisarah_sleep \"Strings\\schedules\\Maisarah:still_sleeping.000\"/700 BusStop 22 9 0/800 DesertFestival 44 17 2/2400 Custom_SaloonAttic 2 23 2 maisarah_sleep"
       }
     }
   ]
