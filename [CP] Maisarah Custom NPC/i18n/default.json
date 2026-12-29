@@ -1,6 +1,9 @@
 {
   "Maisarah.Name": "Maisarah",
 
+  "SpouseFarmhouseClutter": "Ugh, what is blocking the way?$2#$b#I can't even get to the kitchen like this.$0#$b#Move your junk, honey—or I swear I'll start throwing things.$1",
+  "SpouseGiftJealous": "So you gave a gift to {0}, huh?$5#$b#Hmph. I got a much more expensive gift from another man anyway.$3#$e#Btw, you're sleeping on the couch tonight, hubby.",
+  "Spouse_MonstersInHouse": "Hah... hah... @!$6#$b#There's a monster inside our house, I-I tried to fight it$2#$b#But it just... held me down and did whatever it wanted.$6#$b#I couldn't even move...$2#$b#It's filling me... I still feel it inside.$4",
   "HitBySlingshot": "Ouch! What the hell, @?!$5#$b#You think shooting me with that thing is gonna turn me on?$a#$b#Try again and I'll break your slingshot over your head.$5",
   "DumpsterDiveComment": "Ew, @. Seriously?$2",
   "MovieInvitation": "A movie? Ooh, I love a dark theater, darling.$1#$b#Just make sure you pick a seat in the back row.$4#$b#I get bored easily during the slow parts.$3",
@@ -86,11 +89,12 @@
   // =====================================================================
 
   "spring_12": "Egg Festival is tomorrow, @... I never understood why everyone gets so incredibly excited over hunting for tiny eggs.$0#$b#Though... I suppose I do know a thing or two about handling a pair of delicate, round shapes myself... Mmmhh..~ $4#$e#Hehe~ Good luck with the festival competition tomorrow, handsome. Don't push your stamina too hard.$0",
-  "eggfestival.Maisarah": "Spring really brings out the best in everyone's outfits, doesn't it?$1#$b#Though, I think this dress is a bit too tight for running around in the dirt.$0#$b#Maybe you can help me... 'stretch' it out later?$4",
-  "eggfestival.Maisarah_y2": "Meet me by the river when the hunt starts, @.$4#$b#There are much better things to do in the grass than picking up eggs.$3#$b#...Let Abigail win. She needs it more than you do.$4",
-  "eggfestival.Maisarah_spouse": "I think I ate way too much at the food stand.$1#$b#I feel so full... but not as full as I want to be later.$4#$b#Find a quiet spot for us, hubby. I can't wait until we get home.$3",
-  "eggfestival.Maisarah_spouse_y2": "Are you joining the hunt, darling?$1#$b#Make me proud, okay? Show all the wives in Pelican Town that my husband has way more stamina than theirs.$4#$b#Don't worry about the competition... I'll make sure to keep the other men very distracted.$3",
-  "spring_23": "The Flower Dance is tomorrow, huh?$0#$b#Everyone's so excited to twirl beneath all that sunshine.#$b#I've always preferred a more private kind of dancing, though.#$b#The kind with dim lights, close steps, and an all-night rhythm.$4#$e#Want to practice with me tonight, @? My room's upstairs. I'll leave the door unlocked. Hehe~$3",
+  "eggfestival.Maisarah": "Spring really brings out the best in everyone's outfits, doesn't it?#$b#Though mine might be a bit too revealing for chasing eggs around town.$1",
+  "eggfestival.Maisarah_y2": "Everyone's busy chasing eggs while the moms watch their kids...$1#$b#Me? I'm busy keeping the dads entertained. Hehe.$4#$b#Are you joining the hunt, @? Good luck out there!$3",
+  "eggfestival.Maisarah_spouse": "I think I ate way too much at the food stand, honey...$1#$b#Carry me home after this, okay? My feet are already tired.$3#$b#I promise I'll make it worth your while tonight.$4",
+  "eggfestival.Maisarah_spouse_y2": "Are you joining the hunt, darling? Make me proud, okay?$1#$b#Show all the wives in town that my husband has way more stamina than theirs.$4#$b#Don't worry about the competition either...$1#$b#I'll make sure to keep all the other men very distracted.$3",
+  "spring_23": "The Flower Dance is tomorrow, isn't it?$0#$b#I wonder if anyone in town will ask me to be their partner...$3#$e#What do you think, @? Do I stand a chance? Hehe.$1",
+  "spring_23_spouse": "The Flower Dance is tomorrow, honey.$1#$b#I wonder if anyone in town is brave enough to ask me to dance...$3#$e#Better make sure you claim your wife early tomorrow, okay?$4",
   "flowerdance.Maisarah": "Oh, hello there, handsome. I  was just come to socialize with the other townsfolk.$0#$b#You know, dance a little, drink a little...$4#$b#I was hoping to find someone to dance with today, but it seems like everyone else is already paired up. Hehe~$1",
   "flowerdance.Maisarah_y2": "Many boys invited me to dance today, but I was hoping to find someone a little more... interesting.",
   "flowerdance.Maisarah_spouse": "Hubby, you look so good in that suit. I can't wait to get you out of it later.$4#$b#But for now, let's dance. I want to show everyone how lucky I am to have a man like you.$1",
@@ -101,7 +105,7 @@
   "luau.Maisarah_spouse": "Honey, the Governor is looking at me funny. I think he wants to get a little more... personal with me.$4#$b#Ssssh... his wife is right over there$1#$b#What do you think, @? did you think she would be jealous? Hehe~$4",
   "luau.Maisarah_spouse_y2": "Hubby, wanna see me dance with Emily? but don.t blame if the crowd gets a little... distracted.$4#$e#You don't want to see me as the center of attention, do you? Hehe~$4#$b#Or maybe you do...?$4",
   "jelly.Maisarah": "The jellies are beautiful, aren't they?$1#$b#They just drift along with the current, not caring about anything else.$0#$b#It's a nice change of pace.$1#$b#What do you think, @?$1",
-  "jelly.Maisarah_y2": "I can't believe it's been a whole year since I first watched these jellies.$1#$b#They still look just as magical as the first time.$0#$b#I'm glad I get to share this view with you again.$1#$b#It makes the night feel a little less lonely.$1",
+  "jelly.Maisarah_y2": "Been a whole year since I first saw these jellies.$1#$b#Funny how good things never really get old.$0#$b#I'm glad you're standing right next to me tonight.$1#$b#Makes it a lot easier to keep warm in the dark.$1",
   "jelly.Maisarah_spouse": "We've seen this a hundred times, but it never gets old.$1#$b#Especially when I get to hold your hand like this.$4#$b#Thank you for always being here with me, @.$1#$b#I love you.$4",
   "jelly.Maisarah_spouse_y2": "Another year, another jelly festival.$1#$b#You'd think I'd get bored of it by now.$0#$b#But as long as you're by my side, I could watch this a thousand more times.$4#$b#Happy anniversary of watching jellies, my love.$1",
   "fair.Maisarah": "Have you seen that guy at the strength booth?$1#$b#He's huge.$4#$b#I mean, look at those arms. It's like he could crush a boulder with his bare hands.$1#$b#I've been standing here for a while just... observing.$4",
@@ -111,13 +115,15 @@
   "spiritseve.Maisarah": "This festival's pretty spooky, huh?$1#$b#Kinda makes me need some... warmth.$4#$e#Hey, could you grab me some of that pumpkin soup?$3",
   "spiritseve.Maisarah_y2": "Oh! Hey, I wasn't hiding—just looking at Pierre's stuff.$1#$b#I swear, these little trinkets are... interesting.$1#$e#Besides, it's warmer back here than out there.$4#$b#You know, with the wind and all...$3",
   "spiritseve.Maisarah_spouse": "Hubby, this festival's pretty spooky, huh?$1#$b#Kinda makes me need some... warmth.$4#$e#Hey, could you grab me some of that pumpkin soup?$3#$b#Or... maybe you can warm me up yourself later.$4",
-  "spiritseve.Maisarah_spouse_y2": "@!$6#$b#I—uh, we were just... checking Pierre's inventory!$6#$b#Yeah, that's it. Just inventory stuff.$4#$e#He was showing me where he keeps the... 'special' goods.$3#$b#Wait—why are you looking at me like that?$4",
+  "spiritseve.Maisarah_spouse_y2": "$query PLAYER_HAS_CHILDREN Any 1#Mmph—! Sluurp... hngg... like it Mr. Pierr...?$3#$b#Ahh..! H-hey, @!!$6#$b#I was just— just looking at Pierre's stuff, I swear!$6#$b#Wait— where's %kid1?!$6#$e#Oh thank Yoba, %kid1's off playing with the other kids...$4#$b#Go on and enjoy the festival, honey. I'll catch up with you in a bit.$1#$b#Still got some... browsing to do.$3|Mmph— mmmh— sluurp... like it, Mr. Pierre~?$3#$b#!! H-hey, @!!$6#$b#I was just— just looking at Pierre's stuff!$3#$b#These little trinkets are... interesting, hehe.$1",
+  "spiritseve.Pierre_y2": "O-oh Yoba... j-just like that, Mai...$4#$b#Caroline's busy with the kids, so we have a few minutes...$2#$e#A-Ah, @! I didn't see you coming!$4#$b#We were just... uh, checking the stock!$2#$b#N-nothing suspicious at all, heh...$2#$e#%spouse was just looking at some of my stuff. Yeah. That's it.$3#$b#A-anyway! Take a look at my wares, won't you?$0",
+  "spiritseve.Caroline_y2": "Have you seen Pierre? He's been manning that stall all night...$2#$b#I swear, he's acting stranger than usual.$0#$e#If you see him, tell him his wife's looking for him.$3",
   "spiritseve.Maisarah_sve": "Oh my god, I finally found you.$2#$b#That maze was a nightmare.$0#$b#I swear, every monster in there wanted a piece of me. I feel like I've been groped by a thousand slimes.$1#$b#My legs are so tired...$4#$b#Hey, what do you think about hiding inside this weird house with legs?$3#$b#Just the two of us. It looks... private.$4",
   "spiritseve.Maisarah_y2_sve": "I'm so done with this maze.$2#$b#Why is it that all the monsters in here are always chasing after me?$5#$b#I swear to Yoba, one of those zombies—or maybe the Shadow Brute—actually stole my panties!$5#$b#Are they even real monsters?!$4#$b#Now I'm walking around with nothing under my skirt...$3#$b#Hey, let's hide in this weird house. I need a minute to... recover.$4",
   "spiritseve.Maisarah_spouse_sve": "Hubby! Thank goodness you're here.$2#$b#This maze is driving me crazy.$1#$b#Those Shadow Brutes keep looking at me like I'm a piece of meat.$4#$b#I'm exhausted, my feet hurt, and my dress feels way too tight right now.$3#$b#Let's hide inside this weird house with legs.$4#$b#I need you to help me... take my mind off things.$4",
   "spiritseve.Maisarah_spouse_y2_sve": "Hubby... please, just hold me for a second.$2#$b#I... something happened in the maze.$5#$b#I was trying to find my way out, and then the tentacles... and the mummies... there were so many of them.$2#$b#I tried to fight them, I swear I did. But they just held me down and took turns.$2#$b#I feel so dirty...$2#$b#What a shame you missed the show, huh?$5#$b#You really are a crazy husband.$1",
-  "icefestival.Maisarah": "It's so cold I can barely feel my fingers.$2#$b#I don't know how you and Willy can stand fishing in this weather.$1#$b#Look at all these ice sculptures. They're beautiful, but I'd rather be somewhere warm.$0#$e#Hey, did you see the Traveling Merchant's igloo? I'm going to go peek inside.$4",
-  "icefestival.Maisarah_y2": "Another year, another ice fishing contest.$1#$b#I saw Elliott shivering by the lake earlier. He looked so miserable, it was kind of cute.$3#$b#How about we ditch the contest and go inside this igloo behind us? It's empty, and I think it would be a lot warmer than standing out here all day.$4#$b#What do you say, @?$3",
+  "icefestival.Maisarah": "I've been holding Willy's rod all morning, and still nothing's biting.$3#$b#He told me to give it a little tug to wake things up—Demetrius nearly choked on his thermos when I asked how hard.$4#$b#Think you can show me the proper technique, @?$1",
+  "icefestival.Maisarah_y2": "Brrr... watching people carve ice sculptures and freeze by the river is way too cold for me.$2#$b#I'd much rather curl up inside that cozy igloo with the guys and enjoy whatever they catch.$3#$b#Care to join us once you're done freezing out here, @?$4",
   "icefestival.Maisarah_spouse": "Hubby, you're not seriously going to stand out here and fish all day, are you?$1#$b#My lips are freezing.$4#$b#And my dress feels way too thin right now.$3#$b#Let's ditch the contest and go find somewhere private.$4#$b#The igloo looks empty...$4",
   "icefestival.Maisarah_spouse_y2": "I've been watching the fishing contest from afar.$4#$b#Willy looks so intense when he's holding his rod.$3#$b#It makes me wonder...$1#$b#Are you sure you don't want to compete, Hubby?$4#$b#Or would you rather come warm me up inside the igloo?$3",
   "winterstar.Maisarah": "Look at this huge tree!$1#$b#They really outdid themselves this year.$0#$b#It's so warm and cozy here, even with all the snow outside.$1#$b#Have you given your secret gift yet, @?$1",
@@ -413,7 +419,7 @@
   "winter_Mon8": "It's so cold outside... but I'm feeling incredibly hot right now.$4#$b#Must be the company.$3#$b#Or maybe I just need to burn off some energy.$4#$b#Care to help me, @?$4",
   "winter_Mon10": "I don't want to go back out into the cold.$4#$b#Let's just stay here. Lock the door.$4#$b#I want to spend the whole day in bed with you.$4#$b#Keeping each other warm.$4",
 
-    "winter_Tue": "Ugh, I think I'm catching a cold.$2#$b#My throat is all scratchy.$0#$b#How are you feeling, @?$1",
+  "winter_Tue": "Ugh, I think I'm catching a cold.$2#$b#My throat is all scratchy.$0#$b#How are you feeling, @?$1",
   "winter_Tue2": "Hey @! I just got back from the clinic.$1#$b#Harvey said I need to rest more.$0#$b#But resting is so boring.$1#$b#Unless... someone stays to keep me company.$4",
   "winter_Tue4": "You know, Harvey is always so gentle when he checks my temperature.$0#$b#His hands are so warm.$1#$b#But I think your hands would be even better.$3#$b#Don't you think?$4",
   "winter_Tue6": "$q 880901/880902 wi_tue6_fallback#Hey @, random question. If I asked you to play doctor with me, would you take it seriously?#$r 880901 0 wi_tue6_yes#I'd take it very seriously.#$r 880902 0 wi_tue6_no#No, it sounds a bit silly.",
@@ -539,6 +545,16 @@
   
   "AcceptGift_(O)StardropTea": "Mmmhh... is this Stardrop Tea for me, @? You really know how to spoil a high-maintenance girl...$4#$b#This tastes absolutely divine and expensive... Thank you, honey. $1#$b#You might actually win my heart if you keep treating me this well... *giggle*$1",
 
+  "NPC.cs.4481": "Lewis stopped by to help fix the fence this morning.$1#$b#We got a little... distracted halfway through.$4#$b#He always takes good care of his favorite villager~$3",
+  "NPC.cs.4474": "Good morning, my love!$h#$b#I was up at the crack of dawn today — fed every single animal myself, didn't miss a soul.$1#$b#Even helped the vet collect from the stallion by hand!$1#$b#The poor man forgot his tool, can you believe that?$4#$b#Lucky for everyone, my hands happened to be free~$3",
+  "NPC.cs.4463": "#$e#I also filled {0}'s water bowl, and gave {0} a nice, thorough grooming.$4",
+  "MultiplePetBowls_watered": "#$e#I also filled the pets' water bowls and gave them a nice, thorough grooming.$4",
+  "Outdoor_0": "It's so beautiful out here today, @... #$b#I never thought I'd care about the weather#$b#Until I had a massive yard to stretch my body out#$b#And enjoy nature with barely anything on, hehe~ $3",
+  "Outdoor_1": "@, the pipes in the kitchen are acting up again.$2#$b#I think I need to call a plumber... the one who always takes his time with the job. Mmh~$4",
+  "Outdoor_2": "Careful out there in the sun, honey. Don't push yourself too hard.$4#$b#I'll just be here on the porch, cheering you on. Go get 'em!$1",
+  "Outdoor_3": "Ugh, I got a little bored earlier...$1#$b#So I pulled my top down and flashed the next guy who walked past the fence.$3#$b#He just stood there staring, didn't even say anything. So hot.$4",
+  "Outdoor_4": "Ugh, it's so humid today.$2#$b#Think I'll grab some iced tea and sit by the window for a bit.$0",
+
   "Rainy_Day_0": "Mmmhh... it's pouring outside today, honey. The sound of the rain makes me just want to stay in bed all day...$2#$b#Why don't you skip the farm work for today, @?$4#$b#My body feels so warm and sensitive on rainy mornings... $4",
 
   "Rainy_Day_1": "My, my... look at you, all soaked from the fields, babe. You should change out of those wet clothes before you catch a cold...$1#$b#You want me to help you take them off? come...$4",
@@ -582,16 +598,6 @@
   "Indoor_Night_3": "You should really go to sleep, @. I'll be right behind you in a minute... $1#$b#I just need to clear some spicy notifications on my phone first. Don't wait up~ Hehe... $4",
   
   "Indoor_Night_4": "Stay up a bit longer with me, @? I'm not tired at all... $4#$b#Or maybe... my body is just craving a wild, breathless rhythm before the day completely ends... Mmmhh..~ $4",
-  
-  "Outdoor_0": "It's so beautiful out here today, @... $0#$b#I never thought I'd care about the weather until I had a massive yard to stretch my body out and enjoy... $1",
-  
-  "Outdoor_1": "You know, @... I used to think fresh air was completely overrated... $1#$b#Turns out I just never had a handsome man to give me a real, dirty reason to sneak outside... Hehe~ $4",
-  
-  "Outdoor_2": "Careful out here in the sun, @. I don't want you completely overworking yourself... $1#$b#Who's going to satisfy your binal wife tonight if you're too exhausted to move? $4",
-  
-  "Outdoor_3": "I got a little bored earlier...$1#$b#So I flashed the next guy who walked past the fence.$4#$b#He looked so shocked. It was hilarious.$3",
-
-  "Outdoor_4": "Ugh, I'm so bored inside.$2#$b#Think I'll just hang out here for a while.$0#$b#Maybe someone walks by looking for company.$4",
   
   "OneKid_0": "Never pictured myself as someone's mom, @...$2#$b#Terrifying, honestly.$0#$b#But looking at this little one... makes me want to try being good for once.$4",
 
@@ -685,7 +691,6 @@
 
   "spring_1_married": "Time flies when I'm busy being spoiled by you.$4#$b#Just make sure you keep up this season too, hubby.$3",
   "spring_12_married": "Egg Festival tomorrow?$1#$b#I'm just worried about my heels in that grass.$0#$b#Still, guys get bored after the hunt and wander into the saloon with cash.$4#$b#Easy money.$3#$b#Don't lose to Abigail again, @.$1",
-  "spring_23_married": "Flower Dance tomorrow, hon?$1#$b#I already picked something a bit... revealing.$4#$b#Don't get jealous if the men stare.$3#$b#Just remember who gets to take it off at the end of the night.$4",
   "summer_1_married": "Summer is finally here, @. I hope you're ready to hear me complain about the sticky heat ruining my makeup every single day...$1",
   "summer_8_married": "It feels like just yesterday I moved into this farmhouse...$1#$e#Our partnership has been quite profitable so far, honey. Keep up the good work...$0",
   "summer_15_married": "What a perfect, sunny day for a lazy break, @...$1#$b#Come find some shade with me, but remember to bring a cold, expensive drink for your favorite girl...$1",
@@ -698,8 +703,80 @@
   "winter_28_married": "The absolute last day of the entire year, @...$1#$b#Whatever scandalous things come next year, I'm glad I have a reliable manager like you to share the gold with...$4",
   "patio_Maisarah": "Oh, honey! Perfect timing.$1#$b#Just setting up for today's OnlyFarms shoot in the garden.$4#$b#You don't mind being my cameraman, right?$3#$b#Try not to get too distracted.$4",
   "spouseRoom_Maisarah": "Hey there, hubby^Hey there, wifey.$1#$b#Just getting ready in here... don't mind me.$0#$b#I'm about to film a little something for OnlyFarms.$4#$b#Unless you wanna be my cameraman?$4#$b#How do I look?$3#$b#Sexy enough?$4#$b#And this outfit—too much, or just right?$4#$b#Are my nipples looking good yet?$3",
-  "funLeave_Maisarah": "Going out to stretch my legs, babe.$1#$b#Keep those strong hands busy on the farm, okay?$4#$e#I'll give you a proper reward when I'm home.$3",
-  "funReturn_Maisarah": "I'm finally back in the house...$1#$b#Did you miss your favorite slut, honey?~$1",
+  "funLeave_Maisarah.000": "Going out to stretch my legs, babe.$1#$b#Keep those strong hands busy on the farm, okay?$4#$e#I'll give you a proper reward when I'm home.$3#$action AddConversationTopic Maisarah_Testimony 7",
+  "Demetrius_Maisarah_Testimony": "Ah, @. I'm glad I ran into you.$1#$b#I wanted to commend your spouse, Maisarah, on her... exceptional contribution to my late-night stress-relief research.$4#$b#The physiological response was truly remarkable. Frankly, I've never felt more thoroughly drained—or more satisfied—after a field session.$3#$b#You're a very fortunate man to have such an accommodating partner at home.$1",
+  
+    // SOLO SESSION
+  "funReturn_Maisarah_solo1": "I'm finally home, sweetheart.$1#$b#Tonight's client definitely knew how to show a girl a good time.$4#$b#And now I'm in a fantastic mood.$3",
+
+  "funReturn_Maisarah_solo2": "Mmm, what a night at work...$1#$b#I'm still buzzing from it.$3#$b#Seeing you just makes me wanna keep the fun going.$4",
+
+  "funReturn_Maisarah_solo3": "Hey, baby.$1#$b#I just had an unforgettable session tonight.$4#$b#Still riding that high.$3",
+
+  "funReturn_Maisarah_solo4": "What a night...$1#$b#My client really wore me out in the best way.$4#$b#Brought all that leftover excitement straight home to you.$3",
+
+  "funReturn_Maisarah_solo5": "I'm back, handsome.$1#$b#Tonight was wild from start to finish.$4#$b#And I'm nowhere near ready to call it a night yet.$3",
+
+  "funReturn_Maisarah_solo6": "Ugh, I'm finally home...$2#$b#Tonight's client was way too rough—my whole body is aching.$3#$b#Be gentle with me tonight, okay, sweetheart?$4",
+
+  "funReturn_Maisarah_solo7": "Well, tonight was a complete bust—not a single client showed up.$2#$b#I spent hours getting all dressed up for nothing.$5#$b#Good thing I have a handsome husband at home who knows how to appreciate me.$4",
+
+  "funReturn_Maisarah_solo8": "Guess who kept me busy all evening?$3#$b#A certain married shopkeeper who definitely wasn't thinking about his 'secret stash' tonight.$4#$b#He tipped way better than I expected.$1#$action AddMoney 4500",
+
+  "funReturn_Maisarah_solo9": "I'm back, baby... and my pockets are practically overflowing.$1#$b#The Mayor snuck out for a 'late-night town inspection' and spared no expense.$3#$b#All that tax gold went to a much better cause tonight.$4#$action AddMoney 6000",
+
+  "funReturn_Maisarah_solo10": "Whew, what a night...$1#$b#A certain frustrated carpenter's husband needed a break from 'playing with his little trains.'$3#$b#Honestly, I think he was just happy someone finally listened to him.$4",
+  
+  // GROUP SESSION
+  "funReturn_Maisarah_group1": "I'm home!$1#$b#Very lively crowd tonight.$3#$b#Let's just say I left everyone—including myself—extremely satisfied.$4",
+
+  "funReturn_Maisarah_group2": "What a wild evening with the group...$1#$b#I'm still buzzing from all that attention.$4#$b#Brought that energy straight home to you.$3",
+
+  "funReturn_Maisarah_group3": "Hey, baby.$1#$b#Being the center of attention for a whole room got me completely energized.$4#$b#Not ready to wind down yet.$3",
+
+  "funReturn_Maisarah_group4": "I'm finally back.$1#$b#Having a whole crowd vying for my time only got me started.$4#$b#Don't think you're going to sleep early tonight.$3",
+
+  "funReturn_Maisarah_group5": "Hey, handsome...$1#$b#After entertaining a packed room all night—and loving every second of it—$3#$b#I saved my best energy just for you.$4",
+
+  // EXTRA GROUP VARIATIONS (SCENARIO & LORE SPECIFIC)
+  "funReturn_Maisarah_group6": "I'm finally back, baby...$1#$b#You wouldn't believe how wild the grand finale got before I headed home.$3#$b#Everyone wanted a turn in the spotlight, and I left the whole room speechless.$4",
+
+  "funReturn_Maisarah_group7": "Whew, what a wild gig!$1#$b#A bunch of rowdy college guys hired me to dance at a birthday party out in Zuzu City.$3#$b#By the end of the night, the birthday boy definitely got a party he'll never forget.$4",
+
+  "funReturn_Maisarah_group8": "You'll never guess what happened after hours at the Community Center...$3#$b#A few of the townsfolk turned a quiet 'town gathering' into a private VIP party.$4#$b#Who knew Pelican Town had such a wild side?$1",
+
+  "funReturn_Maisarah_group9": "Ugh, I'm completely exhausted...$2#$b#I just spent hours entertaining a table of Joja executives who didn't know when to call it a night.$3#$b#Pour me a drink and let me relax with you, sweetheart.$4",
+
+  "funReturn_Maisarah_group10": "I'm home, handsome—and my feet are killing me.$1#$b#A whole crowd kept me busy on stage all night until the venue closed.$3#$b#Hope you don't mind pampering me a little tonight.$4",
+
+  // SCANDALOUS LORE VARIATIONS (NO PROTECTION / TEASING)
+  "funReturn_Maisarah_loreRaw1": "Mmm, I'm finally home, sweetheart...$1#$b#A certain married shopkeeper begged me to skip the protection tonight—he couldn't hold back at all.$4#$b#Now I'm coming straight to bed to share the rest of this heat with you.$3",
+
+  "funReturn_Maisarah_loreRaw2": "Guess who paid double just to have me completely bare tonight?$3#$b#Let's just say a certain scientist's husband took a very hands-on break from his research.$4#$b#Hope you don't mind messy seconds, handsome.$1#$action AddMoney 6000",
+
+  "funReturn_Maisarah_loreRaw3": "Oh, what a wild night...$1#$b#A certain married soldier finally let off all that built-up tension—and neither of us bothered with protection.$4#$b#Care to see what kind of trouble I got into?$3",
+
+  // ANNOYED / FRUSTRATED RETURN VARIATIONS
+  "funReturn_Maisarah_annoyed1": "Ugh, don't even ask how my night went...$5#$b#Some cheapskate client tried to shortchange me at the end of the session, claiming 'times are tough.'$2#$b#I had to threaten to tell his wife before he finally coughed up the rest.$5#$action AddMoney 2000",
+
+  "funReturn_Maisarah_annoyed2": "You will not believe the drama I just walked out of!$5#$b#A certain red-haired shopkeeper's wife nearly caught us red-handed and started screaming outside the door.$2#$b#I barely grabbed my heels in time—pour me a drink right now.$5",
+
+  "funReturn_Maisarah_annoyed3": "What a total waste of good lingerie tonight...$5#$b#My client got so excited he finished before I even took my stockings off!$2#$b#At least I still got paid in full, though now I'm stuck completely frustrated.$3#$action AddMoney 2500",
+
+  "funReturn_Maisarah_annoyed4": "Ugh, my head is pounding from tonight's booking.$2#$b#The guy spent the entire two hours crying about his ex-wife instead of actually doing anything.$5#$b#I felt more like a therapist than an escort—come give me a real distraction, baby.$4",
+
+  "funReturn_Maisarah_annoyed5": "Some guys have zero manners, I swear.$5#$b#Tonight's client kept trying to haggle my rates like he was buying turnips at the market, then left zero tip.$2#$b#Next time he calls, I'm charging him double just for breathing.$5#$action AddMoney 1200",
+
+  // CASH SHARE & CLIENT MESSAGE VARIATIONS
+  "funReturn_Maisarah_message1": "Here's your cut from tonight's session, handsome.$1#$b#Oh, and Pierre told me to pass along a message after booking me three rounds straight...$3#$b#'Thanks for sharing the best merchandise in the valley—keep taking good care of her.'$4#$action AddMoney 5500",
+
+  "funReturn_Maisarah_message2": "Count that stack, baby—all yours.$1#$b#Mayor Lewis got way too comfortable after his third round tonight and asked me to tell you something.$3#$b#He said, 'Tell your husband his wife provides the finest public service in Pelican Town.'$4#$action AddMoney 7500",
+
+  "funReturn_Maisarah_message3": "Toss this gold in our savings jar, sweetheart.$1#$b#Morris actually had the nerve to send you a message after draining himself three times tonight.$5#$b#'Tell the farmer Joja appreciates his generous contribution to our executive morale.'$3#$action AddMoney 7000",
+
+  "funReturn_Maisarah_message4": "Here's your share—he tipped extra for the overtime.$1#$b#Demetrius looked completely wiped out after three rounds, then murmured a message for you.$3#$b#'Tell him my field research tonight yielded... extraordinary physical results.'$4#$action AddMoney 6000",
+
+  "funReturn_Maisarah_message5": "Put this money away before I spend it all, honey.$1#$b#Clint couldn't even stand straight after his third round, yet he still asked me to tell you...$3#$b#'You're the luckiest guy in town, man—I'll happily pay for your next tool upgrade.'$4#$action AddMoney 5000",
 
   // =====================================================================
   // CONVERSATION TOPICS — COMMUNITY CENTER
@@ -1130,5 +1207,39 @@
   "event_bachelor_willy_022": "*raises empty cup* $h#$b#...to the farmer. $1",
   "event_bachelor_lewis_022": "*quietly* ...to the farmer. $0",
   "event_bachelor_demetrius_020": "*barely audible* $0#$b#...to the farmer. $1",
-  "event_bachelor_nar_021": "*[ANIMATION: Farmer finishes his drink. Sets the glass down. Says nothing.]*"
+  "event_bachelor_nar_021": "*[ANIMATION: Farmer finishes his drink. Sets the glass down. Says nothing.]*",
+
+  // CONVERSATION TOPIC (ALL VILLAGERS)
+  "BabyCT.Lewis": "Congratulations on the new addition to the family, @! I stopped by to take a peek—fine, strong features on that little one. Very... distinguished, if I do say so myself.$1#$b#Just keep up the good work raising the next generation of Pelican Town!$1",
+  "BabyCT.Pierre": "Congrats on the baby, @! Uh, I couldn't help but notice the little one doesn't have my hair color... which is great! Totally normal! Heh.$1#$b#Anyway, stop by the shop anytime—baby formula and supplies are on the house this week!$1",
+  "BabyCT.Demetrius": "Fascinating news about the newborn, @. I've been observing the infant's cranial structure and pigmentation—purely from a biological standpoint, of course.$1#$b#The genetic lottery truly works in mysterious ways. Send my warmest regards to Maisarah.$1",
+  "BabyCT.Gus": "Hey, @, congratulations! Maisarah's gonna be a wonderful mother—I always knew she had a big heart.$1#$b#Tell you what, swing by the Saloon tonight and I'll pack up some hearty soup on the house to keep her strength up.$4",
+  "BabyCT.Morris": "Ah, the proud new father. I hear Maisarah finally had the baby.$1#$b#With features that sharp, it's almost a shame the child has to grow up surrounded by turnips and mud. Let me know if you ever want Joja to sponsor a proper upbringing.$3",
+  "BabyCT.Clint": "Oh, hey @... I heard about the baby. Congrats, man.$2#$b#I don't know much about kids, so I can't exactly forge a rattle... but, uh, tell Maisarah I'm really happy for her.$4",
+  "BabyCT.Kent": "Congratulations on the baby, @. Having a child changes everything—gives you something worth protecting every single day.$1#$b#Make sure you cherish these quiet moments while they're still small.$3",
+  "BabyCT.Caroline": "Oh, @, congratulations! A baby at the farm is such wonderful news.$1#$b#Motherhood brings out the sweetest side in everyone. Let me know if Maisarah ever needs someone to watch the little one while she rests!$4",
+  "BabyCT.Robin": "Congrats on the new arrival, @! I'd love to build a custom oak crib for the little tyke if you need one.$1#$b#You know, looking closely at the baby's nose... it actually reminds me a bit of someone in town. Funny how genetics work, huh?$3",
+  "BabyCT.Jodi": "I heard the wonderful news! Congratulations to you and Maisarah, @.$1#$b#Those first few weeks are exhausting, so make sure you're helping out at night—and tell Maisarah she can call me anytime for mom advice.$4",
+  "BabyCT.Marnie": "Aww, a new baby on the farm! Congratulations, @!$1#$b#Mayor Lewis was practically beaming when he announced it at the square this morning. I've never seen him so invested in a newborn before!$3",
+  "BabyCT.Evelyn": "Oh, how lovely! A new little life in the valley always warms my old heart.$1#$b#Please give sweet Maisarah a big hug from me and George, dear.$4",
+  "BabyCT.Pam": "Well, look who's a daddy now! Congrats, kid!$1#$b#Doesn't matter whose name's on the receipt—that kid's gonna grow up tough with a mom like Maisarah. Tell her Auntie Pam's bringing over a celebration gift soon!$3",
+  "BabyCT.Emily": "I'm so happy for you and Maisarah, @! Your baby's aura is already glowing with so much bright energy.$1#$b#I'm sewing a special organic cotton onesie right now—can't wait to drop it off!$4",
+  "BabyCT.Haley": "Wait—Maisarah already had the baby and she STILL looks that good? Honestly, that's kind of unfair.$3#$b#Congrats, I guess! Tell her she totally owes me her post-pregnancy skincare routine.$1",
+  "BabyCT.Abigail": "Whoa, congrats on the kid, @! With Maisarah as a mom, that baby's definitely not gonna grow up boring.$1#$b#Let me know when they're old enough to swing a wooden sword!$3",
+  "BabyCT.Penny": "Congratulations, @. I'm so glad both Maisarah and the baby are healthy and safe.$1#$b#Whenever the little one is ready to learn how to read, there's always a spot waiting at the museum library.$4",
+  "BabyCT.Leah": "Congrats on becoming a parent, @! Nature really has a way of bringing new joy into our lives.$1#$b#I'm carving a little wooden keepsake for the nursery—I'll bring it by soon.$4",
+  "BabyCT.Harvey": "Both mother and baby are in textbook condition, @! You handled the delivery room like a champ.$1#$b#Just make sure Maisarah gets plenty of iron and rest over the next couple of weeks.$3",
+  "BabyCT.Alex": "Hey, congrats on the kid, man! Looks like a future gridball star to me—got those strong genes.$1#$b#Take good care of Maisarah, alright?$4",
+  "BabyCT.Shane": "Uh, congrats on the baby, @. Glad everything went okay with Maisarah.$1#$b#Kids are a lot of work, so... good luck with the sleep schedule.$3",
+  "BabyCT.Sebastian": "Hey, heard you and Maisarah had a kid. Congrats, man.$1#$b#Enjoy the quiet while you still can.$3",
+  "BabyCT.Sam": "Whoa, dude, you're a dad now! That's awesome!$1#$b#Tell Maisarah I'm writing an acoustic lullaby for the little guy right now!$4",
+  "BabyCT.Willy": "Aye, congratulations on the new crewmate, @! Nothing finer than raising a young'un out on the open land.$1#$b#When they're big enough to hold a rod, bring 'em down to the pier.$3",
+  "BabyCT.Linus": "The spirits of the valley rejoice at a new life, my friend. Congratulations to you and Maisarah.$1",
+  "BabyCT.Wizard": "Hmm... a new soul has entered the valley under your roof. I sense an intriguing convergence of energies within the child.$3#$b#Guard them well, @.$1",
+  "BabyCT.George": "Hmph. Another noisy kid in the valley...$2#$b#...Well, at least you're keeping the town alive. Congrats, boy.$1",
+  "BabyCT.Maru": "Congratulations on the baby, @! If you want, I can build a little solar-powered mobile for the crib!$1",
+  "BabyCT.Elliott": "A new chapter begins in the grand novel of your life, my friend! Heartfelt congratulations to you and the radiant Maisarah!$1",
+  "BabyCT.Krobus": "I heard a tiny human has appeared in your house. Congratulations, @—though I will stay in the shadows so I do not startle them.$1",
+  "BabyCT.Dwarf": "A baby human? Does it know how to dig for shiny things yet? Either way, congratulations!$1",
+  "BabyCT.Sandy": "A baby?! Oh, how exciting! Give Maisarah a huge kiss from me, honey—and don't forget to visit the desert when you need a break!$1"
 }

@@ -133,7 +133,7 @@
 				{ 
    				    "Operation": "Append",
    				    "Target": ["Entries", "Set-Up_additionalCharacters"],
-   				    "Value": "Maisarah 32 7 down",
+   				    "Value": "Maisarah 32 10 up",
    				    "Delimiter": "/"
 				},
 				{
@@ -183,7 +183,7 @@
 				{
                     "Operation": "Append",
                     "Target": [ "Entries", "MainEvent_additionalCharacters" ],
-                    "Value": "Maisarah 24 35 left",
+                    "Value": "Maisarah 26 36 down",
                     "Delimiter": "/"
                 },
                 {
@@ -354,9 +354,22 @@
 			"Target": "Data/Festivals/fall27",
 			"Entries": { 
 				"Maisarah": "{{i18n:spiritseve.Maisarah}}", 
-			  	"Maisarah_y2": "{{i18n:spiritseve.Maisarah_y2}}",
-			  	"Maisarah_spouse": "{{i18n:spiritseve.Maisarah_spouse}}", 
-			  	"Maisarah_spouse_y2": "{{i18n:spiritseve.Maisarah_spouse_y2}}"
+			  	"Maisarah_y2": "{{i18n:spiritseve.Maisarah_y2}}"
+			}
+		},
+		{	
+			"LogName": "Spirit's Eve - dialogue other NPCs",
+			"Action": "EditData",
+			"When": { 
+				"HasMod: |contains=FlashShifter.StardewValleyExpandedCP": false, 
+				"Spouse": "Maisarah"
+			},
+			"Target": "Data/Festivals/fall27",
+			"Entries": {
+				"Maisarah_spouse": "{{i18n:spiritseve.Maisarah_spouse}}", 
+			  	"Maisarah_spouse_y2": "{{i18n:spiritseve.Maisarah_spouse_y2}}",
+				"Pierre_y2": "{{i18n:spiritseve.Pierre_y2}}",
+				"Caroline_y2": "{{i18n:spiritseve.Caroline_y2}}"
 			}
 		},
 		{	
@@ -385,7 +398,7 @@
 				{
 					"Operation": "Append",
 					"Target": ["Entries", "Set-Up_additionalCharacters"],
-					"Value": "Maisarah 62 25 down",
+					"Value": "Maisarah 73 50 down",
 					"Delimiter": "/"
 				},
 				{

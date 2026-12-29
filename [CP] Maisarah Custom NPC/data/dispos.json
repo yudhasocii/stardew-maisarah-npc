@@ -42,7 +42,7 @@
                     "SpousePatio": {
                         "MapAsset": "MaisarahSpousePatio",
                         "MapSourceRect": { "X": 0, "Y": 0, "Width": 4, "Height": 4 },
-                        "SpriteAnimationFrames": [[30, 200], [31, 200], [32, 200], [33, 200], [32, 200],  [31, 200]],
+                        "SpriteAnimationFrames": [[30, 700], [31, 500], [32, 500], [31, 500], [32, 500], [31, 500], [32, 500], [31, 700], [33, 3000],  [31, 500]],
                         "SpriteAnimationPixelOffset": { "X": 0, "Y": 3 }
                     }
                 }

@@ -1,6 +1,15 @@
 {
     "Changes": [
         {
+            "LogName": "Maisarah CT Testimony Demetrius",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Demetrius",
+            "Entries": {
+                "Maisarah_Testimony": "{{i18n:Demetrius_Maisarah_Testimony}}"
+            }
+        },
+
+        {
             "LogName": "Maisarah CT Dialogue Alex",
             "Action": "EditData",
             "Target": "Characters/Dialogue/Alex",
@@ -63,6 +72,231 @@
             "Entries": {
                 "Maisarah_Heart8Manor": "{{i18n:Maisarah.Maisarah_Heart8Manor}}"
             }
-        }
+        },
+        //BabyCT
+        {
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Lewis",
+            "Entries": {
+                "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Lewis}}"
+            }
+        },
+        {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Pierre",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Pierre}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Demetrius",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Demetrius}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Gus",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Gus}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/MorrisTod",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Morris}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Clint",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Clint}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Kent",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Kent}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Caroline",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Caroline}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Robin",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Robin}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Jodi",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Jodi}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Marnie}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Evelyn",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Evelyn}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Pam",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Pam}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Emily",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Emily}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Haley",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Haley}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Abigail",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Abigail}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Penny",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Penny}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Leah",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Leah}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Harvey",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Harvey}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Alex",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Alex}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Shane",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Shane}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sebastian",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Sebastian}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sam",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Sam}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Willy",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Willy}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Linus",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Linus}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Wizard",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Wizard}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/George",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.George}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maru",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Maru}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Elliott",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Elliott}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Krobus",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Krobus}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Dwarf",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Dwarf}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Sandy",
+      "Entries": {
+        "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Sandy}}"
+      }
+    }
     ]
 }

@@ -1,0 +1,18 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Strings/StringsFromCSFiles",
+      "Priority": "Late + 1",
+      "When": {
+        "Relationship:Maisarah": "Married"
+      },
+      "Entries": {
+        "NPC.cs.4481": "{{i18n:NPC.cs.4481}}",
+        "NPC.cs.4474": "{{i18n:NPC.cs.4474}}",
+        "NPC.cs.4463": "{{i18n:NPC.cs.4463}}",
+        "MultiplePetBowls_watered": "{{i18n:MultiplePetBowls_watered}}"
+      }
+    }
+  ]
+}

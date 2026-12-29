@@ -219,6 +219,11 @@
          "FromFile": "data/Dialogue/Maisarah/MaisarahMarriageDialogue.json"
       },
       {
+         "LogName": "Include - StringsFromCSFiles",
+         "Action": "Include",
+         "FromFile": "data/Strings/StringsFromCSFiles.json"
+      },
+      {
          "LogName": "Include - Schedule",
          "Action": "Include",
          "FromFile": "data/Schedule.json"

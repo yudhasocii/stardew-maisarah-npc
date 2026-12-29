@@ -12,6 +12,15 @@
                     "Actions": [
                         "AddMail Current Mai.Heart6Invite"
                     ]
+                },
+                "{{ModId}}.MaiHasBaby.CTTrigger":
+                {
+                    "Id": "{{ModId}}.MaiHasBaby.CTTrigger",
+                    "Trigger": "DayStarted",
+                    "Condition": "PLAYER_NPC_RELATIONSHIP Current Maisarah Married, PLAYER_HAS_CHILDREN Current 1",
+                    "Actions": [
+                        "AddConversationTopic Maisarah_MailHasBaby 7"
+                    ]
                 }
             }
         }
