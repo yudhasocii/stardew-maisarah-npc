@@ -778,71 +778,43 @@
 
   "funReturn_Maisarah_message5": "Put this money away before I spend it all, honey.$1#$b#Clint couldn't even stand straight after his third round, yet he still asked me to tell you...$3#$b#'You're the luckiest guy in town, man—I'll happily pay for your next tool upgrade.'$4#$action AddMoney 5000",
 
-  // =====================================================================
-  // CONVERSATION TOPICS — COMMUNITY CENTER
-  // =====================================================================
-
-  "ct.cc_Begin": "I heard some strange noises coming from the old Community Center last night.$0#$b#And I mean *strange*. Not the kind you're thinking of, darling.$1#$b#...Probably. Don't go looking for them.$0",
-
-  "ct.cc_Bus": "The bus to the desert is finally running again.$1#$b#Sandy's been nagging me to visit for months.#$b#Guess I have no excuse to keep her waiting now.$4",
-
-  "ct.cc_Bridge": "The quarry bridge is fixed.$0#$b#Now I get a front-row seat to sweaty men hauling heavy rocks all day.#$b#Best renovation this town's ever had.$4",
-
-  "ct.cc_Complete": "The Community Center actually looks... beautiful now.$1#$b#Didn't think this town had it in them.#$b#Maybe I should stop underestimating people.$4",
-
-  "ct.cc_Boulder": "That giant boulder on the mountain is finally gone.$0#$b#Used to remind me of a few men I know.#$b#Big, stubborn, and impossible to move out of the way.$1",
-
-  "ct.cc_Greenhouse": "They built a greenhouse on your farm?$1#$b#Year-round crops... and year-round excuses for me to visit.#$b#Just an observation, darling.$4",
-
-  "ct.cc_Minecart": "The minecarts are running again.$0#$b#Fast travel. Would've saved me a lot of walking after certain... late-night appointments.$4#$b#Don't ask.$1",
 
   // =====================================================================
-  // CONVERSATION TOPICS — JOJA
+  // CT Maisarah
   // =====================================================================
 
-  "ct.joja_Begin": "So you're really doing this Joja thing, huh?$0#$b#Can't say I hate it. Corporate types usually tip better anyway.$1#$b#At least the place will be cleaner.$0",
+  "Maisarah.engaged": "Well, look who finally decided to share their bed.$1#$b#Honestly, I didn't think anyone could tie you down.$0#$b#Make sure you enjoy your last few days of freedom, darling.$0#$b#You know where to find me if you ever get cold feet.$4",
+  "Maisarah.wedding": "Married life already? You certainly don't waste time.$6#$b#I hope you're getting plenty of... exercise at home.$3#$b#Just don't forget about your favorite neighbor, okay?$0#$b#I'd hate to think I've lost all my charm on you.$4",
+  "Maisarah.divorce": "Back on the market so soon? Color me intrigued.$0#$b#Honestly, I always thought you deserved a little more fun.$1#$b#If you need someone to help take your mind off things...$3#$b#...my door is always unlocked for you, darling.$4",
+  "Maisarah.babyBoy": "A baby boy? Look at you, playing the responsible parent.$1#$b#Bet he's going to grow up just as charming as you are.$0#$b#Let me know if you ever need a break from diaper duty.$0#$b#I'm much better at keeping adults entertained anyway.$4",
+  "Maisarah.babyGirl": "A little girl? Oh, you're going to have your hands full.$1#$b#Make sure you teach her how to wrap people around her finger.$0#$b#And whenever you need a quiet night away from the crib...$0#$b#...you know I'm always happy to keep you company.$4",
+  "Maisarah.luauBest": "I don't know who put what in that Luau soup yesterday...$0#$b#...but one sip seriously had me turned on all afternoon.$4#$b#Didn't realize good cooking could hit quite like that.$3#$b#Think you could help me cool down later tonight?$4",
+  "Maisarah.luauShorts": "I swear, I nearly lost it seeing purple shorts in the soup.$1#$b#Out of all places to find underwear, at the Luau?$6#$b#Honestly though... I feel like I recognize those shorts.$0#$b#I know the exact owner, and it makes this way funnier.$1",
+  "Maisarah.luauPoisoned": "Ugh, that soup smells like a bad night out.$5#$b#I've swallowed plenty of questionable things in my time...$3#$b#...but even I have standards when it comes to my mouth.$0",
 
-  "ct.joja_Complete": "Wait, so all those Joja guys moved in here?$4#$b#Why didn't anyone tell me.#$b#Are any of them... you know. Worth looking at?$3",
+  //Joja route
+  "Maisarah.joja_Greenhouse": "So you paid Joja to patch up that old greenhouse, huh?$0#$b#Nothing quite as attractive as someone who knows how to spend.$1",
+  "Maisarah.joja_Complete": "Look at you, practically buying out the whole valley.$1#$b#Morris looked thrilled, though I doubt he's half as fun as me.$5#$b#Now that your wallet is a little lighter...$0#$b#...let me know if you want a reward that doesn't cost a dime.$4",
 
-  // =====================================================================
-  // CONVERSATION TOPICS — TOWN EVENTS
-  // =====================================================================
+  //Events around town
+  "Maisarah.jojaMartStruckByLightning": "Did you hear that thunder last night? Talk about dramatic.$6#$b#That old JojaMart finally got what was coming to it.$1#$b#Honestly, I love a good storm—it sets such a mood.$0#$b#Makes you want to stay indoors with the right company.$4",
+  "Maisarah.willyBoatRepaired": "So Willy's old boat is finally seaworthy again?$6#$b#I hear tropical weather makes people awfully reckless.$3#$b#Bring me back a souvenir, or better yet, take me along.$4",
+  "Maisarah.leoValleyArrival": "Have you met that little wild boy living in the trees now?$6#$b#Poor kid grew up all alone out on that island.$2#$b#At least he has plenty of people watching out for him here.$1#$b#Still, it reminds me how nice it is not to be lonely.$0",
+  "Maisarah.islandResortUnlocked": "A beach resort on Ginger Island? Now you're speaking my language.$1#$b#Just imagine me lounging in the sun with barely anything on.$0",
+  "Maisarah.UFOLandedOnFarm": "Everyone's whispering about some strange pod on your farm.$6#$b#Whatever's inside, I hope it's friendlier than the locals.$1#$b#If an alien shows up at your door tonight, don't panic.$0#$b#Just send them my way—I know how to handle strangers.$4",
+  "Maisarah.meteoriteLandedOnFarm": "Heard something loud crashed onto your farm last night.$6#$b#Funny, I thought I was the only bombshell around here.$1#$b#Be careful poking around hot rocks in the dark, darling.$0#$b#If you get burned, I'll gladly kiss it better.$4",
+  "Maisarah.owlStatueLandedOnFarm": "A stone owl just appeared out of nowhere on your land?$6#$b#This valley really does have a thing for late-night visitors.$0#$b#Speaking of night owls... I'm usually wide awake past midnight.$1#$b#Swing by if you ever get tired of staring at statues.$4",
+  "Maisarah.railroadEarthquake": "Did you feel the ground shake last night? Nearly knocked me over.$6#$b#Apparently the path up by the railroad is finally clear.$0#$b#There's a quiet spa up there with nice, steamy water.$3#$b#We should test it out together when nobody's around.$4",
+  "Maisarah.witchSlimeHutVisit": "Word gets around fast—did a witch really curse your slimes?$6#$b#Honestly, black slimes sound kind of sleek to me.$0#$b#Just try not to get covered in too much sticky goo.$3#$b#Unless you need someone to help clean you up, of course.$4",
+  "Maisarah.witchCoopVisit": "So a witch flew over your coop and left a dark surprise?$6#$b#I've always had a soft spot for a little midnight magic.$1#$b#Keep an eye on whatever hatches out of that void egg.$0#$b#It might turn out just as wicked as I am.$4",
+  "Maisarah.goldenWitchCoopVisit": "A golden witch visited your farm? Look at you, getting VIP treatment.$6#$b#Guess even magical creatures can't resist your charm.$1#$b#Don't let all that gold go to your head, darling.$0#$b#You still have to work hard to impress me.$4",
+  "Maisarah.fairyFarmVisit": "Your crops grew overnight? Looks like a fairy took a liking to you.$6#$b#Must be nice having magic work in your favor like that.$1#$b#Too bad fairies don't sprinkle dust on my love life.$2#$b#I suppose I'll just have to make my own magic tonight.$4",
 
-  "ct.movieTheater": "So they finally finished that movie theater.$1#$b#Dark room, soft seats... and nobody cares what happens in the back row.#$b#Yeah. I'll be there.$4",
+  "Maisarah.engaged_spouse": "I still catch myself staring at this pendant around my neck.$4#$b#Never thought I'd be the type to settle down with one person.$0#$b#Guess you really know how to ruin a girl's bad reputation.$1#$b#Make sure the wedding night is worth the wait, darling.$3",
+  "Maisarah.wedding_spouse": "Morning, spouse... I could definitely get used to waking up here.$1#$b#Yesterday was sweet, though I'm glad the crowd is finally gone.$0#$b#Now I get to have you all to myself without anyone watching.$3#$b#Come back to bed for five minutes—the crops can wait.$4",
+  "Maisarah.babyBoy_spouse": "Look at our little boy sleeping so peacefully over there.$1#$b#He already has your eyes... and hopefully my charm.$0#$b#Take care of the farm today, I'll watch over our son.$1#$b#Just hurry back tonight so we can get some adult time too.$4",
+  "Maisarah.babyGirl_spouse": "Our little girl is finally resting—she's got a lot of energy.$0#$b#Being a mother feels strange, but seeing her with you makes it real.$4#$b#Go get your chores done, darling. I've got things handled here.$1#$b#Save some of that stamina for me after she falls asleep tonight.$3"
 
-  "ct.pamHouseUpgrade": "So you're the one who bought Pam a house.$4#$b#I should've known. You've got that look...$4#$b#The one that says you do nice things and then act all humble about it.$3#$e#...It's kind of hot, honestly.$4",
-
-  "ct.pamHouseUpgradeAnonymous": "Pam's got a new house and nobody's fessing up.$1#$b#Honey, I know every wallet in this town.$3#$b#And I've got a pretty good idea whose it was.$4",
-
-  "ct.willyCrabs": "Willy's been acting strange. Keeps muttering about crabs.$4#$b#I offered to help him... handle it.#$b#He turned red and walked away. Weird.$1",
-
-  // =====================================================================
-  // CONVERSATION TOPICS — LIFE EVENTS  
-  // =====================================================================
-
-  "ct.wedding": "Someone in town just got married.$1#$b#How romantic.$0#$b#I do love a good wedding.$4#$b#The reception is always the most interesting part.$1",
-
-  "ct.babyBoy": "I heard someone's having a baby boy.$1#$b#A new little man in town.$0#$b#How sweet. The world can always use more of those.$4",
-
-  "ct.babyGirl": "A baby girl in Pelican Town.$1#$b#Welcome to the world, little one.$0#$b#I hope she grows up knowing exactly what she's worth.$4",
-
-  "ct.divorce": "I heard someone got divorced.$2#$b#These things happen.$0#$b#Life's too short to stay somewhere you don't belong.$4",
-
-  // =====================================================================
-  // CONVERSATION TOPICS — FESTIVALS & ACHIEVEMENTS
-  // =====================================================================
-
-  "ct.wonEggHunt": "You won the egg hunt?$1#$b#Look at you, running around in the mud collecting eggs.$4#$b#Surprisingly attractive, honestly.$1",
-
-  "ct.wonGrange": "First place at the Grange Display.$1#$b#Impressive.$0#$b#You're full of surprises, @.$4",
-
-  // =====================================================================
-  // CONVERSATION TOPICS — MISC
-  // =====================================================================
-
-  "ct.GreenRainFinished": "That green rain was something else.$0#$b#I stayed inside all day.$1#$b#Well... mostly inside.$4",
-
-  "ct.Introduction": "New to Pelican Town?$1#$b#You'll fit right in.$0#$b#Everyone here has a story.$4#$b#Mine's just more interesting than most.$1",
 
   // =====================================================================
   // HEART EVENT
@@ -1241,5 +1213,14 @@
   "BabyCT.Elliott": "A new chapter begins in the grand novel of your life, my friend! Heartfelt congratulations to you and the radiant Maisarah!$1",
   "BabyCT.Krobus": "I heard a tiny human has appeared in your house. Congratulations, @—though I will stay in the shadows so I do not startle them.$1",
   "BabyCT.Dwarf": "A baby human? Does it know how to dig for shiny things yet? Either way, congratulations!$1",
-  "BabyCT.Sandy": "A baby?! Oh, how exciting! Give Maisarah a huge kiss from me, honey—and don't forget to visit the desert when you need a break!$1"
+  "BabyCT.Sandy": "A baby?! Oh, how exciting! Give Maisarah a huge kiss from me, honey—and don't forget to visit the desert when you need a break!$1",
+
+  //MAISARAH CT
+  "luauBest": "Whoever spiced up that Luau soup deserves a proper thank-you.$0#$b#One taste and my whole body started feeling warm.$1#$b#Honestly, that broth got me way more turned on than it should.$1#$b#Care to come over later and help me take my mind off it?$1",
+
+  "luauShorts": "I swear, I couldn't stop laughing when those shorts floated up.$1#$b#Purple underwear in the Luau soup? Classic.$1#$b#Funny thing is, I know those exact shorts anywhere.$0#$b#Guess the Mayor really gets around, huh?$1",
+
+  "luauPoisoned": "Ugh, that soup smells like a bad night out.$2#$b#I've swallowed plenty of questionable things in my time, darling...$0#$b#...but even I have standards when it comes to what goes in my mouth.$1#$b#Come on, let's get out of here before anyone gets sick.$0"
+
+
 }

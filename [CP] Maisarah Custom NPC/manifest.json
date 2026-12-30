@@ -26,6 +26,10 @@
     {
        "UniqueID": "Arborsm.ScaleUpUnofficial",
        "IsRequired": true
+    },
+    {
+    "UniqueID": "vl.mct",
+    "IsRequired": false
     }
   ]
 }

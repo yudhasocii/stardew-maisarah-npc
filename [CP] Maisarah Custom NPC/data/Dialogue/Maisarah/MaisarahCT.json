@@ -1,0 +1,57 @@
+{
+  "Changes": [
+    {
+      "LogName": "Maisarah Conversation Topics - Default",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maisarah",
+      "Entries": {
+        "engaged": "{{i18n:Maisarah.engaged}}",
+        "wedding": "{{i18n:Maisarah.wedding}}",
+        "divorce": "{{i18n:Maisarah.divorce}}",
+        "babyBoy": "{{i18n:Maisarah.babyBoy}}",
+        "babyGirl": "{{i18n:Maisarah.babyGirl}}",
+        "luauBest": "{{i18n:Maisarah.luauBest}}",
+        "luauShorts": "{{i18n:Maisarah.luauShorts}}",
+        "luauPoisoned": "{{i18n:Maisarah.luauPoisoned}}",
+        "joja_Greenhouse": "{{i18n:Maisarah.joja_Greenhouse}}",
+        "joja_Complete": "{{i18n:Maisarah.joja_Complete}}",
+        "jojaMartStruckByLightning": "{{i18n:Maisarah.jojaMartStruckByLightning}}",
+        "willyBoatRepaired": "{{i18n:Maisarah.willyBoatRepaired}}",
+        "leoValleyArrival": "{{i18n:Maisarah.leoValleyArrival}}",
+        "islandResortUnlocked": "{{i18n:Maisarah.islandResortUnlocked}}",
+        "UFOLandedOnFarm": "{{i18n:Maisarah.UFOLandedOnFarm}}",
+        "meteoriteLandedOnFarm": "{{i18n:Maisarah.meteoriteLandedOnFarm}}",
+        "owlStatueLandedOnFarm": "{{i18n:Maisarah.owlStatueLandedOnFarm}}",
+        "railroadEarthquake": "{{i18n:Maisarah.railroadEarthquake}}",
+        "witchSlimeHutVisit": "{{i18n:Maisarah.witchSlimeHutVisit}}",
+        "witchCoopVisit": "{{i18n:Maisarah.witchCoopVisit}}",
+        "goldenWitchCoopVisit": "{{i18n:Maisarah.goldenWitchCoopVisit}}",
+        "fairyFarmVisit": "{{i18n:Maisarah.fairyFarmVisit}}"
+      }
+    },
+    {
+      "LogName": "Maisarah Conversation Topics - Engaged",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maisarah",
+      "When": {
+        "Relationship:Maisarah": "Engaged"
+      },
+      "Entries": {
+        "engaged": "{{i18n:Maisarah.engaged_spouse}}"
+      }
+    },
+    {
+      "LogName": "Maisarah Conversation Topics - Spouse",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maisarah",
+      "When": {
+        "Spouse": "Maisarah"
+      },
+      "Entries": {
+        "wedding": "{{i18n:Maisarah.wedding_spouse}}",
+        "babyBoy": "{{i18n:Maisarah.babyBoy_spouse}}",
+        "babyGirl": "{{i18n:Maisarah.babyGirl_spouse}}"
+      }
+    }
+  ]
+}
