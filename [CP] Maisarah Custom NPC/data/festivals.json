@@ -77,9 +77,8 @@
 			{ "Maisarah": "{{i18n:eggfestival.Maisarah}}", 
 			  "Maisarah_y2": "{{i18n:eggfestival.Maisarah_y2}}", 
 			  "Maisarah_spouse": "{{i18n:eggfestival.Maisarah_spouse}}", 
-			  "Maisarah_spouse_y2": "{{i18n:eggfestival.Maisarah_spouse_y2}}", 
+			  "Maisarah_spouse_y2": "{{i18n:eggfestival.Maisarah_spouse_y2}}" 
 			}
-			
 		},
 		{	
 			"LogName": "Flower Dance",

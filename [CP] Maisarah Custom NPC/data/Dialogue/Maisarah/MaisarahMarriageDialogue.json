@@ -5,9 +5,6 @@
       "LogName": "Maisarah Marriage Dialogue",
       "Action": "EditData",
       "Target": "Characters/Dialogue/MarriageDialogueMaisarah",
-       "When": {
-        "Relationship:Maisarah": "Married"
-      },
       "Entries": {
         "SpouseFarmhouseClutter": "{{i18n:SpouseFarmhouseClutter}}",
         "SpouseGiftJealous": "{{i18n:SpouseGiftJealous}}",
@@ -80,6 +77,7 @@
         "Bad_8": "{{i18n:Bad_8}}",
         "Bad_9": "{{i18n:Bad_9}}",
         "spring_1": "{{i18n:spring_1_married}}",
+        "spring_8": "{{i18n:spring_8_married}}",
         "spring_23": "{{i18n:spring_23_spouse}}",
         "summer_1": "{{i18n:summer_1_married}}",
         "summer_8": "{{i18n:summer_8_married}}",

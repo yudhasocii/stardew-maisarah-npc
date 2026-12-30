@@ -1,48 +1,6 @@
 {
   "Maisarah.Name": "Maisarah",
 
-  "SpouseFarmhouseClutter": "Ugh, what is blocking the way?$2#$b#I can't even get to the kitchen like this.$0#$b#Move your junk, honey—or I swear I'll start throwing things.$1",
-  "SpouseGiftJealous": "So you gave a gift to {0}, huh?$5#$b#Hmph. I got a much more expensive gift from another man anyway.$3#$e#Btw, you're sleeping on the couch tonight, hubby.",
-  "Spouse_MonstersInHouse": "Hah... hah... @!$6#$b#There's a monster inside our house, I-I tried to fight it$2#$b#But it just... held me down and did whatever it wanted.$6#$b#I couldn't even move...$2#$b#It's filling me... I still feel it inside.$4",
-  "HitBySlingshot": "Ouch! What the hell, @?!$5#$b#You think shooting me with that thing is gonna turn me on?$a#$b#Try again and I'll break your slingshot over your head.$5",
-  "DumpsterDiveComment": "Ew, @. Seriously?$2",
-  "MovieInvitation": "A movie? Ooh, I love a dark theater, darling.$1#$b#Just make sure you pick a seat in the back row.$4#$b#I get bored easily during the slow parts.$3",
-  "RejectBouquet_NotDatable": "Aw, you're sweet, @. But I'm not the settling-down type.$1#$b#Well... unless you've got a mountain of gold hidden somewhere.$4",
-  "RejectBouquet_NpcAlreadyMarried": "Sorry, honey. I'm already taken by {0}.$1#$b#And I don't share my time for free.$0",
-  "RejectBouquet_AlreadyAccepted_Engaged": "You already gave me a bouquet, silly.$1#$b#Trying to lock me down twice?$4#$b#A girl likes a man who's thorough.$3",
-  "RejectBouquet_AlreadyAccepted_Married": "We're already married, @.$1#$b#You don't need another bouquet to get into my bed.$4#$b#Just bring yourself.$3",
-  "RejectBouquet_AlreadyAccepted": "You already gave me one, sweetheart.$1#$b#I'm yours... for now.$4#$b#Don't push your luck with extra flowers.$3",
-  "RejectBouquet_Divorced": "Oh, back for more?$2#$b#After what happened?$a#$b#Buy me dinner first. A very expensive one.$4#$b#Maybe then I'll consider it.$1",
-  "RejectBouquet_VeryLowHearts": "Whoa, slow down there, farmer boy.$1#$b#You barely even know me.$0#$b#Come back when you actually pique my interest.$3",
-  "RejectBouquet_LowHearts": "A bouquet? For me?$1#$b#Cute. But I need a little more... proof of your devotion first.$0#$b#Earn it, handsome.$4",
-  "RejectMermaidPendant_AlreadyAccepted_Engaged": "You already gave me one of these, @.$1#$b#My finger's already spoken for.$4#$b#Now stop asking before I change my mind.$3",
-  "RejectMermaidPendant_AlreadyAccepted_Married": "We're married, honey. I already said yes.$1#$b#Save the fancy shells for the bedroom.$4#$b#Or better yet, for my next gift.$3",
-  "RejectMermaidPendant_AlreadyAccepted": "I already accepted your pendant, @.$1#$b#What, you forgot?$0#$b#Or are you just trying to get me to say yes again?$4#$b#...Because it's working.$3",
-  "RejectMermaidPendant_Divorced": "Oh, so now you want me back?$5#$b#After everything?$5#$b#Not a chance.$0#$b#Find another girl to put a shell on.$1",
-  "RejectMermaidPendant_NeedHouseUpgrade": "A pendant? Getting serious, huh?$4#$b#I'd love to say yes...$0#$b#But your farmhouse is way too small for me and my wardrobe.$1#$b#Upgrade it first, then ask again.$3",
-  "RejectMermaidPendant_NotDatable": "A shell? Oh, honey...$1#$b#I'm flattered, really.$0#$b#But I'm not looking for commitment.$3#$b#...At least not with you.$4",
-  "RejectMermaidPendant_NpcWithSomeoneElse": "Sorry, @. I'm already engaged to {0}.$1#$b#You snooze, you lose, sweetheart.$0#$b#...Unless you've got a better offer?$4",
-  "RejectMermaidPendant_PlayerWithSomeoneElse": "Um... is this a joke...?$1#$b#Proposing to me...?$1#$b#But you're married to %spouse...?$2#$b#Too bad you can't have two spouses.$4#$b#Take care of %spouse first, then. I'll be waiting~$3",
-  "RejectMermaidPendant_Under8Hearts": "Put that shell away before somebody sees it.#$b#Men hand out shiny promises when they're lonely, @.#$b#Sigh... come back when you actually know who I am off the clock.",
-  "RejectMermaidPendant_Under10Hearts": "A mermaid's pendant...$4#$b#You're serious about this, aren't you?$0#$b#I'm almost there, @. Almost.$3#$b#But if we do this... you're not just marrying a girl. You're marrying my whole life.$2#$b#Give me a little more time. Prove to me you're ready for all of it.$4",
-  "RejectMermaidPendant_Under10Hearts_AskedAgain": "I already told you no, @.$2#$b#Persistence is cute...$0#$b#But I'm not ready to lock myself down.$3#$b#Ask me again when I'm completely yours.$4",
-  "RejectMermaidPendant": "A pendant? For me?$1#$b#You're sweet, @, but I'm not ready for that.$0#$b#My life's a little... complicated right now.$3",
-  "Fair_Judging": "Ooh, look at Lewis judging the grange displays.$1#$b#He's so serious when he's inspecting things.$4#$b#...I wonder if he looks at me like that?$3",
-  "Fair_Judged_PlayerLost_PurpleShorts": "Did you really put Mayor Lewis's purple shorts on display?!$5#$b#Ha! I knew I liked you.$4#$b#You're crazy. I love it.$1",
-  "Fair_Judged_PlayerLost_Skipped": "Skipped the competition, huh?$1#$b#Should've displayed me instead. For a fair price, of course.$4#$b#Guaranteed first place.$3",
-  "Fair_Judged_PlayerLost": "Didn't win first place, huh?$1#$b#Don't worry about it, @.$0#$b#Your display was... cute.$4#$b#But next time, maybe put something a little more... impressive up there.$3",
-  "Fair_Judged_PlayerWon": "First place?$1#$b#I knew it.$0#$b#Talent like that doesn't just come from nowhere.$4#$b#Must be in the blood.$3",
-  "Fair_Judged_": "That was a tough competition.$1#$b#You did your best, right?$0#$b#That's what counts.$4#$b#Now go enjoy the rest of the fair.$1",
-  "FlowerDance_Accept_Roommate": "A dance? Sure, @.$1#$b#As long as you don't step on my feet.$4#$b#Or... maybe I'll step on yours.$3",
-  "FlowerDance_Accept_Spouse": "Of course I'll dance with you, hubby.$1#$b#I want everyone to see us together.$4#$b#And maybe make them jealous.$3",
-  "FlowerDance_Accept": "Dance with you?$1#$b#I thought you'd never ask.$4#$b#Just don't hold back, okay?$3",
-  "FlowerDance_Decline": "Not right now, @.$0#$b#I'm not in the mood to be twirled around.$3#$b#Maybe later, when the music's slower.$4",
-  "WinterStar_GiveGift_Before_Spouse": "Here, hubby. I picked something special just for you.$1#$b#Open it later, okay?$4#$b#When we're alone.$3",
-  "WinterStar_GiveGift_Before": "Hey @! I got you something.$1#$b#Don't open it yet.$0#$b#Wait until the party's over.$4#$b#Trust me, you'll like it.$3",
-  "WinterStar_GiveGift_After_Roommate": "Did you like it?$1#$b#I spent a lot of time picking that out.$4#$b#...Maybe I'll get a bigger gift next year.$3",
-  "WinterStar_GiveGift_After_Spouse": "So, was I a good gift-giver this year, hubby?$1#$b#Open it. I want to see your face.$4#$b#And maybe your gratitude later.$3",
-  "WinterStar_GiveGift_After": "You opened it!$1#$b#What do you think?$0#$b#I'm pretty good at this secret gift thing, huh?$4",
-  "WinterStar_ReceiveGift": "Oh, for me?$1#$b#You didn't have to, @.$0#$b#...But I'm glad you did.$4#$b#Come here, let me say thank you properly.$3",
   // =====================================================================
   // MAISARAH MAIL
   // =====================================================================
@@ -130,6 +88,23 @@
   "winterstar.Maisarah_y2": "The Feast of the Winter Star always makes me feel a little... sentimental.$1#$b#Everyone's so happy and generous.$0#$b#But I have to admit, I'm more curious about what's in the boxes than the actual gifts.$3#$b#Unless... your secret friend is someone interesting.$4",
   "winterstar.Maisarah_spouse": "Hubby, look at all this food!$1#$b#I'm going to eat so much I won't be able to move.$0#$b#But you know what I really want?$3#$b#I want to sneak away from all these people and find somewhere private with you.$4",
   "winterstar.Maisarah_spouse_y2": "Another Winter Star, another year of secrets.$4#$b#I wonder who got me as their secret friend this year...$3#$b#I hope it's someone who knows what I really like.$4#$b#Or maybe I just want to see you get jealous when I open their gift.$1",
+  "Fair_Judging": "Ooh, look at Lewis judging the grange displays.$1#$b#He's so serious when he's inspecting things.$4#$b#...I wonder if he looks at me like that?$3",
+  "Fair_Judged_PlayerLost_PurpleShorts": "Did you really put Mayor Lewis's purple shorts on display?!$5#$b#Ha! I knew I liked you.$4#$b#You're crazy. I love it.$1",
+  "Fair_Judged_PlayerLost_Skipped": "Skipped the competition, huh?$1#$b#Should've displayed me instead. For a fair price, of course.$4#$b#Guaranteed first place.$3",
+  "Fair_Judged_PlayerLost": "Didn't win first place, huh?$1#$b#Don't worry about it, @.$0#$b#Your display was... cute.$4#$b#But next time, maybe put something a little more... impressive up there.$3",
+  "Fair_Judged_PlayerWon": "First place?$1#$b#I knew it.$0#$b#Talent like that doesn't just come from nowhere.$4#$b#Must be in the blood.$3",
+  "Fair_Judged_": "That was a tough competition.$1#$b#You did your best, right?$0#$b#That's what counts.$4#$b#Now go enjoy the rest of the fair.$1",
+  "FlowerDance_Accept_Roommate": "A dance? Sure, @.$1#$b#As long as you don't step on my feet.$4#$b#Or... maybe I'll step on yours.$3",
+  "FlowerDance_Accept_Spouse": "Of course I'll dance with you, hubby.$1#$b#I want everyone to see us together.$4#$b#And maybe make them jealous.$3",
+  "FlowerDance_Accept": "Dance with you?$1#$b#I thought you'd never ask.$4#$b#Just don't hold back, okay?$3",
+  "FlowerDance_Decline": "Not right now, @.$0#$b#I'm not in the mood to be twirled around.$3#$b#Maybe later, when the music's slower.$4",
+
+  "WinterStar_GiveGift_Before_Spouse": "Here, hubby. I picked something special just for you.$1#$b#Open it later, okay?$4#$b#When we're alone.$3",
+  "WinterStar_GiveGift_Before": "Hey @! I got you something.$1#$b#Don't open it yet.$0#$b#Wait until the party's over.$4#$b#Trust me, you'll like it.$3",
+  "WinterStar_GiveGift_After_Roommate": "Did you like it?$1#$b#I spent a lot of time picking that out.$4#$b#...Maybe I'll get a bigger gift next year.$3",
+  "WinterStar_GiveGift_After_Spouse": "So, was I a good gift-giver this year, hubby?$1#$b#Open it. I want to see your face.$4#$b#And maybe your gratitude later.$3",
+  "WinterStar_GiveGift_After": "You opened it!$1#$b#What do you think?$0#$b#I'm pretty good at this secret gift thing, huh?$4",
+  "WinterStar_ReceiveGift": "Oh, for me?$1#$b#You didn't have to, @.$0#$b#...But I'm glad you did.$4#$b#Come here, let me say thank you properly.$3",
 
   // =====================================================================
   // PASIVE-FESTIVALS
@@ -148,6 +123,7 @@
   "sched_desert_festival.007": "Oh! @, you're here!$1#$b#I was just talking to this nice cowboy about... *ahem*... local spices.$0#$b#He says he's looking for some 'extra flavor' tonight. Should I recommend him something?$4",
   "sched_marriage_desert_festival.000": "Hey honey, mind if I sunbathe out here with Uncle Will?$4#$b#Don't worry, I'll behave.$4",
   "sched_marriage_desert_festival.001": "Look at all this!$1#$b#Come on, hubby, spoil me a little?$4#$b#You know you want to see me happy~$3",
+  "sched_marriage_desert_festival.002": "The desert heat is really something, isn't it, honey?$1#$b#Good thing I brought something light to wear.$4#$b#Keep your eyes on me, okay?$3",
   "sched_marriage_desert_festival.003": "hi again babe, I'm just chatting with old friend here.$4#$b#He says he can help you with the race.$1#$b#Want me to ask him for a favor?$3",
   "sched_marriage_desert_festival.004": "Oh, you found me!$1#$b#This is where all the girls hang out.$4#$b#Anyway, rate my outfit, honey—be honest!$3#$b#Does it look good on me, or... too much?$4",
   "sched_marriage_desert_festival.005": "Hey, hubby... I'm gonna be out here until late tonight.$1^Hey, wifey... I'm gonna be out here until late tonight.$1#$b#Got a little meeting with a client.$3#$b#You can head home if you want, or... stay and keep me company?$4#$b#Your choice~$3",
@@ -542,8 +518,38 @@
   "refusal_botherB": "I've already said what I needed to say, babe. Let it go before I decide to lock you out of my room completely...$0",
   
   "breakUp": "Oh, we're done? Alright then, honey. Good luck with your little crops...$3",
+  "RejectBouquet_NotDatable": "Aw, you're sweet, @. But I'm not the settling-down type.$1#$b#Well... unless you've got a mountain of gold hidden somewhere.$4",
+  "RejectBouquet_NpcAlreadyMarried": "Sorry, honey. I'm already taken by {0}.$1#$b#And I don't share my time for free.$0",
+  "RejectBouquet_AlreadyAccepted_Engaged": "You already gave me a bouquet, silly.$1#$b#Trying to lock me down twice?$4#$b#A girl likes a man who's thorough.$3",
+  "RejectBouquet_AlreadyAccepted_Married": "We're already married, @.$1#$b#You don't need another bouquet to get into my bed.$4#$b#Just bring yourself.$3",
+  "RejectBouquet_AlreadyAccepted": "You already gave me one, sweetheart.$1#$b#I'm yours... for now.$4#$b#Don't push your luck with extra flowers.$3",
+  "RejectBouquet_Divorced": "Oh, back for more?$2#$b#After what happened?$a#$b#Buy me dinner first. A very expensive one.$4#$b#Maybe then I'll consider it.$1",
+  "RejectBouquet_VeryLowHearts": "Whoa, slow down there, farmer boy.$1#$b#You barely even know me.$0#$b#Come back when you actually pique my interest.$3",
+  "RejectBouquet_LowHearts": "A bouquet? For me?$1#$b#Cute. But I need a little more... proof of your devotion first.$0#$b#Earn it, handsome.$4",
+
+  "RejectMermaidPendant_AlreadyAccepted_Engaged": "You already gave me one of these, @.$1#$b#My finger's already spoken for.$4#$b#Now stop asking before I change my mind.$3",
+  "RejectMermaidPendant_AlreadyAccepted_Married": "We're married, honey. I already said yes.$1#$b#Save the fancy shells for the bedroom.$4#$b#Or better yet, for my next gift.$3",
+  "RejectMermaidPendant_AlreadyAccepted": "I already accepted your pendant, @.$1#$b#What, you forgot?$0#$b#Or are you just trying to get me to say yes again?$4#$b#...Because it's working.$3",
+  "RejectMermaidPendant_Divorced": "Oh, so now you want me back?$5#$b#After everything?$5#$b#Not a chance.$0#$b#Find another girl to put a shell on.$1",
+  "RejectMermaidPendant_NeedHouseUpgrade": "A pendant? Getting serious, huh?$4#$b#I'd love to say yes...$0#$b#But your farmhouse is way too small for me and my wardrobe.$1#$b#Upgrade it first, then ask again.$3",
+  "RejectMermaidPendant_NotDatable": "A shell? Oh, honey...$1#$b#I'm flattered, really.$0#$b#But I'm not looking for commitment.$3#$b#...At least not with you.$4",
+  "RejectMermaidPendant_NpcWithSomeoneElse": "Sorry, @. I'm already engaged to {0}.$1#$b#You snooze, you lose, sweetheart.$0#$b#...Unless you've got a better offer?$4",
+  "RejectMermaidPendant_PlayerWithSomeoneElse": "Um... is this a joke...?$1#$b#Proposing to me...?$1#$b#But you're married to %spouse...?$2#$b#Too bad you can't have two spouses.$4#$b#Take care of %spouse first, then. I'll be waiting~$3",
+  "RejectMermaidPendant_Under8Hearts": "Put that shell away before somebody sees it.#$b#Men hand out shiny promises when they're lonely, @.#$b#Sigh... come back when you actually know who I am off the clock.",
+  "RejectMermaidPendant_Under10Hearts": "A mermaid's pendant...$4#$b#You're serious about this, aren't you?$0#$b#I'm almost there, @. Almost.$3#$b#But if we do this... you're not just marrying a girl. You're marrying my whole life.$2#$b#Give me a little more time. Prove to me you're ready for all of it.$4",
+  "RejectMermaidPendant_Under10Hearts_AskedAgain": "I already told you no, @.$2#$b#Persistence is cute...$0#$b#But I'm not ready to lock myself down.$3#$b#Ask me again when I'm completely yours.$4",
+  "RejectMermaidPendant": "A pendant? For me?$1#$b#You're sweet, @, but I'm not ready for that.$0#$b#My life's a little... complicated right now.$3",
   
   "AcceptGift_(O)StardropTea": "Mmmhh... is this Stardrop Tea for me, @? You really know how to spoil a high-maintenance girl...$4#$b#This tastes absolutely divine and expensive... Thank you, honey. $1#$b#You might actually win my heart if you keep treating me this well... *giggle*$1",
+
+  "HitBySlingshot": "Ouch! What the hell, @?!$5#$b#You think shooting me with that thing is gonna turn me on?$a#$b#Try again and I'll break your slingshot over your head.$5",
+  "DumpsterDiveComment": "Ew, @. Seriously?$2",
+  "MovieInvitation": "A movie? Ooh, I love a dark theater, darling.$1#$b#Just make sure you pick a seat in the back row.$4#$b#I get bored easily during the slow parts.$3",
+
+  //Marriage
+  "SpouseFarmhouseClutter": "Ugh, what is blocking the way?$2#$b#I can't even get to the kitchen like this.$0#$b#Move your junk, honey—or I swear I'll start throwing things.$1",
+  "SpouseGiftJealous": "So you gave a gift to {0}, huh?$5#$b#Hmph. I got a much more expensive gift from another man anyway.$3#$e#Btw, you're sleeping on the couch tonight, hubby.",
+  "Spouse_MonstersInHouse": "Hah... hah... @!$6#$b#There's a monster inside our house, I-I tried to fight it$2#$b#But it just... held me down and did whatever it wanted.$6#$b#I couldn't even move...$2#$b#It's filling me... I still feel it inside.$4",
 
   "NPC.cs.4481": "Lewis stopped by to help fix the fence this morning.$1#$b#We got a little... distracted halfway through.$4#$b#He always takes good care of his favorite villager~$3",
   "NPC.cs.4474": "Good morning, my love!$h#$b#I was up at the crack of dawn today — fed every single animal myself, didn't miss a soul.$1#$b#Even helped the vet collect from the stallion by hand!$1#$b#The poor man forgot his tool, can you believe that?$4#$b#Lucky for everyone, my hands happened to be free~$3",
@@ -577,7 +583,7 @@
   
   "Rainy_Night_5": "Are you still awake, @...? I can't sleep, the storm is way too loud... $2#$b#My skin feels so warm and restless... #$b#Slide your hands over me and quiet my mind down right now... Mmmhh..~ $4",
   
-  "Indoor_Day_0": "Morning, @. Don't get used to me being this pleasant and sweet before I get my hot coffee... $1",
+  "Indoor_Day_0": "Morning, @.$1#$b#I just brewed some espresso for you, honey.$1#$b#Careful, it's still hot.[(O)253]$4",
   
   "Indoor_Day_1": "The house feels different with you in it, @.$1#$b#Oh—check the mailbox later. I saw Lewis lurking near our fence.$0#$b#Wonder what he wants...$3",
 
@@ -628,43 +634,24 @@
   "NoBed_3": "Ugh... worst sleep of my life, @.$2#$b#My back's killing me.$5#$b#Guess I'll just sleep at my boyfriend's place tonight.$3#$b#He's got a much softer bed... and warmer company.$4",
 
   "Good_0": "Mmmhh... still can't believe a plain farmer like you put a ring on a girl like me.$1#$b#Guess I'm the lucky one, huh?$4",
-
   "Good_1": "My body gets plenty of offers every day, @...$3#$b#But waking up next to you is the only one I actually look forward to.$4",
-
   "Good_2": "Enjoying married life so far, sweetie?$1#$b#Hope my tight outfits and late-night... services... are keeping you satisfied.$4",
-
   "Good_3": "My, my... you look handsome this morning, honey.$1#$b#Careful staring at my chest like that. You'll forget to do your farm work.$4",
-
   "Good_4": "My OnlyFarms just hit a new record today!$1#$b#I'm in such a good mood, @. Ask me for a special reward tonight.$4",
-
   "Good_5": "Mmmhh... you smell like fresh dirt and pure masculinity today, honey.$4#$b#It's making my body feel a little too sensitive...$3",
-
   "Good_6": "Don't worry about the rumors in town, babe.$1#$b#Even if I'm out making gold with other men, you're still the only husband who owns this body for free.$3",
-
   "Good_7": "Did you just drop a massive chest of gold in our house, @?$1#$b#That's the quickest way to make your wife feel loved.$4",
-
   "Good_8": "Let's keep things sweet and smooth, honey.$1#$b#Keep spoiling me with skincare and luxury gifts, and I'll be your perfect, obedient wife.$4",
-
   "Good_9": "Mmmhh... had a very generous client at the Saloon last night, @...$1#$b#Here's a little gold bar from my earnings for the farm budget.$4#$b#Consider it a reward from your favorite girl...%item object 336 1 %%",
-
   "Neutral_0": "Mmmhh... just an ordinary day, huh?$1#$b#Hopefully your farm budget isn't as boring as the weather today, honey.$0",
-
   "Neutral_1": "Nothing exciting today, @.$0#$b#But as long as my skincare budget is secure, I won't complain.$1",
-
   "Neutral_2": "Such a quiet day around the house...$1#$e#Gives me plenty of time to plan my next premium outfit for OnlyFarms... *giggle*$3",
-
   "Neutral_3": "Nothing much to report on my end either, babe.$0#$b#Just counting the gold from my online subscribers.$1",
-
   "Neutral_4": "Same old, same old, @.$0#$b#Hope you're working hard in the fields today. My wardrobe needs a luxury upgrade.$3",
-
   "Neutral_5": "Not every day brings massive profit, honey.$0#$b#This slow day is fine... as long as it's temporary.$1",
-
   "Neutral_6": "Totally uneventful today.$1#$b#Guess my body gets a short break from all those photoshoot sessions.$3",
-
   "Neutral_7": "Just another plain day on the farm.$0#$b#Go hit the rocks in the mine, @. Standing around won't bring us gold.$1",
-
   "Neutral_8": "Nothing special today, honey.$1#$b#Why don't you go buy me some expensive wine from Gus to cheer me up?$3",
-
   "Neutral_9": "An ordinary, peaceful day...$0#$b#Mmmhh, I suppose I can appreciate a calm morning before my busy night schedule.$1",
   
   "Bad_0": "Had a rough day in the mines, @?$2#$b#Don't expect me to comfort you tonight.$3#$b#My premium services are for successful men...$4#$b#...Kidding. Come here, let me hold you.$1",
@@ -690,6 +677,7 @@
    "divorced": "Oh, we're done?$1#$b#Fine by me, sweetheart.$0#$b#Go cry to your crops. I've got plenty of other men waiting to spoil me.$4",
 
   "spring_1_married": "Time flies when I'm busy being spoiled by you.$4#$b#Just make sure you keep up this season too, hubby.$3",
+  "spring_8_married": "This warm spring air is really putting me in a playful mood today, @...$4#$b#Don't wear yourself out on the farm, okay? Save some of that energy for me tonight.$l",
   "spring_12_married": "Egg Festival tomorrow?$1#$b#I'm just worried about my heels in that grass.$0#$b#Still, guys get bored after the hunt and wander into the saloon with cash.$4#$b#Easy money.$3#$b#Don't lose to Abigail again, @.$1",
   "summer_1_married": "Summer is finally here, @. I hope you're ready to hear me complain about the sticky heat ruining my makeup every single day...$1",
   "summer_8_married": "It feels like just yesterday I moved into this farmhouse...$1#$e#Our partnership has been quite profitable so far, honey. Keep up the good work...$0",
@@ -1144,41 +1132,171 @@
   "event_bachelor_nar_021": "*[ANIMATION: Farmer finishes his drink. Sets the glass down. Says nothing.]*",
 
   // CONVERSATION TOPIC (ALL VILLAGERS)
-  "BabyCT.Lewis": "Congratulations on the new addition to the family, @! I stopped by to take a peek—fine, strong features on that little one. Very... distinguished, if I do say so myself.$1#$b#Just keep up the good work raising the next generation of Pelican Town!$1",
-  "BabyCT.Pierre": "Congrats on the baby, @! Uh, I couldn't help but notice the little one doesn't have my hair color... which is great! Totally normal! Heh.$1#$b#Anyway, stop by the shop anytime—baby formula and supplies are on the house this week!$1",
-  "BabyCT.Demetrius": "Fascinating news about the newborn, @. I've been observing the infant's cranial structure and pigmentation—purely from a biological standpoint, of course.$1#$b#The genetic lottery truly works in mysterious ways. Send my warmest regards to Maisarah.$1",
-  "BabyCT.Gus": "Hey, @, congratulations! Maisarah's gonna be a wonderful mother—I always knew she had a big heart.$1#$b#Tell you what, swing by the Saloon tonight and I'll pack up some hearty soup on the house to keep her strength up.$4",
-  "BabyCT.Morris": "Ah, the proud new father. I hear Maisarah finally had the baby.$1#$b#With features that sharp, it's almost a shame the child has to grow up surrounded by turnips and mud. Let me know if you ever want Joja to sponsor a proper upbringing.$3",
-  "BabyCT.Clint": "Oh, hey @... I heard about the baby. Congrats, man.$2#$b#I don't know much about kids, so I can't exactly forge a rattle... but, uh, tell Maisarah I'm really happy for her.$4",
-  "BabyCT.Kent": "Congratulations on the baby, @. Having a child changes everything—gives you something worth protecting every single day.$1#$b#Make sure you cherish these quiet moments while they're still small.$3",
-  "BabyCT.Caroline": "Oh, @, congratulations! A baby at the farm is such wonderful news.$1#$b#Motherhood brings out the sweetest side in everyone. Let me know if Maisarah ever needs someone to watch the little one while she rests!$4",
-  "BabyCT.Robin": "Congrats on the new arrival, @! I'd love to build a custom oak crib for the little tyke if you need one.$1#$b#You know, looking closely at the baby's nose... it actually reminds me a bit of someone in town. Funny how genetics work, huh?$3",
-  "BabyCT.Jodi": "I heard the wonderful news! Congratulations to you and Maisarah, @.$1#$b#Those first few weeks are exhausting, so make sure you're helping out at night—and tell Maisarah she can call me anytime for mom advice.$4",
-  "BabyCT.Marnie": "Aww, a new baby on the farm! Congratulations, @!$1#$b#Mayor Lewis was practically beaming when he announced it at the square this morning. I've never seen him so invested in a newborn before!$3",
-  "BabyCT.Evelyn": "Oh, how lovely! A new little life in the valley always warms my old heart.$1#$b#Please give sweet Maisarah a big hug from me and George, dear.$4",
-  "BabyCT.Pam": "Well, look who's a daddy now! Congrats, kid!$1#$b#Doesn't matter whose name's on the receipt—that kid's gonna grow up tough with a mom like Maisarah. Tell her Auntie Pam's bringing over a celebration gift soon!$3",
-  "BabyCT.Emily": "I'm so happy for you and Maisarah, @! Your baby's aura is already glowing with so much bright energy.$1#$b#I'm sewing a special organic cotton onesie right now—can't wait to drop it off!$4",
-  "BabyCT.Haley": "Wait—Maisarah already had the baby and she STILL looks that good? Honestly, that's kind of unfair.$3#$b#Congrats, I guess! Tell her she totally owes me her post-pregnancy skincare routine.$1",
-  "BabyCT.Abigail": "Whoa, congrats on the kid, @! With Maisarah as a mom, that baby's definitely not gonna grow up boring.$1#$b#Let me know when they're old enough to swing a wooden sword!$3",
-  "BabyCT.Penny": "Congratulations, @. I'm so glad both Maisarah and the baby are healthy and safe.$1#$b#Whenever the little one is ready to learn how to read, there's always a spot waiting at the museum library.$4",
-  "BabyCT.Leah": "Congrats on becoming a parent, @! Nature really has a way of bringing new joy into our lives.$1#$b#I'm carving a little wooden keepsake for the nursery—I'll bring it by soon.$4",
-  "BabyCT.Harvey": "Both mother and baby are in textbook condition, @! You handled the delivery room like a champ.$1#$b#Just make sure Maisarah gets plenty of iron and rest over the next couple of weeks.$3",
-  "BabyCT.Alex": "Hey, congrats on the kid, man! Looks like a future gridball star to me—got those strong genes.$1#$b#Take good care of Maisarah, alright?$4",
-  "BabyCT.Shane": "Uh, congrats on the baby, @. Glad everything went okay with Maisarah.$1#$b#Kids are a lot of work, so... good luck with the sleep schedule.$3",
-  "BabyCT.Sebastian": "Hey, heard you and Maisarah had a kid. Congrats, man.$1#$b#Enjoy the quiet while you still can.$3",
-  "BabyCT.Sam": "Whoa, dude, you're a dad now! That's awesome!$1#$b#Tell Maisarah I'm writing an acoustic lullaby for the little guy right now!$4",
-  "BabyCT.Willy": "Aye, congratulations on the new crewmate, @! Nothing finer than raising a young'un out on the open land.$1#$b#When they're big enough to hold a rod, bring 'em down to the pier.$3",
-  "BabyCT.Linus": "The spirits of the valley rejoice at a new life, my friend. Congratulations to you and Maisarah.$1",
-  "BabyCT.Wizard": "Hmm... a new soul has entered the valley under your roof. I sense an intriguing convergence of energies within the child.$3#$b#Guard them well, @.$1",
-  "BabyCT.George": "Hmph. Another noisy kid in the valley...$2#$b#...Well, at least you're keeping the town alive. Congrats, boy.$1",
-  "BabyCT.Maru": "Congratulations on the baby, @! If you want, I can build a little solar-powered mobile for the crib!$1",
-  "BabyCT.Elliott": "A new chapter begins in the grand novel of your life, my friend! Heartfelt congratulations to you and the radiant Maisarah!$1",
-  "BabyCT.Krobus": "I heard a tiny human has appeared in your house. Congratulations, @—though I will stay in the shadows so I do not startle them.$1",
-  "BabyCT.Dwarf": "A baby human? Does it know how to dig for shiny things yet? Either way, congratulations!$1",
-  "BabyCT.Sandy": "A baby?! Oh, how exciting! Give Maisarah a huge kiss from me, honey—and don't forget to visit the desert when you need a break!$1",
+  // CT BABY BOY
+  "babyBoy.Lewis": "Congratulations on the new addition, @!$1#$b#I stopped by to peek—fine, strong features on that little boy.$1#$b#Very... distinguished, if I do say so myself.$1#$b#Keep up the good work raising the next generation!$1",
 
+  "babyBoy.Pierre": "Congrats on the baby boy, @!$1#$b#Uh, I couldn't help but notice he doesn't have my hair color...$1#$b#Which is great! Totally normal! Heh.$1#$b#Stop by the shop—baby supplies are on the house this week!$1",
+
+  "babyBoy.Demetrius": "Fascinating news about the newborn boy, @.$1#$b#I've been observing his cranial structure and pigmentation—$1#$b#Purely from a biological standpoint, of course.$1#$b#The genetic lottery works in mysterious ways. Send Maisarah my regards.$1",
+
+  "babyBoy.Gus": "Hey, @, congratulations on the baby boy!$1#$b#Maisarah's gonna be a wonderful mother—I always knew she had a big heart.$1#$b#Swing by the Saloon tonight and I'll pack some hearty soup on the house.$4",
+
+  "babyBoy.Morris": "Ah, the proud new father. I hear Maisarah had a boy.$1#$b#With features that sharp, it's a shame he'll grow up surrounded by turnips and mud.$3#$b#Let me know if Joja can sponsor a proper upbringing.$3",
+
+  "babyBoy.Clint": "Oh, hey @... I heard about the baby boy. Congrats, man.$2#$b#I don't know much about kids, can't forge a rattle...$2#$b#But, uh, tell Maisarah I'm really happy for her.$4",
+
+  "babyBoy.Kent": "Congratulations on the baby boy, @.$1#$b#Having a son changes everything—gives you something worth protecting every day.$1#$b#Cherish these quiet moments while he's still small.$3",
+
+  "babyBoy.Caroline": "Oh, @, congratulations on the baby boy!$1#$b#A baby at the farm is such wonderful news.$1#$b#Motherhood brings out the sweetest side in everyone.$1#$b#Let me know if Maisarah ever needs someone to watch the little one!$4",
+
+  "babyBoy.Robin": "Congrats on the new baby boy, @!$1#$b#I'd love to build a custom oak crib for the little guy if you need one.$1#$b#Looking closely at his nose... he reminds me of someone in town.$3#$b#Funny how genetics work, huh?$3",
+
+  "babyBoy.Jodi": "I heard the wonderful news! Congratulations to you and Maisarah, @.$1#$b#Those first few weeks are exhausting, so help out at night!$1#$b#Tell Maisarah she can call me anytime for mom advice.$4",
+
+  "babyBoy.Marnie": "Aww, a new baby boy on the farm! Congratulations, @!$1#$b#Mayor Lewis was practically beaming when he announced it this morning.$3#$b#I've never seen him so invested in a newborn before!$3",
+
+  "babyBoy.Evelyn": "Oh, how lovely! A new little boy in the valley always warms my old heart.$1#$b#Please give sweet Maisarah a big hug from me and George, dear.$4",
+
+  "babyBoy.Pam": "Well, look who's a daddy now! Congrats, kid!$1#$b#Doesn't matter whose name's on the receipt—that boy's gonna grow up tough.$1#$b#Tell Maisarah Auntie Pam's bringing a celebration gift soon!$3",
+
+  "babyBoy.Emily": "I'm so happy for you and Maisarah, @!$1#$b#Your baby boy's aura is already glowing with so much bright energy.$1#$b#I'm sewing a special organic cotton onesie—can't wait to drop it off!$4",
+
+  "babyBoy.Haley": "Wait—Maisarah already had the baby boy and she STILL looks that good?$3#$b#Honestly, that's kind of unfair.$3#$b#Congrats, I guess! Tell her she owes me her skincare routine.$1",
+
+  "babyBoy.Abigail": "Whoa, congrats on the baby boy, @!$1#$b#With Maisarah as a mom, that little guy's definitely not gonna grow up boring.$1#$b#Let me know when he's old enough to swing a wooden sword!$3",
+
+  "babyBoy.Penny": "Congratulations, @. I'm so glad both Maisarah and the baby boy are healthy and safe.$1#$b#Whenever he's ready to learn how to read, the museum library has a spot waiting.$4",
+
+  "babyBoy.Leah": "Congrats on becoming a parent, @!$1#$b#Nature really has a way of bringing new joy into our lives.$1#$b#I'm carving a little wooden keepsake for the nursery—I'll bring it by soon.$4",
+
+  "babyBoy.Harvey": "Both mother and baby boy are in textbook condition, @!$1#$b#You handled the delivery room like a champ.$1#$b#Make sure Maisarah gets plenty of iron and rest over the next few weeks.$3",
+
+  "babyBoy.Alex": "Hey, congrats on the baby boy, man!$1#$b#Looks like a future gridball star to me—got those strong genes.$1#$b#Take good care of Maisarah, alright?$4",
+
+  "babyBoy.Shane": "Uh, congrats on the baby boy, @.$1#$b#Glad everything went okay with Maisarah.$1#$b#Kids are a lot of work, so... good luck with the sleep schedule.$3",
+
+  "babyBoy.Sebastian": "Hey, heard you and Maisarah had a baby boy. Congrats, man.$1#$b#Enjoy the quiet while you still can.$3",
+
+  "babyBoy.Sam": "Whoa, dude, you're a dad now! A little boy! That's awesome!$1#$b#Tell Maisarah I'm writing an acoustic lullaby for the little guy right now!$4",
+
+  "babyBoy.Willy": "Aye, congratulations on the new crewmate, @!$1#$b#Nothing finer than raising a young lad out on the open land.$1#$b#When he's big enough to hold a rod, bring 'em down to the pier.$3",
+
+  "babyBoy.Linus": "The spirits of the valley rejoice at a new life, my friend.$1#$b#Congratulations to you and Maisarah on the boy.$1",
+
+  "babyBoy.Wizard": "Hmm... a new soul has entered the valley under your roof.$3#$b#I sense an intriguing convergence of energies within the boy.$3#$b#Guard him well, @.$1",
+
+  "babyBoy.George": "Hmph. Another noisy kid in the valley...$2#$b#...Well, at least you're keeping the town alive.$2#$b#Congrats on the boy.$1",
+
+  "babyBoy.Maru": "Congratulations on the baby boy, @!$1#$b#If you want, I can build a little solar-powered mobile for his crib!$1",
+
+  "babyBoy.Elliott": "A new chapter begins in the grand novel of your life, my friend!$1#$b#Heartfelt congratulations to you and the radiant Maisarah on your son!$1",
+
+  "babyBoy.Krobus": "I heard a tiny human boy has appeared in your house.$1#$b#Congratulations, @—though I'll stay in the shadows so I don't startle him.$1",
+
+  "babyBoy.Dwarf": "A baby human boy?$1#$b#Does he know how to dig for shiny things yet?$1#$b#Either way, congratulations!$1",
+
+  "babyBoy.Sandy": "A baby boy?! Oh, how exciting!$1#$b#Give Maisarah a huge kiss from me, honey—$1#$b#And don't forget to visit the desert when you need a break!$1",
+
+  // GIL
+  "babyBoy.Gil": "Heard you had a boy, @.$1#$b#About time someone around here raised a real adventurer.$1#$b#Bring him by the guild when he can hold a sword.$3",
+
+  "babyGirl.Gil": "A baby girl, huh?$1#$b#Well, don't let Marlon tell you girls can't fight.$1#$b#She'll be tougher than half the guild if she takes after Mai.$3",
+
+  // MARLON
+  "babyBoy.Marlon": "Congratulations on the boy, @.$1#$b#A son is a shield for the family.$3#$b#Teach him to be strong—but also gentle.$1#$b#The valley needs more men like that.$1",
+
+  "babyGirl.Marlon": "A daughter...$1#$b#I've seen many things in my years, @.$0#$b#But a little girl's smile can disarm even the toughest warrior.$4#$b#Protect her well.$1",
+
+  // MR. QI
+  "babyBoy.Mr.Qi": "A new player has entered the game, @.$3#$b#A boy... interesting.$1#$b#Every child is a gamble—some win big, some lose everything.$3#$b#Let's see what hand he's dealt.$1",
+
+  "babyGirl.Mr.Qi": "A daughter, you say?$3#$b#The house always wins, @... but a daughter might change the odds.$1#$b#I'll be watching her future with great interest.$3#$b#Don't disappoint me.$1",
+
+  // VINCENT
+  "babyBoy.Vincent": "Whoa, a baby boy?!$1#$b#Does he like dinosaurs yet?$1#$b#I can show him my toy dinosaur when he's bigger!$4#$b#Congrats, @!$1",
+
+  "babyGirl.Vincent": "A baby girl!$1#$b#She's gonna be so cute!$1#$b#Can I show her my dinosaur too?$4#$b#Girls can like dinosaurs too, right?$1#$b#Congrats!$1",
+
+  // JAS
+  "babyBoy.Jas": "A little boy...$1#$b#I hope he's nice.$0#$b#I can give him one of my dolls to play with.$1#$b#...Wait, do boys like dolls?$4#$b#Congrats anyway!$1",
+
+  "babyGirl.Jas": "A baby girl!$1#$b#Now I have someone to play dolls with!$4#$b#I'll bring my favorite one over soon.$1#$b#Congrats, @.$1",
+
+  // LEO
+  "babyBoy.Leo": "A new little brother for the valley?$1#$b#The parrots told me!$1#$b#He will grow up strong, like a tree.$3#$b#Congrats, @.$4",
+
+  "babyGirl.Leo": "A little girl...$1#$b#The forest spirits are singing today.$1#$b#She will be gentle and brave, I can tell.$3#$b#Take good care of her.$4",
+
+  // GUNTHER
+  "babyBoy.Gunther": "Congratulations on the boy, @.$1#$b#A new resident of the valley is always of interest to the museum.$1#$b#I hope he'll grow up to appreciate history and art.$3#$b#Bring him by sometime.$1",
+
+  "babyGirl.Gunther": "A daughter, @?$1#$b#Splendid.$1#$b#I do hope she'll inherit your curiosity.$3#$b#The museum has plenty of treasures for young minds.$1#$b#Congrats.$1",
+
+  "babyGirl.Lewis": "Congratulations on the new addition, @!$1#$b#A little girl... with her mother's eyes, no doubt.$1#$b#I stopped by to pay my respects—she's going to be a heartbreaker.$1#$b#Just keep an eye on the boys around town when she grows up!$1",
+
+  "babyGirl.Pierre": "Congrats on the baby girl, @!$1#$b#Wait... she doesn't look anything like me. Not that I was expecting her to!$1#$b#Heh... anyway, baby supplies are on the house this week!$1#$b#Come by whenever you need anything.$1",
+
+  "babyGirl.Demetrius": "Fascinating news about the newborn girl, @.$1#$b#I've been analyzing her eye pigmentation and tiny hands.$1#$b#Purely scientific curiosity, of course.$1#$b#The genetic expression is quite... intriguing. Give Maisarah my regards.$1",
+
+  "babyGirl.Gus": "Hey, @, congratulations on the little girl!$1#$b#A baby girl on the farm—Maisarah must be over the moon.$1#$b#Here, I'll set aside some fresh bread and soup for you both tonight.$4#$b#Stop by the Saloon when you get a chance!$1",
+
+  "babyGirl.Morris": "Ah, a daughter. My congratulations, @.$1#$b#Such delicate features—a shame she'll be raised in the dirt.$3#$b#If you ever want her to have a proper education, Joja would be happy to sponsor.$3#$b#Think about it.$1",
+
+  "babyGirl.Clint": "Oh, hey @... I heard about the baby girl. Congrats, man.$2#$b#I'm not good with kids, so I can't make her anything special...$2#$b#But, uh, tell Maisarah I said congrats.$4",
+
+  "babyGirl.Kent": "Congratulations on the baby girl, @.$1#$b#Having a daughter makes you want to protect her from everything.$1#$b#Even the things you can't see coming.$3#$b#Cherish every moment while she's little.$1",
+
+  "babyGirl.Caroline": "Oh, @, congratulations on your baby girl!$1#$b#A little princess in the valley—how wonderful!$1#$b#Motherhood brings out such a warm side in everyone.$1#$b#Let me know if Maisarah needs a break or someone to talk to.$4",
+
+  "babyGirl.Robin": "Congrats on the new baby girl, @!$1#$b#A little girl means lots of pink and dolls...$1#$b#I'd be happy to build a little wooden cradle if you need one!$1#$b#By the way, she has a cute nose—looks a bit familiar.$3",
+
+  "babyGirl.Jodi": "I heard the wonderful news! A little girl!$1#$b#Congratulations to you and Maisarah, @.$1#$b#Having a daughter is such a blessing.$1#$b#Tell Maisarah she can call me anytime for advice—I've raised two!$4",
+
+  "babyGirl.Marnie": "Aww, a little girl on the farm!$1#$b#Congratulations, @! Mayor Lewis was practically glowing when he mentioned her this morning.$3#$b#He's never this excited about newborns...$3#$b#I wonder why!$1",
+
+  "babyGirl.Evelyn": "Oh, a little girl! How wonderful!$1#$b#A new life in the valley is always a joy.$1#$b#Please give sweet Maisarah a big hug from me and George.$4#$b#And tell her to rest well!$1",
+
+  "babyGirl.Pam": "Well, look who's a dad to a little girl! Congrats, kid!$1#$b#Better get a shotgun ready for when she grows up.$1#$b#With a mom like Maisarah, she'll have all the boys wrapped around her finger in no time.$3#$b#Auntie Pam's gotta spoil her a little!$1",
+
+  "babyGirl.Emily": "I'm so happy for you and Maisarah, @!$1#$b#Your baby girl's aura is so bright and pure.$1#$b#I'm already designing a little bow and a tiny outfit for her!$4#$b#Can't wait to meet her properly!$1",
+
+  "babyGirl.Haley": "Wait—you had a baby girl and Maisarah STILL looks that good?$3#$b#That's just not fair!$3#$b#Anyway, congrats!$1#$b#Tell her I'll babysit... if she lets me dress the kid up.$1",
+
+  "babyGirl.Abigail": "Whoa, congrats on the baby girl, @!$1#$b#A little girl is gonna be so much fun.$1#$b#I can teach her how to play with swords and explore caves!$3#$b#...What? Girls can do that too!$1",
+
+  "babyGirl.Penny": "Congratulations, @. I'm so glad both Maisarah and the little girl are safe.$1#$b#Whenever she's old enough, the library has plenty of stories waiting for her.$4#$b#She'll love it there.$1",
+
+  "babyGirl.Leah": "Congrats on the baby girl, @!$1#$b#A new life brings so much light to a home.$1#$b#I'm carving a small wooden bunny for her nursery—I'll bring it over soon.$4",
+
+  "babyGirl.Harvey": "Both mother and baby girl are in perfect health, @!$1#$b#You did great in the delivery room.$1#$b#Make sure Maisarah gets plenty of rest and iron in the coming weeks.$3#$b#And don't forget to take care of yourself too.$1",
+
+  "babyGirl.Alex": "Hey, congrats on the baby girl, man!$1#$b#A little girl, huh?$1#$b#She's gonna be the most protected kid in town with you around.$4#$b#Take good care of Maisarah too, alright?$1",
+
+  "babyGirl.Shane": "Uh, congrats on the baby girl, @.$1#$b#I hope she inherits Maisarah's spirit...$1#$b#She's gonna need it to deal with life.$3#$b#And good luck with the lack of sleep.$1",
+
+  "babyGirl.Sebastian": "Hey, heard you had a baby girl. Congrats, man.$1#$b#A girl... that means you'll have to deal with her boyfriends someday.$3#$b#Enjoy the quiet while she's still small.$1",
+
+  "babyGirl.Sam": "Whoa, you have a daughter now! That's amazing!$1#$b#I'm gonna write the cutest lullaby for her!$4#$b#Tell Maisarah I'll play it for the little one soon!$1",
+
+  "babyGirl.Willy": "Aye, a little lass on the farm! Congratulations, @!$1#$b#Nothing warms the heart like a young one asking about the sea.$1#$b#When she's ready, I'll show her how to hold a fishing rod.$3",
+
+  "babyGirl.Linus": "The valley spirits smile upon new life, my friend.$1#$b#A daughter is a blessing.$1#$b#May she grow up strong, kind, and free.$1",
+
+  "babyGirl.Wizard": "Hmm... a new female soul has entered the valley.$3#$b#I sense a gentle yet potent magic in her.$3#$b#Guard her well, @.$1#$b#She carries an old resonance.$1",
+
+  "babyGirl.George": "Hmph. Another kid making noise...$2#$b#Well, a little girl might bring some softness to this place.$2#$b#Congrats, boy.$1",
+
+  "babyGirl.Maru": "Congratulations on the baby girl, @!$1#$b#If you want, I can build her a little star projector for the nursery!$1#$b#She'll love the lights.$4",
+
+  "babyGirl.Elliott": "A daughter! Oh, how poetic!$1#$b#A new Muse has arrived in the valley!$1#$b#Heartfelt congratulations to you and the radiant Maisarah!$1#$b#May she inspire many stories.$4",
+
+  "babyGirl.Krobus": "I heard a tiny human girl is now in your house.$1#$b#Congratulations, @. I will stay in the shadows so I don't scare her.$1#$b#...Though I wonder what she sounds like.$1",
+
+  "babyGirl.Dwarf": "A little human girl?$1#$b#Does she know how to dig for shiny things?$1#$b#If not, I can teach her!$4#$b#Congratulations.$1",
+
+  "babyGirl.Sandy": "A baby girl?! Oh, how exciting!$1#$b#Give Maisarah a big kiss from me!$1#$b#And bring the little one to the desert sometime—the warmth is good for growing kids.$4#$b#See you soon!$1",
   // =====================================================================
-  // CT Maisarah
+  // MAISARAH CT
   // =====================================================================
 
   "Maisarah.engaged": "Well, look who finally decided to share their bed.$1#$b#Honestly, I didn't think anyone could tie you down.$0#$b#Make sure you enjoy your last few days of freedom, darling.$0#$b#You know where to find me if you ever get cold feet.$4",
@@ -1189,6 +1307,10 @@
   "Maisarah.luauBest": "I don't know who put what in that Luau soup yesterday...$0#$b#...but one sip seriously had me turned on all afternoon.$4#$b#Didn't realize good cooking could hit quite like that.$3#$b#Think you could help me cool down later tonight?$4",
   "Maisarah.luauShorts": "I swear, I nearly lost it seeing purple shorts in the soup.$1#$b#Out of all places to find underwear, at the Luau?$6#$b#Honestly though... I feel like I recognize those shorts.$0#$b#I know the exact owner, and it makes this way funnier.$1",
   "Maisarah.luauPoisoned": "Ugh, that soup smells like a bad night out.$5#$b#I've swallowed plenty of questionable things in my time...$3#$b#...but even I have standards when it comes to my mouth.$0",
+  "Maisarah.engaged_spouse": "I still catch myself staring at this pendant around my neck.$4#$b#Never thought I'd be the type to settle down with one person.$0#$b#Guess you really know how to ruin a girl's bad reputation.$1#$b#Make sure the wedding night is worth the wait, darling.$3",
+  "Maisarah.wedding_spouse": "Morning, spouse... I could definitely get used to waking up here.$1#$b#Yesterday was sweet, though I'm glad the crowd is finally gone.$0#$b#Now I get to have you all to myself without anyone watching.$3#$b#Come back to bed for five minutes—the crops can wait.$4",
+  "Maisarah.babyBoy_spouse": "Mmm... our little boy is just too cute, isn't he?$1#$b#He already has your eyes... and hopefully my charm.$0#$b#I can't wait to see what kind of trouble he gets into.$4#$b#For now, though... I'm all yours, hubby.$3",
+  "Maisarah.babyGirl_spouse": "Our little girl is finally resting—she's got a lot of energy.$0#$b#Being a mother feels strange, but seeing her with you makes it real.$4#$b#Go get your chores done, darling. I've got things handled here.$1#$b#Save some of that stamina for me after she falls asleep tonight.$3",
 
   //Joja route
   "Maisarah.joja_Greenhouse": "So you paid Joja to patch up that old greenhouse, huh?$0#$b#Nothing quite as attractive as someone who knows how to spend.$1",
@@ -1206,10 +1328,5 @@
   "Maisarah.witchSlimeHutVisit": "Word gets around fast—did a witch really curse your slimes?$6#$b#Honestly, black slimes sound kind of sleek to me.$0#$b#Just try not to get covered in too much sticky goo.$3#$b#Unless you need someone to help clean you up, of course.$4",
   "Maisarah.witchCoopVisit": "So a witch flew over your coop and left a dark surprise?$6#$b#I've always had a soft spot for a little midnight magic.$1#$b#Keep an eye on whatever hatches out of that void egg.$0#$b#It might turn out just as wicked as I am.$4",
   "Maisarah.goldenWitchCoopVisit": "A golden witch visited your farm? Look at you, getting VIP treatment.$6#$b#Guess even magical creatures can't resist your charm.$1#$b#Don't let all that gold go to your head, darling.$0#$b#You still have to work hard to impress me.$4",
-  "Maisarah.fairyFarmVisit": "Your crops grew overnight? Looks like a fairy took a liking to you.$6#$b#Must be nice having magic work in your favor like that.$1#$b#Too bad fairies don't sprinkle dust on my love life.$2#$b#I suppose I'll just have to make my own magic tonight.$4",
-
-  "Maisarah.engaged_spouse": "I still catch myself staring at this pendant around my neck.$4#$b#Never thought I'd be the type to settle down with one person.$0#$b#Guess you really know how to ruin a girl's bad reputation.$1#$b#Make sure the wedding night is worth the wait, darling.$3",
-  "Maisarah.wedding_spouse": "Morning, spouse... I could definitely get used to waking up here.$1#$b#Yesterday was sweet, though I'm glad the crowd is finally gone.$0#$b#Now I get to have you all to myself without anyone watching.$3#$b#Come back to bed for five minutes—the crops can wait.$4",
-  "Maisarah.babyBoy_spouse": "Look at our little boy sleeping so peacefully over there.$1#$b#He already has your eyes... and hopefully my charm.$0#$b#Take care of the farm today, I'll watch over our son.$1#$b#Just hurry back tonight so we can get some adult time too.$4",
-  "Maisarah.babyGirl_spouse": "Our little girl is finally resting—she's got a lot of energy.$0#$b#Being a mother feels strange, but seeing her with you makes it real.$4#$b#Go get your chores done, darling. I've got things handled here.$1#$b#Save some of that stamina for me after she falls asleep tonight.$3"
+  "Maisarah.fairyFarmVisit": "Your crops grew overnight? Looks like a fairy took a liking to you.$6#$b#Must be nice having magic work in your favor like that.$1#$b#Too bad fairies don't sprinkle dust on my love life.$2#$b#I suppose I'll just have to make my own magic tonight.$4"
 }

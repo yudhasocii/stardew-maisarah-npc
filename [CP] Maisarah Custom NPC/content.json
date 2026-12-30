@@ -334,7 +334,7 @@
             "rain.001": "{{i18n:sched_rain.001}}",
             "green_rain.000": "{{i18n:sched_green_rain.000}}",
             "green_rain.001": "{{i18n:sched_green_rain.001}}",
-            "aerobics.Maisarah": "{{i18n:Random:sched_aerobics.{{000, 001, 002, 003, 004}}}}",
+            "aerobics.Maisarah": "{{i18n:sched_aerobics.{{Random: 000, 001, 002, 003, 004}}}}",
             "spring.000": "{{i18n:sched_spring.000}}",
             "spring.001": "{{i18n:sched_spring.001}}",
             "hospital.Maisarah.000": "{{i18n:sched_hospital.Maisarah.000}}",

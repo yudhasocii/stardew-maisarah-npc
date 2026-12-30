@@ -72,229 +72,261 @@
                 "Maisarah_Heart8Manor": "{{i18n:Maisarah.Maisarah_Heart8Manor}}"
             }
         },
-        {
+                {
             "Action": "EditData",
             "Target": "Characters/Dialogue/Lewis",
+            "When": { "Spouse": "Maisarah" },
             "Entries": {
-                "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Lewis}}"
+                "babyBoy": "{{i18n:babyBoy.Lewis}}"
             }
         },
         {
             "Action": "EditData",
             "Target": "Characters/Dialogue/Pierre",
+            "When": { "Spouse": "Maisarah" },
             "Entries": {
-              "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Pierre}}"
+                "babyBoy": "{{i18n:babyBoy.Pierre}}"
             }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Demetrius",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Demetrius}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Demetrius",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Demetrius}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Gus",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Gus}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Gus",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Gus}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/MorrisTod",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Morris}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/MorrisTod",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Morris}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Clint",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Clint}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Clint",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Clint}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Kent",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Kent}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Kent",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Kent}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Caroline",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Caroline}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Caroline",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Caroline}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Robin",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Robin}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Robin",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Robin}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Jodi",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Jodi}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Jodi",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Jodi}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Marnie",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Marnie}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Marnie",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Marnie}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Evelyn",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Evelyn}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Evelyn",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Evelyn}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Pam",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Pam}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Pam",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Pam}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Emily",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Emily}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Emily",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Emily}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Haley",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Haley}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Haley",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Haley}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Abigail",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Abigail}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Abigail",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Abigail}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Penny",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Penny}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Penny",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Penny}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Leah",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Leah}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Leah",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Leah}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Harvey",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Harvey}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Harvey",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Harvey}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Alex",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Alex}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Alex",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Alex}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Shane",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Shane}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Shane",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Shane}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Sebastian",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Sebastian}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Sebastian",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Sebastian}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Sam",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Sam}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Sam",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Sam}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Willy",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Willy}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Willy",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Willy}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Linus",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Linus}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Linus",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Linus}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Wizard",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Wizard}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Wizard",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Wizard}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/George",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.George}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/George",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.George}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Maru",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Maru}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Maru",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Maru}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Elliott",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Elliott}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Elliott",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Elliott}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Krobus",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Krobus}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Krobus",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Krobus}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Dwarf",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Dwarf}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Dwarf",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Dwarf}}"
+            }
         },
         {
-          "Action": "EditData",
-          "Target": "Characters/Dialogue/Sandy",
-          "Entries": {
-            "{{ModId}}_MaiHasBaby": "{{i18n:BabyCT.Sandy}}"
-          }
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Sandy",
+            "When": { "Spouse": "Maisarah" },
+            "Entries": {
+                "babyBoy": "{{i18n:babyBoy.Sandy}}"
+            }
         }
     ]
 }
