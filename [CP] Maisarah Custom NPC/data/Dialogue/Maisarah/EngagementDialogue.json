@@ -1,8 +1,0 @@
-{
-  "Action": "EditData",
-  "Target": "Data/EngagementDialogue",
-  "Entries": {
-    "Maisarah0": "{{i18n:engagement.0}}",
-    "Maisarah1": "{{i18n:engagement.1}}"
-  }
-}

@@ -1,15 +1,11 @@
 {
   "Changes": [
     {
-      "LogName": "Maisarah Conversation Topics - Default",
+      "LogName": "Maisarah Conversation Topics - General Events",
       "Action": "EditData",
       "Target": "Characters/Dialogue/Maisarah",
       "Entries": {
-        "engaged": "{{i18n:Maisarah.engaged}}",
-        "wedding": "{{i18n:Maisarah.wedding}}",
         "divorce": "{{i18n:Maisarah.divorce}}",
-        "babyBoy": "{{i18n:Maisarah.babyBoy}}",
-        "babyGirl": "{{i18n:Maisarah.babyGirl}}",
         "luauBest": "{{i18n:Maisarah.luauBest}}",
         "luauShorts": "{{i18n:Maisarah.luauShorts}}",
         "luauPoisoned": "{{i18n:Maisarah.luauPoisoned}}",
@@ -30,7 +26,21 @@
       }
     },
     {
-      "LogName": "Maisarah Conversation Topics - Engaged",
+      "LogName": "Maisarah Conversation Topics - Other Villagers Relationship",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maisarah",
+      "When": {
+        "Relationship:Maisarah |contains=Engaged, Married": false
+      },
+      "Entries": {
+        "engaged": "{{i18n:Maisarah.engaged}}",
+        "wedding": "{{i18n:Maisarah.wedding}}",
+        "babyBoy": "{{i18n:Maisarah.babyBoy}}",
+        "babyGirl": "{{i18n:Maisarah.babyGirl}}"
+      }
+    },
+    {
+      "LogName": "Maisarah Conversation Topics - Engaged to Maisarah",
       "Action": "EditData",
       "Target": "Characters/Dialogue/Maisarah",
       "When": {
@@ -41,13 +51,14 @@
       }
     },
     {
-      "LogName": "Maisarah Conversation Topics - Spouse",
+      "LogName": "Maisarah Conversation Topics - Married to Maisarah",
       "Action": "EditData",
       "Target": "Characters/Dialogue/Maisarah",
       "When": {
-        "Spouse": "Maisarah"
+        "Relationship:Maisarah": "Married"
       },
       "Entries": {
+        "engaged": "{{i18n:Maisarah.wedding_spouse}}",
         "wedding": "{{i18n:Maisarah.wedding_spouse}}",
         "babyBoy": "{{i18n:Maisarah.babyBoy_spouse}}",
         "babyGirl": "{{i18n:Maisarah.babyGirl_spouse}}"

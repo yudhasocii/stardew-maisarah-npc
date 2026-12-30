@@ -13,6 +13,16 @@
         "NPC.cs.4463": "{{i18n:NPC.cs.4463}}",
         "MultiplePetBowls_watered": "{{i18n:MultiplePetBowls_watered}}"
       }
+    },
+
+    //Dialogue for accepting pendant
+    {
+      "LogName": "Maisarah Engaged String",
+      "Action": "EditData",
+      "Target": "Strings/StringsFromCSFiles",
+      "Entries": {
+        "Maisarah_Engaged": "{{i18n:Maisarah_Engaged}}"
+      }
     }
   ]
 }

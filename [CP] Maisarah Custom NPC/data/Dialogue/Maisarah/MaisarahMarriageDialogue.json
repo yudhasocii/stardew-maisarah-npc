@@ -95,8 +95,6 @@
         "spouseRoom_Maisarah": "{{i18n:spouseRoom_Maisarah}}",
         "funLeave_Maisarah": "{{i18n:funLeave_Maisarah.000}}",
         "funReturn_Maisarah": "{{i18n:{{Random:funReturn_Maisarah_solo1, funReturn_Maisarah_solo2, funReturn_Maisarah_solo3, funReturn_Maisarah_solo4, funReturn_Maisarah_solo5, funReturn_Maisarah_solo6, funReturn_Maisarah_solo7, funReturn_Maisarah_solo8, funReturn_Maisarah_solo9, funReturn_Maisarah_solo10, funReturn_Maisarah_group1, funReturn_Maisarah_group2, funReturn_Maisarah_group3, funReturn_Maisarah_group4, funReturn_Maisarah_group5, funReturn_Maisarah_group6, funReturn_Maisarah_group7, funReturn_Maisarah_group8, funReturn_Maisarah_group9, funReturn_Maisarah_group10, funReturn_Maisarah_loreRaw1, funReturn_Maisarah_loreRaw2, funReturn_Maisarah_loreRaw3, funReturn_Maisarah_annoyed1, funReturn_Maisarah_annoyed2, funReturn_Maisarah_annoyed3, funReturn_Maisarah_annoyed4, funReturn_Maisarah_annoyed5, funReturn_Maisarah_message1, funReturn_Maisarah_message2, funReturn_Maisarah_message3, funReturn_Maisarah_message4, funReturn_Maisarah_message5}}}}"
-
-
       }
     }
   ]

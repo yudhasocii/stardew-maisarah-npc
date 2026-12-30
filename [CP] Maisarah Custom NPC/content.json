@@ -22,7 +22,7 @@
       {
          "LogName": "Blank JSON load",
          "Action": "Load",
-         "Target": "Characters/Dialogue/Maisarah, Characters/schedules/Maisarah, Strings/schedules/Maisarah, Characters/Dialogue/MarriageDialogueMaisarah",
+         "Target": "Characters/Dialogue/Maisarah, Characters/schedules/Maisarah, Strings/Schedules/Maisarah, Characters/Dialogue/MarriageDialogueMaisarah",
          "FromFile": "data/Blank.json"
       },
       {
@@ -199,6 +199,11 @@
          "FromFile": "data/Buffs.json"
       },
       {
+         "LogName": "Include - Maisarah CT",
+         "Action": "Include",
+         "FromFile": "data/Dialogue/Maisarah/MaisarahCT.json"
+      },
+      {
          "LogName": "Include - NPC CT",
          "Action": "Include",
          "FromFile": "data/Dialogue/VillagersCT.json"
@@ -302,17 +307,9 @@
       // MISC
       // =====================================================================
       {
-         "LogName": "Maisarah Engaged String",
-         "Action": "EditData",
-         "Target": "Strings/StringsFromCSFiles",
-         "Entries": {
-            "Maisarah_Engaged": "{{i18n:Maisarah_Engaged}}"
-         }
-      },
-      {
       "LogName": "Maisarah Spouse Room Strings",
 		"Action": "EditData",
-		"Target": "strings/StringsFromMaps",
+		"Target": "Strings/StringsFromMaps",
 		"Entries": {
 			"MaisarahRoom.1": "{{i18n:MaisarahRoom.1}}",
 			"MaisarahRoom.2": "{{i18n:MaisarahRoom.2}}",
@@ -337,7 +334,7 @@
             "rain.001": "{{i18n:sched_rain.001}}",
             "green_rain.000": "{{i18n:sched_green_rain.000}}",
             "green_rain.001": "{{i18n:sched_green_rain.001}}",
-            "aerobics.Maisarah": "{{Random:sched_aerobics.000, sched_aerobics.001, sched_aerobics.002, sched_aerobics.003, sched_aerobics.004}}",
+            "aerobics.Maisarah": "{{i18n:Random:sched_aerobics.{{000, 001, 002, 003, 004}}}}",
             "spring.000": "{{i18n:sched_spring.000}}",
             "spring.001": "{{i18n:sched_spring.001}}",
             "hospital.Maisarah.000": "{{i18n:sched_hospital.Maisarah.000}}",

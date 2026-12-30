@@ -354,8 +354,8 @@
    </animation>
   </tile>
  </tileset>
- <tileset firstgid="4152" source="../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
- <tileset firstgid="6328" source="../../../../../../../../Stardew.Valley.v1.6.15/game/Mods/[CP] Maisarah Custom NPC/assets/Maps/townInterior.tsx"/>
+ <tileset firstgid="4152" source="townInterior.tsx"/>
+ <tileset firstgid="6328" source="townInterior.tsx"/>
  <tileset firstgid="8504" source="Paths.tsx"/>
  <layer id="1" name="Back" width="7" height="10">
   <data encoding="csv">
