@@ -8,6 +8,7 @@
         "Introduction": "{{i18n:Introduction}}",
         "spring_1": "{{i18n:spring_1}}",
         "HitBySlingshot": "{{i18n:HitBySlingshot}}",
+        "cropMatured_268": "{{i18n:cropMatured_268}}",
         "DumpsterDiveComment": "{{i18n:DumpsterDiveComment}}",
         "MovieInvitation": "{{i18n:MovieInvitation}}",
         "RejectBouquet_NotDatable": "{{i18n:RejectBouquet_NotDatable}}",
@@ -30,6 +31,7 @@
         "RejectMermaidPendant_Under10Hearts": "{{i18n:RejectMermaidPendant_Under10Hearts}}",
         "RejectMermaidPendant_Under10Hearts_AskedAgain": "{{i18n:RejectMermaidPendant_Under10Hearts_AskedAgain}}",
         "RejectMermaidPendant": "{{i18n:RejectMermaidPendant}}",
+        "summer_10": "{{i18n:summer_10}}",
         "Fair_Judging": "{{i18n:Fair_Judging}}",
         "Fair_Judged_PlayerLost_PurpleShorts": "{{i18n:Fair_Judged_PlayerLost_PurpleShorts}}",
         "Fair_Judged_PlayerLost_Skipped": "{{i18n:Fair_Judged_PlayerLost_Skipped}}",
@@ -321,6 +323,11 @@
 
         "Town_30_26": "{{i18n:maisarah.town.daytime}}",
         "Saloon": "{{i18n:maisarah.saloon.nighttime}}",
+        "Resort_Entering": "{{i18n:Resort_Entering}}",
+        "Resort_Leaving": "{{i18n:Resort_Leaving}}",
+        "Resort_Shore": "{{i18n:Resort_Shore}}",
+        "Resort_Chair": "{{i18n:Resort_Chair}}",
+        "Resort_Bar": "{{i18n:Resort_Bar}}",
         "Resort": "{{i18n:Resort}}",
         "danceRejection": "{{i18n:danceRejection}}",
         "PreServiceBasic": "{{i18n:PreServiceBasic}}",
@@ -329,7 +336,6 @@
         "secondChance_Girls": "{{i18n:secondChance_Girls}}",
         "Saloon_Entry": "{{i18n:Saloon_Entry}}",
         "ManorHouse_Entry": "{{i18n:ManorHouse_Entry}}",
-        "stardrop_gift": "{{i18n:stardrop_gift}}",
         "give_pendant": "{{i18n:give_pendant}}",
         "reject_two_heartA": "{{i18n:reject_two_heartA}}",
         "reject_two_heartB": "{{i18n:reject_two_heartB}}",
@@ -357,6 +363,21 @@
         "AcceptGift_Neutral": "{{i18n:{{Random:gift.neutral.1,gift.neutral.2,gift.neutral.3,gift.neutral.4,gift.neutral.5}}}}",
         "AcceptGift_Disliked": "{{i18n:{{Random:gift.disliked.1,gift.disliked.2,gift.disliked.3,gift.disliked.4,gift.disliked.5}}}}",
         "AcceptBouquet": "{{i18n:{{Random:AcceptBouquet.1,AcceptBouquet.2,AcceptBouquet.3,AcceptBouquet.4,AcceptBouquet.5}}}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Maisarah",
+      "When": {
+        "Relationship:Maisarah": "Married"
+      },
+      "Entries": {
+        "Resort_Entering": "{{i18n:Resort_Entering_married}}",
+        "Resort_Leaving": "{{i18n:Resort_Leaving_married}}",
+        "Resort_Bar": "{{i18n:Resort_Bar_married}}",
+        "Resort_Chair": "{{i18n:Resort_Chair_married}}",
+        "Resort_Shore": "{{i18n:Resort_Shore_married}}",
+        "Resort": "{{i18n:Resort_married}}"
       }
     }
   ]

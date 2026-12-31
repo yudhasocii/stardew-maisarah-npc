@@ -45,6 +45,8 @@
   "flowerdance.Maisarah_spouse": "Hubby, you look so good in that suit. I can't wait to get you out of it later.$4#$b#But for now, let's dance. I want to show everyone how lucky I am to have a man like you.$1",
   "flowerdance.Maisarah_spouse_y2": "I'm curious, are you jealous if I dance with other men, or do you like watching me have fun with them? Hehe~$4#$b#I don't mind either way, but I want to know what makes you tick.$1",
   "danceRejection": "Not today, sweetie.$0#$b#I don't want to be stuck with a partner who can't keep up with me.$1#$b#Maybe next time, if you can handle it.$4",
+  "summer_10": "Everyone in town is already buzzing about tomorrow's Luau on the beach.$1#$b#Honestly, I'm mostly looking forward to the tropical vibe and the ocean breeze.$3#$b#You'd better bring something good for the communal soup, @.#$b#Don't embarrass us in front of the whole valley. Hehe.$4",
+  "summer_10_spouse": "Hey honey... do you think the Governor is coming to tomorrow's Luau?$0#$b#I kind of wonder if he still remembers me after all this time...$3#$b#Make sure you toss something top-tier into that soup tomorrow, okay?$1#$b#If he remembers me, I want him seeing how well my husband spoils me.$4",
   "luau.Maisarah": "I love any festival that involves food, @!#$b#And the Luau is no exception.$1#$b#I was just about to grab a drink. Care to join me?$0#$b#...Or maybe you want to help me with something a little more... hands-on? Hehe~$4",
   "luau.Maisarah_y2": "@, are you close with the Governor? I was hoping to get a little more... attention from him this year.$4#$b#Maybe you could help me out with that, hmm?$4",
   "luau.Maisarah_spouse": "Honey, the Governor is looking at me funny. I think he wants to get a little more... personal with me.$4#$b#Ssssh... his wife is right over there$1#$b#What do you think, @? did you think she would be jealous? Hehe~$4",
@@ -133,7 +135,28 @@
   "MaisarahRoom.3": "*A drawer packed full of toys. Vibrators, plugs, ropes... Mai's collection is well-organized.*",
   "MaisarahRoom.4": "*A PC setup with a ring light and a webcam. The stream is on, but the chat's moving too fast to read.*",
   "MaisarahRoom.5": "*A small fireplace. The warmth fills the room, making it feel almost cozy.*",
-  "Resort": "Phew... the tropical sun at this resort is absolutely burning hot today, @... $1#$b#My skin feels so sticky and warm.$4#$e#Can you be a darling and help me with this tanning lotions?$3#$b#I can't quite reach my back, and I refuse to go home like a lobster.$1",
+  
+  // GINGER ISLAND RESORT DIALOGUE
+  
+  "Resort_Entering": "Nothing beats that warm tropical air hitting your skin...$1#$b#I barely stepped off the dock and I'm already shedding layers.$3#$b#Glad you made it out here today, @.$4",
+  "Resort_Leaving": "Sun's going down, and I've got a brand new tan to show off.$1#$b#Headed back to the valley before the last boat leaves...$3",
+  "Resort_Shore": "I swear this bikini turns more heads than the ocean view.$3#$b#Come over here and take a selfie with me, @!$1#$b#We need a good photo to remember this beach day.$4",
+  "Resort_Chair": "%Maisarah is applying tanning oil slowly, enjoying the attention from passersby.",
+  "Resort_Bar": "A chilled coconut cocktail is mandatory on a day like this.$1#$b#Care to buy a girl another round, @?$4#$b#Who knows, I might just make it worth your while.$3",
+  "Resort": "Well, well, look who finally took a break from the farm.$1#$b#Are you here to actually relax today...$4#$b#Or are you just here to admire the scenery?$3",
+  
+  // GINGER ISLAND RESORT DIALOGUE (MARRIED)
+  "Resort_Entering_married": "Look how the guys on the boat kept staring at my bikini, honey.$3#$b#Having a ring on my finger only seems to make them look harder.$4#$b#Stay close—or don't. Let's see who makes a move first. Hehe.$1",
+  "Resort_Leaving_married": "What a wild afternoon on the island, babe...$1#$b#A couple of guys slipped their numbers into my beach bag.$3#$b#Don't worry, I'm coming home with you... for tonight at least.$4",
+  "Resort_Shore_married": "All these guys keep offering to rub sunscreen on my back, hubby.^All these guys keep offering to rub sunscreen on my back, wifey.$3#$b#Should I let them have a turn while you go swimming?$4#$b#Kidding... unless you actually want to watch. Hehe.$1",
+  "Resort_Chair_married": "%Maisarah strikes a wildly provocative pose, shamelessly jiggling her top-heavy assets to give the nearby tourists a free show.",
+  "Resort_Bar_married": "That handsome guy at the end of the bar just bought me a drink.$3#$b#He asked if my husband minds sharing...^He asked if my wifey minds sharing...$4",
+  "Resort_married": "Being a married woman at a beach resort is way too much fun.$1#$b#The guys here love flirting with someone they aren't supposed to.$3#$b#Come keep an eye on your wife before I get into trouble, babe.$4",
+  "Resort_Dance_married": "This island music has such a sensual beat, honey...$1#$b#Watch how every guy on the beach turns his head when I move my hips like this.$3#$b#Care to join me, or do you like watching them stare at your wife?$4",
+  "Resort_Towel_married": "Mmm, lying on this towel in the sun feels amazing, babe...$1#$b#Though I bet I'd tan much more evenly if someone helped untie my bikini strap.$3#$b#Hurry up before one of the tourists volunteers instead. Hehe.$4",
+  "Resort_Umbrella_married": "I'm officially claiming this spot under the umbrella for the rest of the afternoon.$1#$b#My skin is already glowing, and I refuse to ruin my makeup in that sun.$3#$b#Be a good husband and grab me something icy from the bar, okay? I'll reward you later.$4",
+  "Resort_Wander_married": "I'm just wandering down the shore to see if the tide washed up anything pretty.$1#$b#Honestly, it's way quieter over on this side of the beach...$3#$b#Keep walking with me—maybe we'll find a nice hidden spot behind those rocks. Hehe.$4",
+
   "sched_aerobics.000": "Okay ladies, let's go— squats, ten more!$h#$b#Come on, feel that burn~ my ass is already screaming but we're not stopping!$1#$b#Alright, now shake it out— like this!$6#$e#Mmh, gotta keep this body tight somehow, right? *giggles*$4",
   "sched_aerobics.001": "Hh— keep going, don't stop!$1#$b#My legs are burning, but I'm not giving up!$1#$b#Come on, @, join us!$4#$e#Or just stand there and watch me sweat.$3",
   "sched_aerobics.002": "Oh my Yoba, my core is on fire!$2#$b#Caroline is trying to kill us!$1#$e#But hey, at least I'll have a nice body to show you later, @.$4",
@@ -533,8 +556,11 @@
   "HitBySlingshot": "Ouch! What the hell, @?!$5#$b#You think shooting me with that thing is gonna turn me on?$a#$b#Try again and I'll break your slingshot over your head.$5",
   "DumpsterDiveComment": "Ew, @. Seriously?$2",
   "MovieInvitation": "A movie? Ooh, I love a dark theater, darling.$1#$b#Just make sure you pick a seat in the back row.$4#$b#I get bored easily during the slow parts.$3",
+  "cropMatured_268": "Looks like your Starfruit harvest is ready, @.$1#$b#That's basically a small fortune sitting in your field... so, are you gonna visit me once you cash all that in? I promise I'll make it worth every coin.$4",
+
 
   //Marriage
+  "SpouseStardrop": "I found something rare and priceless, @...$1#$b#Honestly, I thought about keeping it for myself—you know how much I love luxury.$3#$b#But you've spoiled me so much since we got married that you deserve it more. Consider this a token of my love, babe.$4",
   "SpouseFarmhouseClutter": "Ugh, what is blocking the way?$2#$b#I can't even get to the kitchen like this.$0#$b#Move your junk, honey—or I swear I'll start throwing things.$1",
   "SpouseGiftJealous": "So you gave a gift to {0}, huh?$5#$b#Hmph. I got a much more expensive gift from another man anyway.$3#$e#Btw, you're sleeping on the couch tonight, hubby.",
   "Spouse_MonstersInHouse": "Hah... hah... @!$6#$b#There's a monster inside our house, I-I tried to fight it$2#$b#But it just... held me down and did whatever it wanted.$6#$b#I couldn't even move...$2#$b#It's filling me... I still feel it inside.$4",
@@ -1299,7 +1325,7 @@
   "Maisarah.wedding_spouse": "Morning, spouse... I could definitely get used to waking up here.$1#$b#Yesterday was sweet, though I'm glad the crowd is finally gone.$0#$b#Now I get to have you all to myself without anyone watching.$3#$b#Come back to bed for five minutes—the crops can wait.$4",
   "Maisarah.babyBoy_spouse": "Mmm... our little boy is just too cute, isn't he?$1#$b#He already has your eyes... and hopefully my charm.$0#$b#I can't wait to see what kind of trouble he gets into.$4#$b#For now, though... I'm all yours, hubby.$3",
   "Maisarah.babyGirl_spouse": "Our little girl is finally resting—she's got a lot of energy.$0#$b#Being a mother feels strange, but seeing her with you makes it real.$4#$b#Go get your chores done, darling. I've got things handled here.$1#$b#Save some of that stamina for me after she falls asleep tonight.$3",
-
+  
   //Joja route
   "Maisarah.joja_Greenhouse": "So you paid Joja to patch up that old greenhouse, huh?$0#$b#Nothing quite as attractive as someone who knows how to spend.$1",
   "Maisarah.joja_Complete": "Look at you, practically buying out the whole valley.$1#$b#Morris looked thrilled, though I doubt he's half as fun as me.$5#$b#Now that your wallet is a little lighter...$0#$b#...let me know if you want a reward that doesn't cost a dime.$4",

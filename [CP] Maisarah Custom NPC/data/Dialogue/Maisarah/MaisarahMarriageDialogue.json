@@ -6,6 +6,7 @@
       "Action": "EditData",
       "Target": "Characters/Dialogue/MarriageDialogueMaisarah",
       "Entries": {
+        "SpouseStardrop": "{{i18n:SpouseStardrop}}",
         "SpouseFarmhouseClutter": "{{i18n:SpouseFarmhouseClutter}}",
         "SpouseGiftJealous": "{{i18n:SpouseGiftJealous}}",
         "Spouse_MonstersInHouse": "{{i18n:Spouse_MonstersInHouse}}",
@@ -81,6 +82,7 @@
         "spring_23": "{{i18n:spring_23_spouse}}",
         "summer_1": "{{i18n:summer_1_married}}",
         "summer_8": "{{i18n:summer_8_married}}",
+        "summer_10": "{{i18n:summer_10_spouse}}",
         "summer_15": "{{i18n:summer_15_married}}",
         "fall_1": "{{i18n:fall_1_married}}",
         "fall_8": "{{i18n:fall_8_married}}",
