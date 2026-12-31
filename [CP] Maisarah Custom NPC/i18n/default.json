@@ -7,19 +7,6 @@
 
   "mail.Mai.Heart6Invite": "Hey @,^I'm still laughing about that mess at Pierre's shop. It was ridiculous, but it actually made my day.^But... there's something I want to talk to you about. It's not about work, and it's not about that chaos.^Meet me on the bench in Town tomorrow night. 8 PM.^Don't be late, or I'll assume you're too busy playing with your... tools.^   - Mai %item object 348 1 %%[letterbg 3][#]An Invitation from Mai",
 
-  // =====================================================================
-  // MAISARAH CT
-  // =====================================================================
-
-  "Alex.Maisarah_Heart4Event": "Hey, you remember that whole thing at Pierre's shop?$1#$b#I still can't believe we actually lifted her up like that. Felt like some kind of training exercise, haha.$4#$b#Worth every second of Pierre yelling at us, though.$1",
-  "Demetrius.Maisarah_Heart4Event": "I've been meaning to ask—did you witness the incident at Pierre's store?$0#$b#From a purely scientific standpoint, the center-of-mass calculations alone were worth documenting.$4#$b#...Robin would not approve of how much time I've spent thinking about this.$0",
-  "Pierre.Maisarah_Heart4Event": "I still haven't fully recovered from that day in my shop.$5#$b#My shelves took a beating, and Caroline... well, she certainly surprised me.$2#$b#Let's just say business has been quieter since. Probably for the best.$0",
-  "Evelyn.Maisarah_Heart8Manor": "Oh dear, did you hear that the other night?$1#$b#I could've sworn I heard a woman's voice coming from the Mayor's house, quite... animated.$2#$b#George thinks I'm just getting forgetful in my old age. But my ears still work just fine, thank you.$1",
-  "George.Maisarah_Heart8Manor": "Evelyn keeps going on about hearing some woman shouting from Lewis's place the other night.$0#$b#Probably just the radio. Or a cat. Lewis doesn't seem the type.$1#$b#...Though I suppose nobody really knows what a man gets up to behind closed doors.$0",
-  "Pam.Maisarah_Heart8Manor": "Hah! You know, I saw somethin' interesting walkin' home from the Saloon the other night.$1#$b#Mai, comin' out of the Mayor's house real late, lookin' a little too pleased with herself, if you catch my drift.$4#$b#Not my business what the Mayor gets up to. But a woman notices these things.$1",
-  "Lewis.Maisarah_Heart8Manor": "Ahem. I trust you'll keep our... working arrangement between us, @.$0#$b#A man in my position has a certain... reputation to uphold in this town.$1#$b#Though I daresay Mai makes it difficult to maintain any composure at all.$4",
-  "Maisarah.Maisarah_Heart8Manor": "Hey, @... you doing okay after the other night?$1#$b#I know it's a little different, hearing me with someone else instead of just talking about it.$0#$b#Don't overthink it too much, yeah?$4#$b#Still comes back to you every time.$1",
-
 
   // =====================================================================
   // MAISARAH SERVICES DIALOGUE
@@ -113,6 +100,7 @@
   "sched_comcenter_lewis.000": "Oh, @! I'm just helping Mayor Lewis organize these dusty ledgers... $0#$b#He said he needed an extra hand with the town's funds, so I offered my service. $0#$b#We're just trying to relieve his heavy burden in this dusty room. $4",
   "sched_comcenter_day.000": "Oh, It's getting way too hot in here with all these people... $0#$b#I might need to loosen my clothes a bit. $1#$b#Don't stare too much, okay? $4",
   "sched_comcenter_day.001": "I'm just arranging these plates on the table. $0#$b#It requires a lot of bending over, so I hope I'm not distracting the men who are trying to cook. $4#$b#I guess my outfit is a bit too revealing for a community event. $4",
+  "comcenter_day_married_spring.000": "Hey, babe... don't pout, okay? I'm not coming home tonight.$4#$b#The Mayor booked me all night, and he pays a lot to keep his secret.$3#$b#Keep the bed warm for me, alright? I'll be all yours tomorrow morning.$1",
   "sched_desert_festival.000": "The heat out here is something else.$0#$b#Makes everything feel a little more... permissive.$4",
   "sched_desert_festival.001": "See anything you like?$4#$b#...I meant the merchandise.$4",
   "sched_desert_festival.002": "You know what pairs well with desert wine?$0#$b#Good company.$4#$b#Lucky for you, I still have room.$4",
@@ -1328,5 +1316,18 @@
   "Maisarah.witchSlimeHutVisit": "Word gets around fast—did a witch really curse your slimes?$6#$b#Honestly, black slimes sound kind of sleek to me.$0#$b#Just try not to get covered in too much sticky goo.$3#$b#Unless you need someone to help clean you up, of course.$4",
   "Maisarah.witchCoopVisit": "So a witch flew over your coop and left a dark surprise?$6#$b#I've always had a soft spot for a little midnight magic.$1#$b#Keep an eye on whatever hatches out of that void egg.$0#$b#It might turn out just as wicked as I am.$4",
   "Maisarah.goldenWitchCoopVisit": "A golden witch visited your farm? Look at you, getting VIP treatment.$6#$b#Guess even magical creatures can't resist your charm.$1#$b#Don't let all that gold go to your head, darling.$0#$b#You still have to work hard to impress me.$4",
-  "Maisarah.fairyFarmVisit": "Your crops grew overnight? Looks like a fairy took a liking to you.$6#$b#Must be nice having magic work in your favor like that.$1#$b#Too bad fairies don't sprinkle dust on my love life.$2#$b#I suppose I'll just have to make my own magic tonight.$4"
+  "Maisarah.fairyFarmVisit": "Your crops grew overnight? Looks like a fairy took a liking to you.$6#$b#Must be nice having magic work in your favor like that.$1#$b#Too bad fairies don't sprinkle dust on my love life.$2#$b#I suppose I'll just have to make my own magic tonight.$4",
+
+  // =====================================================================
+  // MAISARAH CT
+  // =====================================================================
+
+  "Alex.Maisarah_Heart4Event": "Hey, you remember that whole thing at Pierre's shop?$1#$b#I still can't believe we actually lifted her up like that. Felt like some kind of training exercise, haha.$4#$b#Worth every second of Pierre yelling at us, though.$1",
+  "Demetrius.Maisarah_Heart4Event": "I've been meaning to ask—did you witness the incident at Pierre's store?$0#$b#From a purely scientific standpoint, the center-of-mass calculations alone were worth documenting.$4#$b#...Robin would not approve of how much time I've spent thinking about this.$0",
+  "Pierre.Maisarah_Heart4Event": "I still haven't fully recovered from that day in my shop.$5#$b#My shelves took a beating, and Caroline... well, she certainly surprised me.$2#$b#Let's just say business has been quieter since. Probably for the best.$0",
+  "Evelyn.Maisarah_Heart8Manor": "Oh dear, did you hear that the other night?$1#$b#I could've sworn I heard a woman's voice coming from the Mayor's house, quite... animated.$2#$b#George thinks I'm just getting forgetful in my old age. But my ears still work just fine, thank you.$1",
+  "George.Maisarah_Heart8Manor": "Evelyn keeps going on about hearing some woman shouting from Lewis's place the other night.$0#$b#Probably just the radio. Or a cat. Lewis doesn't seem the type.$1#$b#...Though I suppose nobody really knows what a man gets up to behind closed doors.$0",
+  "Pam.Maisarah_Heart8Manor": "Hah! You know, I saw somethin' interesting walkin' home from the Saloon the other night.$1#$b#Mai, comin' out of the Mayor's house real late, lookin' a little too pleased with herself, if you catch my drift.$4#$b#Not my business what the Mayor gets up to. But a woman notices these things.$1",
+  "Lewis.Maisarah_Heart8Manor": "Ahem. I trust you'll keep our... working arrangement between us, @.$0#$b#A man in my position has a certain... reputation to uphold in this town.$1#$b#Though I daresay Mai makes it difficult to maintain any composure at all.$4",
+  "Maisarah.Maisarah_Heart8Manor": "Hey, @... you doing okay after the other night?$1#$b#I know it's a little different, hearing me with someone else instead of just talking about it.$0#$b#Don't overthink it too much, yeah?$4#$b#Still comes back to you every time.$1"
 }

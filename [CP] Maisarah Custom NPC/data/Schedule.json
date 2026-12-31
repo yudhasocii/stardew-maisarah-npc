@@ -117,10 +117,26 @@
       "When": {
         "HasMod": "FlashShifter.StardewValleyExpandedCP",
         "Day": "22",
-        "IsCommunityCenterComplete": "true"
+        "IsCommunityCenterComplete": "true",
+        "Weather": "Sun, Wind"
       },
       "Entries": {
-        "spring_Mon": "600 Custom_SaloonAttic 2 23 2 maisarah_sleep \"Strings\\Schedules\\Maisarah:still_sleeping.000\"/1000 CommunityCenter 25 10 0 \"Strings\\Schedules\\Maisarah:comcenter_day.000\"/1400 CommunityCenter 7 7 2 maisarah_solicit \"Strings\\Schedules\\Maisarah:comcenter_day.001\"/1600 Saloon 20 19 2 maisarah_solicit/2300 Custom_SaloonAttic 2 6 1 maisarah_sleep"
+        "{{Season}}_22": "600 Custom_SaloonAttic 2 23 2 maisarah_sleep \"Strings\\Schedules\\Maisarah:still_sleeping.000\"/1000 CommunityCenter 25 10 0 \"Strings\\Schedules\\Maisarah:comcenter_day.000\"/1400 CommunityCenter 7 7 2 maisarah_solicit \"Strings\\Schedules\\Maisarah:comcenter_day.001\"/1600 Saloon 20 19 2 maisarah_solicit/2300 Custom_SaloonAttic 2 6 1 maisarah_sleep"
+      }
+    },
+    {
+      "LogName": "Maisarah Schedule - Community Center Day (Married)",
+      "Action": "EditData",
+      "Target": "Characters/schedules/Maisarah",
+      "When": {
+        "HasMod": "FlashShifter.StardewValleyExpandedCP",
+        "Day": "22",
+        "IsCommunityCenterComplete": "true",
+        "Weather": "Sun, Wind",
+        "Spouse": "Maisarah"
+      },
+      "Entries": {
+        "marriage_{{Season}}_22": "1000 CommunityCenter 25 10 0 \"Strings\\Schedules\\Maisarah:comcenter_day.000\"/1400 CommunityCenter 7 7 2 maisarah_solicit \"Strings\\Schedules\\Maisarah:comcenter_day.001\"/1600 CommunityCenter 7 7 2 maisarah_solicit  \"Strings\\Schedules\\Maisarah:comcenter_day_married_spring.000\"/1950 ManorHouse 21 4 2 maisarah_sleep"
       }
     },
     {
