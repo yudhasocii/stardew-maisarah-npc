@@ -13,7 +13,8 @@
             "Action": "EditData",
             "Target": "Characters/Dialogue/Alex",
             "Entries": {
-                "Maisarah_Heart4Event": "{{i18n:Alex.Maisarah_Heart4Event}}"
+                "Maisarah_Heart4Event": "{{i18n:Alex.Maisarah_Heart4Event}}",
+                "Maisarah_BoughtIceCream": "{{i18n:Alex.MaisarahBoughtIceCream}}"
             }
         },
         {
@@ -29,7 +30,10 @@
             "Action": "EditData",
             "Target": "Characters/Dialogue/Pierre",
             "Entries": {
-                "Maisarah_Heart4Event": "{{i18n:Pierre.Maisarah_Heart4Event}}"
+                "Maisarah_Heart4Event": "{{i18n:Pierre.Maisarah_Heart4Event}}",
+                "Maisarah_ShoppingSpree": "{{i18n:Pierre.MaisarahShoppingSpree}}",
+                "Pierre.MaiDealYes": "{{i18n:Pierre.MaiDealYes}}",
+                "Pierre.MaiDealNo": "{{i18n:Pierre.MaiDealNo}}"
             }
         },
         {

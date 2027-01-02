@@ -178,15 +178,16 @@
   "sched_rain.001": "There's nothing good on TV today.#$b#I've played enough arcade games at the Saloon, my fingers hurt.$1#$b#Maybe I should just go downstairs and grab a drink with the regulars.$3#$b#But drinking alone in the rain is kind of sad, isn't it?$1#$e#Unless you want to come with me and share a bottle?$4",
   "sched_green_rain.000": "Ugh, look at the window.$2#$b#The sky is literally glowing green.$0#$b#I am *not* stepping foot outside today.$1#$b#I don't care how magical it is, I am not ruining my hair.$2#$e#Come keep me company inside instead?$4",
   "sched_green_rain.001": "Look at that sky. It's so creepy.$2#$b#And it's glowing green!$0#$b#Are you crazy? I'm not going out in that.$1#$b#It'll ruin my hair and stain my favorite dress!$2",
-  "sched_beach_Maisarah.000":"Ahh, the sun feels so good today.$1#$b#I'm trying to get a nice tan, but I can't reach my back.$0#$b#Hey @, do you want to help me put some sunscreen on?$4#$b#If you're too busy, it's fine. I can just ask Elliott to do it.$4#$e#Or maybe Uncle Willy... I bet he's very thorough with his hands.$4#$b#So, do you want to rub it from the top first, or from the bottom?$3",
-  "sched_icecream.Maisarah.000": "There's nothing better than eating ice cream after sunbathing all day.$1#$b#Especially when it's this creamy, sticky, and sweet.$4#$b#It's dripping everywhere...$3#$e#You know, this is exactly why I love summer.$1#$b#Are you just gonna stand there and watch me lick it, @?$3",
+  "sched_beach.000":"Ahh, the sun feels so good today.$1#$b#I'm trying to get a nice tan, but I can't reach my back.$0#$b#Hey @, do you want to help me put some sunscreen on?$4#$b#If you're too busy, it's fine. I can just ask Elliott to do it.$4#$e#Or maybe Uncle Willy... I bet he's very thorough with his hands.$4#$b#So, do you want to rub it from the top first, or from the bottom?$3",
+  "sched_icecream.000": "There's nothing better than eating ice cream after sunbathing all day.$1#$b#Especially when it's this creamy, sticky, and sweet.$4#$b#It's dripping everywhere...$3#$e#You know, this is exactly why I love summer.$1#$b#Are you just gonna stand there and watch me lick it, @?$3",
   "sched_summer.000": "Hmm... walking around the valley at noon is always a bad idea. My head is spinning...$3#$b#I think I'm just going to skip my walk and find a quiet shade to take some fresh previews for my phone... $4",
   "sched_summer.001": "Whew... it’s been a long day. This quick smoke break is the only thing keeping me sane...$3#$b#The twilight looks beautiful from here, @. It almost makes me want to just sit down on the grass and relax. $0",
   "sched_fall.000": "The autumn leaves are quite pretty tonight, aren't they, @? $1#$b#Just taking one last breath of fresh air before locking my doors. The nights are getting so long lately... $0",
   "sched_fall.001": "I love how the woods smell during this season. It's so quiet and deeply peaceful...$0#$b#Though... sometimes the silence makes me wonder if a handsome farmer like you ever thinks about me. Hehe~ $4",
   "sched_winter.000": "Brr! I seriously need to buy some hot cocoa from the saloon right now, @...$2#$b#My hands are practically numb. If you're not busy, you should come over and help me warm them up later... $4",
   "sched_winter.001": "It’s a very slow day at the lower bar today, @...$3#$b#Gus is just polishing glasses, and there's barely anyone around. I actually prefer it when the saloon is this quiet. $0",
-  "sched_marriage.000": "Mm... I'm finally home, @~ Big Gus and Pam kept pouring me drinks tonight, so I'm feeling a little bit tipsy...$4#$b#I'm so lucky some of my guy friends from the bar were sweet enough to walk me all the way back to the farm...$0#$b#Hehe~ don't look at me with those scary, jealous eyes, baby. Come here and make me forget about them... Mmmhh..~ $4",
+  "sched_marriage_shopping": "Ooh, look who caught me on my shopping spree, honey!$1#$b#Don't worry, I'm only picking out the essentials... and maybe a few treats.$3#$b#Good thing my husband works so hard on the farm to spoil me, right? Hehe.$4#$action AddConversationTopic Maisarah_ShoppingSpree 1",
+  "sched_marriage_icecream": "Phew, it's way too hot today.#$b#I couldn't walk past Alex's stand without grabbing a cone.#$e#Want a bite before it melts? I got vanilla, just how you like it.$4#$action AddConversationTopic Maisarah_BoughtIceCream 1",
   "sched_marriage_oasis.000": "Honey what are you doing here?$1#$b#I was just catching up with Sandy.$0#$b#She's always so sweet to me.$1#$e#Actually, I was just pitching her an idea.$3#$b#Can you imagine if she collabed with me for my OnlyFarms content?$4#$b#A mysterious desert beauty... it would break the internet.$3#$b#She's thinking about it.$4",
 
   // =====================================================================
@@ -694,8 +695,8 @@
   "spring_8_married": "This warm spring air is really putting me in a playful mood today, @...$4#$b#Don't wear yourself out on the farm, okay? Save some of that energy for me tonight.$l",
   "spring_12_married": "Egg Festival tomorrow?$1#$b#I'm just worried about my heels in that grass.$0#$b#Still, guys get bored after the hunt and wander into the saloon with cash.$4#$b#Easy money.$3#$b#Don't lose to Abigail again, @.$1",
   "summer_1_married": "Summer is finally here, @. I hope you're ready to hear me complain about the sticky heat ruining my makeup every single day...$1",
-  "summer_8_married": "It feels like just yesterday I moved into this farmhouse...$1#$e#Our partnership has been quite profitable so far, honey. Keep up the good work...$0",
-  "summer_15_married": "What a perfect, sunny day for a lazy break, @...$1#$b#Come find some shade with me, but remember to bring a cold, expensive drink for your favorite girl...$1",
+  "summer_8_married": "You look way too good working out in the sun today, @.$4#$b#Better save some of that stamina for your wife tonight, okay?$l",
+  "summer_15_married": "Nothing beats thin, skimpy outfits in this summer heat.$4#$b#Don't lie, @, you love showing me off as much as I love it.$l",
   "fall_1_married": "Fall is definitely my favorite season, you know...$1#$e#It feels like the whole valley is finally slowing down, perfect for some scandalous late-night streaming...$1",
   "fall_8_married": "The weather is getting much cooler, which means our house needs to be much cozier...$1#$b#I could easily get used to this lifestyle, as long as you keep buying me luxury items, honey...$1",
   "fall_15_married": "Spirit's Eve is just around the corner, sweetie...$1#$e#I've already picked out the most scandalous, see-through lingerie for the festival. You'll definitely see...$1",
@@ -1343,6 +1344,13 @@
   "Maisarah.witchCoopVisit": "So a witch flew over your coop and left a dark surprise?$6#$b#I've always had a soft spot for a little midnight magic.$1#$b#Keep an eye on whatever hatches out of that void egg.$0#$b#It might turn out just as wicked as I am.$4",
   "Maisarah.goldenWitchCoopVisit": "A golden witch visited your farm? Look at you, getting VIP treatment.$6#$b#Guess even magical creatures can't resist your charm.$1#$b#Don't let all that gold go to your head, darling.$0#$b#You still have to work hard to impress me.$4",
   "Maisarah.fairyFarmVisit": "Your crops grew overnight? Looks like a fairy took a liking to you.$6#$b#Must be nice having magic work in your favor like that.$1#$b#Too bad fairies don't sprinkle dust on my love life.$2#$b#I suppose I'll just have to make my own magic tonight.$4",
+
+  //My Custom
+  "Alex.MaisarahBoughtIceCream": "Hey, @, such a hot wife you've got here. Lucky guy, I guess.#$e#I hooked her up with a discount.#$b#Turns out she really loves my vanilla cone, had it dripping everywhere.$1",
+  "Pierre.MaisarahShoppingSpree": "Ah, @, my favorite customer! Caroline is out for the afternoon...#$b#Let's talk business. Any chance I can book Maisarah for an hour?#$b#$q {{ModId}}_PierreDealQ#What do you say to a quiet side deal?#$r {{ModId}}_PierreDealA1 20 Pierre.MaiDealYes#Deal, as long as it's full cash upfront.#$r {{ModId}}_PierreDealA2 -10 Pierre.MaiDealNo#Not today, Pierre.",
+  "Pierre.MaiDealYes": "Hard bargain, @, I respect that!$h#$b#Here is 2000g in full. Keep this off the ledger, alright?#$action AddMoney 2000#$action AddConversationTopic Maisarah_PierreDeal 1",
+  "Pierre.MaiDealNo": "Suit yourself, @. Just remember, this offer won't last forever.$s",
+  "Maisarah.PierreDealReaction": "Look at you, collecting my fee right in front of me.$1#$b#Go buy yourself something nice, handsome. I won't be long.$3",
 
   // =====================================================================
   // MAISARAH CT

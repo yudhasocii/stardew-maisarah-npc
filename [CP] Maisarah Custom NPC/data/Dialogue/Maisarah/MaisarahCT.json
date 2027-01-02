@@ -60,7 +60,8 @@
       "Entries": {
         "wedding": "{{i18n:Maisarah.wedding_spouse}}",
         "babyBoy": "{{i18n:Maisarah.babyBoy_spouse}}",
-        "babyGirl": "{{i18n:Maisarah.babyGirl_spouse}}"
+        "babyGirl": "{{i18n:Maisarah.babyGirl_spouse}}",
+        "Maisarah_PierreDeal": "{{i18n:Maisarah.PierreDealReaction}}"
       }
     }
   ]
