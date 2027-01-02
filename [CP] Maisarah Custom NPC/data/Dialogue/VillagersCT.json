@@ -331,6 +331,14 @@
             "Entries": {
                 "babyBoy": "{{i18n:babyBoy.Sandy}}"
             }
+        },
+        {
+            "LogName": "Linus Post Camp Dialogue",
+            "Action": "EditData",
+            "Target": "Characters/Dialogue/Linus",
+            "Entries": {
+                "linus_camp_done": "{{i18n:Linus.LinusCampDone}}"
+            }
         }
     ]
 }

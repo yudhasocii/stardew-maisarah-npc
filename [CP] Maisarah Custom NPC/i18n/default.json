@@ -597,6 +597,20 @@
   "Rainy_Night_4": "Still can't sleep, @...$2#$b#This storm is driving me crazy.$0#$b#Hey, come here. Let's just... do something to pass the time.$4#$b#Unless you're already asleep.$3",
   
   "Rainy_Night_5": "Are you still awake, @...? I can't sleep, the storm is way too loud... $2#$b#My skin feels so warm and restless... #$b#Slide your hands over me and quiet my mind down right now... Mmmhh..~ $4",
+
+  "Linus_Test": "So... Linus is a friend of yours, huh?$1#$b#He's pretty built for an old guy...$4#$b#You think camping with him would be fun?$3#$b#$q {{ModId}}_LinusCampQ null#You in?#$r {{ModId}}_LinusCampYes 0 Maisarah.LinusTestYes#Yeah... Sounds fun babe.#$r {{ModId}}_LinusCampNo 0 Maisarah.LinusTestNo#Maybe some other time.",
+  
+  "Maisarah.LinusTestYes": "Really?$3#$b#Then let's make it happen.$4#$action AddConversationTopic camping_linus 7",
+  
+  "Maisarah.LinusTestNo": "Aw, too bad.$1#$b#Offer's still open, though.$3",
+
+  "Event_LinusCamp_1": "*The campfire crackles. Linus looks up as you both approach.*$0#$b#Oh, @! And Maisarah.$1#$b#What brings you two up here so late?$0",
+  "Event_LinusCamp_2": "We wanted to camp with you, Linus.$1#$b#I even brought wine.$4#$b#Besides... @ said you were pretty strong for an old guy.$3",
+  "Event_LinusCamp_3": "Heh. Chopping wood every day does that.$1#$b#Wait... @, are you really okay with her talking like that?$2",
+  "Event_LinusCamp_4": "Well... if you're both sure.$4#$b#The night's still young, I suppose.$3",
+  "Event_LinusCamp_5": "Come on, Linus. Show me inside your tent.$4#$b#Don't wait up too long out here, handsome.$3#$b#I'll make it worth it.$4#$action AddConversationTopic linus_camp_done 1",
+  "Maisarah.LinusCampDone": "Last night by the mountain fire was... unforgettable.$4#$b#Thanks for letting me have a little fun with Linus, honey.$3",
+  "Linus.LinusCampDone": "Morning, @.$1#$b#Tell Maisarah she's welcome by my fire anytime.$1#$b#You have a very generous spirit, my friend.$0",
   
   "Indoor_Day_0": "Morning, @.$1#$b#I just brewed some espresso for you, honey.$1#$b#Careful, it's still hot.[(O)253]$4",
   
